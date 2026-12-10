@@ -1,0 +1,298 @@
+ano,cod_ibge,sigla,uf_nome,regiao,renda_media_real,taxa_desocupacao
+2015,11,RO,Rondônia,Norte,2625.0,5.65
+2015,12,AC,Acre,Norte,2599.0,8.57
+2015,13,AM,Amazonas,Norte,2668.5,9.7
+2015,14,RR,Roraima,Norte,3157.25,8.65
+2015,15,PA,Pará,Norte,2065.0,8.9
+2015,16,AP,Amapá,Norte,2933.0,11.23
+2015,17,TO,Tocantins,Norte,2706.5,8.7
+2015,21,MA,Maranhão,Nordeste,1672.25,8.75
+2015,22,PI,Piauí,Nordeste,1943.0,7.65
+2015,23,CE,Ceará,Nordeste,2124.0,8.95
+2015,24,RN,Rio Grande do Norte,Nordeste,2362.0,12.13
+2015,25,PB,Paraíba,Nordeste,2154.25,9.7
+2015,26,PE,Pernambuco,Nordeste,2515.75,9.95
+2015,27,AL,Alagoas,Nordeste,2169.0,11.35
+2015,28,SE,Sergipe,Nordeste,2375.75,9.23
+2015,29,BA,Bahia,Nordeste,2119.75,12.38
+2015,31,MG,Minas Gerais,Sudeste,2804.5,8.62
+2015,32,ES,Espírito Santo,Sudeste,3099.25,7.85
+2015,33,RJ,Rio de Janeiro,Sudeste,3505.5,7.72
+2015,35,SP,São Paulo,Sudeste,4333.75,9.45
+2015,41,PR,Paraná,Sul,3480.75,5.93
+2015,42,SC,Santa Catarina,Sul,3462.75,4.15
+2015,43,RS,Rio Grande do Sul,Sul,3389.75,6.38
+2015,50,MS,Mato Grosso do Sul,Centro-Oeste,3071.75,6.22
+2015,51,MT,Mato Grosso,Centro-Oeste,3197.0,6.15
+2015,52,GO,Goiás,Centro-Oeste,3043.25,7.42
+2015,53,DF,Distrito Federal,Centro-Oeste,5920.75,10.2
+2016,11,RO,Rondônia,Norte,2520.0,8.0
+2016,12,AC,Acre,Norte,2537.25,10.95
+2016,13,AM,Amazonas,Norte,2424.25,13.85
+2016,14,RR,Roraima,Norte,3106.25,8.93
+2016,15,PA,Pará,Norte,2047.75,11.25
+2016,16,AP,Amapá,Norte,3105.25,15.77
+2016,17,TO,Tocantins,Norte,2583.5,11.5
+2016,21,MA,Maranhão,Nordeste,1698.75,12.15
+2016,22,PI,Piauí,Nordeste,1997.5,9.55
+2016,23,CE,Ceará,Nordeste,2082.25,12.1
+2016,24,RN,Rio Grande do Norte,Nordeste,2330.0,14.27
+2016,25,PB,Paraíba,Nordeste,2109.25,11.6
+2016,26,PE,Pernambuco,Nordeste,2386.5,14.75
+2016,27,AL,Alagoas,Nordeste,2084.0,14.22
+2016,28,SE,Sergipe,Nordeste,2428.0,13.55
+2016,29,BA,Bahia,Nordeste,2024.0,16.0
+2016,31,MG,Minas Gerais,Sudeste,2733.5,11.2
+2016,32,ES,Espírito Santo,Sudeste,3047.5,12.38
+2016,33,RJ,Rio de Janeiro,Sudeste,3577.75,11.88
+2016,35,SP,São Paulo,Sudeste,4203.5,12.48
+2016,41,PR,Paraná,Sul,3352.25,8.27
+2016,42,SC,Santa Catarina,Sul,3305.5,6.38
+2016,43,RS,Rio Grande do Sul,Sul,3411.5,8.3
+2016,50,MS,Mato Grosso do Sul,Centro-Oeste,3115.75,7.68
+2016,51,MT,Mato Grosso,Centro-Oeste,3153.75,9.5
+2016,52,GO,Goiás,Centro-Oeste,2953.0,10.65
+2016,53,DF,Distrito Federal,Centro-Oeste,5728.25,12.1
+2017,11,RO,Rondônia,Norte,2604.5,8.25
+2017,12,AC,Acre,Norte,2606.25,14.22
+2017,13,AM,Amazonas,Norte,2628.75,15.88
+2017,14,RR,Roraima,Norte,3100.75,10.02
+2017,15,PA,Pará,Norte,2090.75,11.8
+2017,16,AP,Amapá,Norte,3250.0,18.08
+2017,17,TO,Tocantins,Norte,2658.0,11.73
+2017,21,MA,Maranhão,Nordeste,1868.75,14.52
+2017,22,PI,Piauí,Nordeste,2036.25,13.0
+2017,23,CE,Ceará,Nordeste,2134.5,12.73
+2017,24,RN,Rio Grande do Norte,Nordeste,2311.5,14.65
+2017,25,PB,Paraíba,Nordeste,2253.25,11.5
+2017,26,PE,Pernambuco,Nordeste,2431.75,17.85
+2017,27,AL,Alagoas,Nordeste,2034.5,16.9
+2017,28,SE,Sergipe,Nordeste,2379.25,14.55
+2017,29,BA,Bahia,Nordeste,2130.5,17.05
+2017,31,MG,Minas Gerais,Sudeste,2755.75,12.25
+2017,32,ES,Espírito Santo,Sudeste,3062.5,13.3
+2017,33,RJ,Rio de Janeiro,Sudeste,3464.5,15.05
+2017,35,SP,São Paulo,Sudeste,4189.5,13.52
+2017,41,PR,Paraná,Sul,3401.25,9.02
+2017,42,SC,Santa Catarina,Sul,3491.75,7.15
+2017,43,RS,Rio Grande do Sul,Sul,3474.5,8.52
+2017,50,MS,Mato Grosso do Sul,Centro-Oeste,3283.75,8.57
+2017,51,MT,Mato Grosso,Centro-Oeste,3261.75,9.05
+2017,52,GO,Goiás,Centro-Oeste,3070.5,10.68
+2017,53,DF,Distrito Federal,Centro-Oeste,5586.75,13.32
+2018,11,RO,Rondônia,Norte,2809.75,9.18
+2018,12,AC,Acre,Norte,2508.25,13.72
+2018,13,AM,Amazonas,Norte,2450.5,14.02
+2018,14,RR,Roraima,Norte,3162.0,12.45
+2018,15,PA,Pará,Norte,2151.0,11.2
+2018,16,AP,Amapá,Norte,2849.25,20.35
+2018,17,TO,Tocantins,Norte,2691.0,10.72
+2018,21,MA,Maranhão,Nordeste,1922.0,14.72
+2018,22,PI,Piauí,Nordeste,1945.75,12.92
+2018,23,CE,Ceará,Nordeste,2226.0,11.4
+2018,24,RN,Rio Grande do Norte,Nordeste,2316.0,13.72
+2018,25,PB,Paraíba,Nordeste,2309.25,11.3
+2018,26,PE,Pernambuco,Nordeste,2424.0,16.9
+2018,27,AL,Alagoas,Nordeste,2203.0,17.27
+2018,28,SE,Sergipe,Nordeste,2303.5,16.82
+2018,29,BA,Bahia,Nordeste,2200.0,17.23
+2018,31,MG,Minas Gerais,Sudeste,2792.0,10.78
+2018,32,ES,Espírito Santo,Sudeste,2974.5,11.68
+2018,33,RJ,Rio de Janeiro,Sudeste,3627.25,15.05
+2018,35,SP,São Paulo,Sudeste,4238.5,13.45
+2018,41,PR,Paraná,Sul,3449.0,8.85
+2018,42,SC,Santa Catarina,Sul,3502.5,6.45
+2018,43,RS,Rio Grande do Sul,Sul,3439.25,8.2
+2018,50,MS,Mato Grosso do Sul,Centro-Oeste,3349.75,7.62
+2018,51,MT,Mato Grosso,Centro-Oeste,3344.75,7.98
+2018,52,GO,Goiás,Centro-Oeste,3038.25,9.35
+2018,53,DF,Distrito Federal,Centro-Oeste,5781.25,12.8
+2019,11,RO,Rondônia,Norte,2759.25,8.1
+2019,12,AC,Acre,Norte,2646.0,14.73
+2019,13,AM,Amazonas,Norte,2396.75,14.18
+2019,14,RR,Roraima,Norte,3139.25,15.1
+2019,15,PA,Pará,Norte,2160.75,10.85
+2019,16,AP,Amapá,Norte,2681.0,17.55
+2019,17,TO,Tocantins,Norte,2620.0,10.98
+2019,21,MA,Maranhão,Nordeste,1931.0,14.65
+2019,22,PI,Piauí,Nordeste,1937.5,13.02
+2019,23,CE,Ceará,Nordeste,2308.0,11.08
+2019,24,RN,Rio Grande do Norte,Nordeste,2461.75,13.35
+2019,25,PB,Paraíba,Nordeste,2318.0,11.75
+2019,26,PE,Pernambuco,Nordeste,2394.5,15.65
+2019,27,AL,Alagoas,Nordeste,2226.5,15.1
+2019,28,SE,Sergipe,Nordeste,2204.25,15.25
+2019,29,BA,Bahia,Nordeste,2136.75,17.4
+2019,31,MG,Minas Gerais,Sudeste,2750.25,10.12
+2019,32,ES,Espírito Santo,Sudeste,3045.0,11.18
+2019,33,RJ,Rio de Janeiro,Sudeste,3805.75,14.75
+2019,35,SP,São Paulo,Sudeste,4179.25,12.58
+2019,41,PR,Paraná,Sul,3549.0,8.65
+2019,42,SC,Santa Catarina,Sul,3543.0,6.18
+2019,43,RS,Rio Grande do Sul,Sul,3510.75,8.15
+2019,50,MS,Mato Grosso do Sul,Centro-Oeste,3345.25,8.1
+2019,51,MT,Mato Grosso,Centro-Oeste,3288.5,8.02
+2019,52,GO,Goiás,Centro-Oeste,3017.0,10.82
+2019,53,DF,Distrito Federal,Centro-Oeste,5618.0,13.45
+2020,11,RO,Rondônia,Norte,2729.25,10.58
+2020,12,AC,Acre,Norte,2717.75,15.25
+2020,13,AM,Amazonas,Norte,2575.5,15.98
+2020,14,RR,Roraima,Norte,3188.5,16.77
+2020,15,PA,Pará,Norte,2292.0,10.5
+2020,16,AP,Amapá,Norte,2792.5,14.98
+2020,17,TO,Tocantins,Norte,2612.75,12.05
+2020,21,MA,Maranhão,Nordeste,1963.0,16.38
+2020,22,PI,Piauí,Nordeste,1991.5,13.28
+2020,23,CE,Ceará,Nordeste,2339.25,13.32
+2020,24,RN,Rio Grande do Norte,Nordeste,2643.25,16.08
+2020,25,PB,Paraíba,Nordeste,2465.5,15.05
+2020,26,PE,Pernambuco,Nordeste,2380.0,17.23
+2020,27,AL,Alagoas,Nordeste,2136.25,19.05
+2020,28,SE,Sergipe,Nordeste,2374.0,18.85
+2020,29,BA,Bahia,Nordeste,2282.75,20.23
+2020,31,MG,Minas Gerais,Sudeste,2875.0,12.75
+2020,32,ES,Espírito Santo,Sudeste,3094.5,12.9
+2020,33,RJ,Rio de Janeiro,Sudeste,4206.0,17.58
+2020,35,SP,São Paulo,Sudeste,4428.75,14.1
+2020,41,PR,Paraná,Sul,3626.5,9.55
+2020,42,SC,Santa Catarina,Sul,3681.0,6.28
+2020,43,RS,Rio Grande do Sul,Sul,3598.0,9.32
+2020,50,MS,Mato Grosso do Sul,Centro-Oeste,3394.5,10.25
+2020,51,MT,Mato Grosso,Centro-Oeste,3401.75,9.95
+2020,52,GO,Goiás,Centro-Oeste,3093.75,12.78
+2020,53,DF,Distrito Federal,Centro-Oeste,5645.0,14.85
+2021,11,RO,Rondônia,Norte,2620.75,8.9
+2021,12,AC,Acre,Norte,2631.0,15.3
+2021,13,AM,Amazonas,Norte,2247.5,15.02
+2021,14,RR,Roraima,Norte,2758.25,12.08
+2021,15,PA,Pará,Norte,2196.25,12.5
+2021,16,AP,Amapá,Norte,2777.25,16.55
+2021,17,TO,Tocantins,Norte,2708.5,13.35
+2021,21,MA,Maranhão,Nordeste,1874.5,16.08
+2021,22,PI,Piauí,Nordeste,1961.75,13.62
+2021,23,CE,Ceará,Nordeste,2205.75,13.45
+2021,24,RN,Rio Grande do Norte,Nordeste,2435.0,14.85
+2021,25,PB,Paraíba,Nordeste,2197.5,14.8
+2021,26,PE,Pernambuco,Nordeste,2214.5,19.92
+2021,27,AL,Alagoas,Nordeste,2140.0,17.82
+2021,28,SE,Sergipe,Nordeste,2255.5,18.03
+2021,29,BA,Bahia,Nordeste,2002.25,19.5
+2021,31,MG,Minas Gerais,Sudeste,2766.5,11.72
+2021,32,ES,Espírito Santo,Sudeste,2991.75,11.18
+2021,33,RJ,Rio de Janeiro,Sudeste,3882.0,16.92
+2021,35,SP,São Paulo,Sudeste,3952.5,13.48
+2021,41,PR,Paraná,Sul,3359.25,8.38
+2021,42,SC,Santa Catarina,Sul,3578.25,5.5
+2021,43,RS,Rio Grande do Sul,Sul,3485.5,8.7
+2021,50,MS,Mato Grosso do Sul,Centro-Oeste,3241.5,8.68
+2021,51,MT,Mato Grosso,Centro-Oeste,3159.25,7.98
+2021,52,GO,Goiás,Centro-Oeste,2970.0,11.35
+2021,53,DF,Distrito Federal,Centro-Oeste,5409.5,14.02
+2022,11,RO,Rondônia,Norte,2811.5,4.88
+2022,12,AC,Acre,Norte,2676.0,11.58
+2022,13,AM,Amazonas,Norte,2379.75,10.78
+2022,14,RR,Roraima,Norte,2831.0,6.12
+2022,15,PA,Pará,Norte,2236.0,9.55
+2022,16,AP,Amapá,Norte,2721.5,12.48
+2022,17,TO,Tocantins,Norte,2776.25,6.4
+2022,21,MA,Maranhão,Nordeste,1908.0,10.5
+2022,22,PI,Piauí,Nordeste,2139.5,10.15
+2022,23,CE,Ceará,Nordeste,2093.25,9.48
+2022,24,RN,Rio Grande do Norte,Nordeste,2339.75,11.68
+2022,25,PB,Paraíba,Nordeste,2164.0,11.95
+2022,26,PE,Pernambuco,Nordeste,2127.75,14.25
+2022,27,AL,Alagoas,Nordeste,2091.25,11.25
+2022,28,SE,Sergipe,Nordeste,2133.75,13.05
+2022,29,BA,Bahia,Nordeste,1962.5,15.35
+2022,31,MG,Minas Gerais,Sudeste,2750.0,7.18
+2022,32,ES,Espírito Santo,Sudeste,3106.0,7.98
+2022,33,RJ,Rio de Janeiro,Sudeste,3786.0,12.8
+2022,35,SP,São Paulo,Sudeste,3877.25,9.1
+2022,41,PR,Paraná,Sul,3304.5,5.85
+2022,42,SC,Santa Catarina,Sul,3547.25,3.92
+2022,43,RS,Rio Grande do Sul,Sul,3476.0,6.07
+2022,50,MS,Mato Grosso do Sul,Centro-Oeste,3465.25,5.03
+2022,51,MT,Mato Grosso,Centro-Oeste,3443.75,4.3
+2022,52,GO,Goiás,Centro-Oeste,3025.25,7.2
+2022,53,DF,Distrito Federal,Centro-Oeste,5306.75,11.38
+2023,11,RO,Rondônia,Norte,2952.25,2.85
+2023,12,AC,Acre,Norte,2661.5,7.95
+2023,13,AM,Amazonas,Norte,2460.25,9.65
+2023,14,RR,Roraima,Norte,3042.0,6.65
+2023,15,PA,Pará,Norte,2381.75,8.52
+2023,16,AP,Amapá,Norte,2895.25,12.75
+2023,17,TO,Tocantins,Norte,2863.5,6.12
+2023,21,MA,Maranhão,Nordeste,2041.75,8.22
+2023,22,PI,Piauí,Nordeste,2422.5,10.32
+2023,23,CE,Ceará,Nordeste,2169.25,9.05
+2023,24,RN,Rio Grande do Norte,Nordeste,2415.0,10.3
+2023,25,PB,Paraíba,Nordeste,2367.75,10.1
+2023,26,PE,Pernambuco,Nordeste,2308.0,13.4
+2023,27,AL,Alagoas,Nordeste,2174.75,9.55
+2023,28,SE,Sergipe,Nordeste,2244.25,10.88
+2023,29,BA,Bahia,Nordeste,2044.25,13.42
+2023,31,MG,Minas Gerais,Sudeste,3013.5,6.08
+2023,32,ES,Espírito Santo,Sudeste,3196.5,6.08
+2023,33,RJ,Rio de Janeiro,Sudeste,3969.75,11.0
+2023,35,SP,São Paulo,Sudeste,4036.5,7.6
+2023,41,PR,Paraná,Sul,3436.75,4.9
+2023,42,SC,Santa Catarina,Sul,3662.75,3.55
+2023,43,RS,Rio Grande do Sul,Sul,3568.5,5.32
+2023,50,MS,Mato Grosso do Sul,Centro-Oeste,3628.5,4.25
+2023,51,MT,Mato Grosso,Centro-Oeste,3613.0,3.48
+2023,52,GO,Goiás,Centro-Oeste,3336.0,6.15
+2023,53,DF,Distrito Federal,Centro-Oeste,5455.5,9.85
+2024,11,RO,Rondônia,Norte,3173.75,2.95
+2024,12,AC,Acre,Norte,2722.25,7.7
+2024,13,AM,Amazonas,Norte,2501.75,8.57
+2024,14,RR,Roraima,Norte,2932.75,6.9
+2024,15,PA,Pará,Norte,2459.75,7.5
+2024,16,AP,Amapá,Norte,2954.75,9.2
+2024,17,TO,Tocantins,Norte,2911.0,5.15
+2024,21,MA,Maranhão,Nordeste,2177.0,7.57
+2024,22,PI,Piauí,Nordeste,2375.0,8.28
+2024,23,CE,Ceará,Nordeste,2252.0,7.35
+2024,24,RN,Rio Grande do Norte,Nordeste,2673.75,9.15
+2024,25,PB,Paraíba,Nordeste,2474.75,8.72
+2024,26,PE,Pernambuco,Nordeste,2422.75,11.22
+2024,27,AL,Alagoas,Nordeste,2331.25,8.5
+2024,28,SE,Sergipe,Nordeste,2414.75,9.0
+2024,29,BA,Bahia,Nordeste,2223.0,11.18
+2024,31,MG,Minas Gerais,Sudeste,3113.0,5.22
+2024,32,ES,Espírito Santo,Sudeste,3439.0,4.62
+2024,33,RJ,Rio de Janeiro,Sudeste,3984.75,9.2
+2024,35,SP,São Paulo,Sudeste,4237.0,6.45
+2024,41,PR,Paraná,Sul,3679.75,4.1
+2024,42,SC,Santa Catarina,Sul,3836.25,3.15
+2024,43,RS,Rio Grande do Sul,Sul,3751.0,5.32
+2024,50,MS,Mato Grosso do Sul,Centro-Oeste,3589.0,3.97
+2024,51,MT,Mato Grosso,Centro-Oeste,3761.5,2.97
+2024,52,GO,Goiás,Centro-Oeste,3457.0,5.35
+2024,53,DF,Distrito Federal,Centro-Oeste,5594.75,9.33
+2025,11,RO,Rondônia,Norte,3286.5,2.65
+2025,12,AC,Acre,Norte,2799.75,7.32
+2025,13,AM,Amazonas,Norte,2608.25,8.15
+2025,14,RR,Roraima,Norte,3231.0,5.7
+2025,15,PA,Pará,Norte,2517.0,6.98
+2025,16,AP,Amapá,Norte,3154.0,8.15
+2025,17,TO,Tocantins,Norte,3129.75,4.88
+2025,21,MA,Maranhão,Nordeste,2193.25,6.6
+2025,22,PI,Piauí,Nordeste,2439.25,8.55
+2025,23,CE,Ceará,Nordeste,2380.75,6.5
+2025,24,RN,Rio Grande do Norte,Nordeste,2794.75,7.9
+2025,25,PB,Paraíba,Nordeste,2494.0,7.1
+2025,26,PE,Pernambuco,Nordeste,2719.75,10.2
+2025,27,AL,Alagoas,Nordeste,2510.25,8.05
+2025,28,SE,Sergipe,Nordeste,2701.5,8.15
+2025,29,BA,Bahia,Nordeste,2291.25,9.18
+2025,31,MG,Minas Gerais,Sudeste,3252.25,4.4
+2025,32,ES,Espírito Santo,Sudeste,3516.75,3.02
+2025,33,RJ,Rio de Janeiro,Sudeste,4223.5,7.95
+2025,35,SP,São Paulo,Sudeste,4292.5,5.32
+2025,41,PR,Paraná,Sul,3956.75,3.62
+2025,42,SC,Santa Catarina,Sul,4234.5,2.42
+2025,43,RS,Rio Grande do Sul,Sul,3912.5,4.35
+2025,50,MS,Mato Grosso do Sul,Centro-Oeste,3678.0,3.05
+2025,51,MT,Mato Grosso,Centro-Oeste,3805.0,2.75
+2025,52,GO,Goiás,Centro-Oeste,3594.25,4.53
+2025,53,DF,Distrito Federal,Centro-Oeste,6067.75,8.18

@@ -1,0 +1,2971 @@
+ano,cod_ibge,sigla,uf_nome,regiao,setor,renda_media_real
+2015,11,RO,Rondônia,Norte,"Adm. Pública, Saúde e Educação",3950.25
+2015,11,RO,Rondônia,Norte,Agropecuária,1953.5
+2015,11,RO,Rondônia,Norte,Alojamento e Alimentação,2077.25
+2015,11,RO,Rondônia,Norte,Comércio e Reparação,2482.0
+2015,11,RO,Rondônia,Norte,Construção,2348.0
+2015,11,RO,Rondônia,Norte,Indústria Geral,2510.25
+2015,11,RO,Rondônia,Norte,Informação e Finanças,3265.5
+2015,11,RO,Rondônia,Norte,Outros Serviços,2152.5
+2015,11,RO,Rondônia,Norte,Serviços Domésticos,1048.75
+2015,11,RO,Rondônia,Norte,Transporte e Logística,3334.0
+2015,12,AC,Acre,Norte,"Adm. Pública, Saúde e Educação",4398.25
+2015,12,AC,Acre,Norte,Agropecuária,1415.75
+2015,12,AC,Acre,Norte,Alojamento e Alimentação,2207.5
+2015,12,AC,Acre,Norte,Comércio e Reparação,2448.0
+2015,12,AC,Acre,Norte,Construção,1936.5
+2015,12,AC,Acre,Norte,Indústria Geral,1823.75
+2015,12,AC,Acre,Norte,Informação e Finanças,2815.75
+2015,12,AC,Acre,Norte,Outros Serviços,2169.5
+2015,12,AC,Acre,Norte,Serviços Domésticos,1021.0
+2015,12,AC,Acre,Norte,Transporte e Logística,2629.5
+2015,13,AM,Amazonas,Norte,"Adm. Pública, Saúde e Educação",4261.5
+2015,13,AM,Amazonas,Norte,Agropecuária,977.5
+2015,13,AM,Amazonas,Norte,Alojamento e Alimentação,1990.5
+2015,13,AM,Amazonas,Norte,Comércio e Reparação,2566.5
+2015,13,AM,Amazonas,Norte,Construção,2454.5
+2015,13,AM,Amazonas,Norte,Indústria Geral,2847.25
+2015,13,AM,Amazonas,Norte,Informação e Finanças,3530.75
+2015,13,AM,Amazonas,Norte,Outros Serviços,2177.5
+2015,13,AM,Amazonas,Norte,Serviços Domésticos,1138.25
+2015,13,AM,Amazonas,Norte,Transporte e Logística,2589.0
+2015,14,RR,Roraima,Norte,"Adm. Pública, Saúde e Educação",5274.0
+2015,14,RR,Roraima,Norte,Agropecuária,1677.25
+2015,14,RR,Roraima,Norte,Alojamento e Alimentação,2130.25
+2015,14,RR,Roraima,Norte,Comércio e Reparação,2401.5
+2015,14,RR,Roraima,Norte,Construção,1979.25
+2015,14,RR,Roraima,Norte,Indústria Geral,3050.0
+2015,14,RR,Roraima,Norte,Informação e Finanças,3030.5
+2015,14,RR,Roraima,Norte,Outros Serviços,2167.25
+2015,14,RR,Roraima,Norte,Serviços Domésticos,1129.0
+2015,14,RR,Roraima,Norte,Transporte e Logística,3153.75
+2015,15,PA,Pará,Norte,"Adm. Pública, Saúde e Educação",3377.25
+2015,15,PA,Pará,Norte,Agropecuária,1267.75
+2015,15,PA,Pará,Norte,Alojamento e Alimentação,1600.25
+2015,15,PA,Pará,Norte,Comércio e Reparação,1925.25
+2015,15,PA,Pará,Norte,Construção,2003.5
+2015,15,PA,Pará,Norte,Indústria Geral,2003.75
+2015,15,PA,Pará,Norte,Informação e Finanças,3074.5
+2015,15,PA,Pará,Norte,Outros Serviços,1550.0
+2015,15,PA,Pará,Norte,Serviços Domésticos,959.75
+2015,15,PA,Pará,Norte,Transporte e Logística,2405.0
+2015,16,AP,Amapá,Norte,"Adm. Pública, Saúde e Educação",5378.25
+2015,16,AP,Amapá,Norte,Agropecuária,1222.75
+2015,16,AP,Amapá,Norte,Alojamento e Alimentação,2030.5
+2015,16,AP,Amapá,Norte,Comércio e Reparação,2291.25
+2015,16,AP,Amapá,Norte,Construção,2319.5
+2015,16,AP,Amapá,Norte,Indústria Geral,2148.25
+2015,16,AP,Amapá,Norte,Informação e Finanças,3160.0
+2015,16,AP,Amapá,Norte,Outros Serviços,1818.0
+2015,16,AP,Amapá,Norte,Serviços Domésticos,1186.0
+2015,16,AP,Amapá,Norte,Transporte e Logística,2388.75
+2015,17,TO,Tocantins,Norte,"Adm. Pública, Saúde e Educação",3866.25
+2015,17,TO,Tocantins,Norte,Agropecuária,1849.0
+2015,17,TO,Tocantins,Norte,Alojamento e Alimentação,2015.75
+2015,17,TO,Tocantins,Norte,Comércio e Reparação,2573.0
+2015,17,TO,Tocantins,Norte,Construção,2360.5
+2015,17,TO,Tocantins,Norte,Indústria Geral,2368.5
+2015,17,TO,Tocantins,Norte,Informação e Finanças,4115.25
+2015,17,TO,Tocantins,Norte,Outros Serviços,2225.0
+2015,17,TO,Tocantins,Norte,Serviços Domésticos,926.75
+2015,17,TO,Tocantins,Norte,Transporte e Logística,2866.25
+2015,21,MA,Maranhão,Nordeste,"Adm. Pública, Saúde e Educação",2739.25
+2015,21,MA,Maranhão,Nordeste,Agropecuária,700.75
+2015,21,MA,Maranhão,Nordeste,Alojamento e Alimentação,1309.0
+2015,21,MA,Maranhão,Nordeste,Comércio e Reparação,1733.5
+2015,21,MA,Maranhão,Nordeste,Construção,1717.5
+2015,21,MA,Maranhão,Nordeste,Indústria Geral,1921.5
+2015,21,MA,Maranhão,Nordeste,Informação e Finanças,2746.0
+2015,21,MA,Maranhão,Nordeste,Outros Serviços,1443.25
+2015,21,MA,Maranhão,Nordeste,Serviços Domésticos,803.5
+2015,21,MA,Maranhão,Nordeste,Transporte e Logística,1994.5
+2015,22,PI,Piauí,Nordeste,"Adm. Pública, Saúde e Educação",3873.5
+2015,22,PI,Piauí,Nordeste,Agropecuária,524.25
+2015,22,PI,Piauí,Nordeste,Alojamento e Alimentação,1497.75
+2015,22,PI,Piauí,Nordeste,Comércio e Reparação,1839.5
+2015,22,PI,Piauí,Nordeste,Construção,1865.0
+2015,22,PI,Piauí,Nordeste,Indústria Geral,1755.5
+2015,22,PI,Piauí,Nordeste,Informação e Finanças,3092.75
+2015,22,PI,Piauí,Nordeste,Outros Serviços,1452.5
+2015,22,PI,Piauí,Nordeste,Serviços Domésticos,788.75
+2015,22,PI,Piauí,Nordeste,Transporte e Logística,2402.0
+2015,23,CE,Ceará,Nordeste,"Adm. Pública, Saúde e Educação",3555.0
+2015,23,CE,Ceará,Nordeste,Agropecuária,754.75
+2015,23,CE,Ceará,Nordeste,Alojamento e Alimentação,1848.5
+2015,23,CE,Ceará,Nordeste,Comércio e Reparação,1984.75
+2015,23,CE,Ceará,Nordeste,Construção,1869.25
+2015,23,CE,Ceará,Nordeste,Indústria Geral,1952.75
+2015,23,CE,Ceará,Nordeste,Informação e Finanças,3318.5
+2015,23,CE,Ceará,Nordeste,Outros Serviços,1836.5
+2015,23,CE,Ceará,Nordeste,Serviços Domésticos,954.0
+2015,23,CE,Ceará,Nordeste,Transporte e Logística,2555.25
+2015,24,RN,Rio Grande do Norte,Nordeste,"Adm. Pública, Saúde e Educação",3804.0
+2015,24,RN,Rio Grande do Norte,Nordeste,Agropecuária,1037.75
+2015,24,RN,Rio Grande do Norte,Nordeste,Alojamento e Alimentação,2022.5
+2015,24,RN,Rio Grande do Norte,Nordeste,Comércio e Reparação,2042.5
+2015,24,RN,Rio Grande do Norte,Nordeste,Construção,2164.5
+2015,24,RN,Rio Grande do Norte,Nordeste,Indústria Geral,2061.25
+2015,24,RN,Rio Grande do Norte,Nordeste,Informação e Finanças,2855.25
+2015,24,RN,Rio Grande do Norte,Nordeste,Outros Serviços,1868.25
+2015,24,RN,Rio Grande do Norte,Nordeste,Serviços Domésticos,920.25
+2015,24,RN,Rio Grande do Norte,Nordeste,Transporte e Logística,2454.5
+2015,25,PB,Paraíba,Nordeste,"Adm. Pública, Saúde e Educação",3689.75
+2015,25,PB,Paraíba,Nordeste,Agropecuária,867.0
+2015,25,PB,Paraíba,Nordeste,Alojamento e Alimentação,1626.5
+2015,25,PB,Paraíba,Nordeste,Comércio e Reparação,1904.0
+2015,25,PB,Paraíba,Nordeste,Construção,1769.0
+2015,25,PB,Paraíba,Nordeste,Indústria Geral,1776.5
+2015,25,PB,Paraíba,Nordeste,Informação e Finanças,3224.25
+2015,25,PB,Paraíba,Nordeste,Outros Serviços,1674.0
+2015,25,PB,Paraíba,Nordeste,Serviços Domésticos,881.0
+2015,25,PB,Paraíba,Nordeste,Transporte e Logística,2058.75
+2015,26,PE,Pernambuco,Nordeste,"Adm. Pública, Saúde e Educação",4113.5
+2015,26,PE,Pernambuco,Nordeste,Agropecuária,990.0
+2015,26,PE,Pernambuco,Nordeste,Alojamento e Alimentação,1884.0
+2015,26,PE,Pernambuco,Nordeste,Comércio e Reparação,2333.0
+2015,26,PE,Pernambuco,Nordeste,Construção,2094.5
+2015,26,PE,Pernambuco,Nordeste,Indústria Geral,2316.75
+2015,26,PE,Pernambuco,Nordeste,Informação e Finanças,3663.5
+2015,26,PE,Pernambuco,Nordeste,Outros Serviços,1980.75
+2015,26,PE,Pernambuco,Nordeste,Serviços Domésticos,1043.75
+2015,26,PE,Pernambuco,Nordeste,Transporte e Logística,2507.5
+2015,27,AL,Alagoas,Nordeste,"Adm. Pública, Saúde e Educação",3563.5
+2015,27,AL,Alagoas,Nordeste,Agropecuária,1169.25
+2015,27,AL,Alagoas,Nordeste,Alojamento e Alimentação,1753.75
+2015,27,AL,Alagoas,Nordeste,Comércio e Reparação,1854.25
+2015,27,AL,Alagoas,Nordeste,Construção,1647.5
+2015,27,AL,Alagoas,Nordeste,Indústria Geral,2188.25
+2015,27,AL,Alagoas,Nordeste,Informação e Finanças,2746.0
+2015,27,AL,Alagoas,Nordeste,Outros Serviços,1920.25
+2015,27,AL,Alagoas,Nordeste,Serviços Domésticos,960.25
+2015,27,AL,Alagoas,Nordeste,Transporte e Logística,2434.0
+2015,28,SE,Sergipe,Nordeste,"Adm. Pública, Saúde e Educação",4305.0
+2015,28,SE,Sergipe,Nordeste,Agropecuária,956.75
+2015,28,SE,Sergipe,Nordeste,Alojamento e Alimentação,1651.75
+2015,28,SE,Sergipe,Nordeste,Comércio e Reparação,2106.0
+2015,28,SE,Sergipe,Nordeste,Construção,1958.25
+2015,28,SE,Sergipe,Nordeste,Indústria Geral,2470.25
+2015,28,SE,Sergipe,Nordeste,Informação e Finanças,3256.0
+2015,28,SE,Sergipe,Nordeste,Outros Serviços,1845.0
+2015,28,SE,Sergipe,Nordeste,Serviços Domésticos,1003.5
+2015,28,SE,Sergipe,Nordeste,Transporte e Logística,2336.25
+2015,29,BA,Bahia,Nordeste,"Adm. Pública, Saúde e Educação",3516.75
+2015,29,BA,Bahia,Nordeste,Agropecuária,953.0
+2015,29,BA,Bahia,Nordeste,Alojamento e Alimentação,1708.5
+2015,29,BA,Bahia,Nordeste,Comércio e Reparação,1945.25
+2015,29,BA,Bahia,Nordeste,Construção,1890.75
+2015,29,BA,Bahia,Nordeste,Indústria Geral,2379.25
+2015,29,BA,Bahia,Nordeste,Informação e Finanças,3368.75
+2015,29,BA,Bahia,Nordeste,Outros Serviços,1773.5
+2015,29,BA,Bahia,Nordeste,Serviços Domésticos,804.25
+2015,29,BA,Bahia,Nordeste,Transporte e Logística,2402.75
+2015,31,MG,Minas Gerais,Sudeste,"Adm. Pública, Saúde e Educação",4126.75
+2015,31,MG,Minas Gerais,Sudeste,Agropecuária,1978.25
+2015,31,MG,Minas Gerais,Sudeste,Alojamento e Alimentação,2066.0
+2015,31,MG,Minas Gerais,Sudeste,Comércio e Reparação,2423.5
+2015,31,MG,Minas Gerais,Sudeste,Construção,2667.0
+2015,31,MG,Minas Gerais,Sudeste,Indústria Geral,2897.5
+2015,31,MG,Minas Gerais,Sudeste,Informação e Finanças,3846.75
+2015,31,MG,Minas Gerais,Sudeste,Outros Serviços,2150.75
+2015,31,MG,Minas Gerais,Sudeste,Serviços Domésticos,1197.25
+2015,31,MG,Minas Gerais,Sudeste,Transporte e Logística,3458.5
+2015,32,ES,Espírito Santo,Sudeste,"Adm. Pública, Saúde e Educação",4261.0
+2015,32,ES,Espírito Santo,Sudeste,Agropecuária,2238.0
+2015,32,ES,Espírito Santo,Sudeste,Alojamento e Alimentação,2278.5
+2015,32,ES,Espírito Santo,Sudeste,Comércio e Reparação,2877.5
+2015,32,ES,Espírito Santo,Sudeste,Construção,2767.75
+2015,32,ES,Espírito Santo,Sudeste,Indústria Geral,3477.0
+2015,32,ES,Espírito Santo,Sudeste,Informação e Finanças,3895.0
+2015,32,ES,Espírito Santo,Sudeste,Outros Serviços,2623.0
+2015,32,ES,Espírito Santo,Sudeste,Serviços Domésticos,1276.5
+2015,32,ES,Espírito Santo,Sudeste,Transporte e Logística,3421.0
+2015,33,RJ,Rio de Janeiro,Sudeste,"Adm. Pública, Saúde e Educação",4969.75
+2015,33,RJ,Rio de Janeiro,Sudeste,Agropecuária,2312.75
+2015,33,RJ,Rio de Janeiro,Sudeste,Alojamento e Alimentação,2422.25
+2015,33,RJ,Rio de Janeiro,Sudeste,Comércio e Reparação,2769.25
+2015,33,RJ,Rio de Janeiro,Sudeste,Construção,2736.75
+2015,33,RJ,Rio de Janeiro,Sudeste,Indústria Geral,3840.25
+2015,33,RJ,Rio de Janeiro,Sudeste,Informação e Finanças,4430.5
+2015,33,RJ,Rio de Janeiro,Sudeste,Outros Serviços,2811.0
+2015,33,RJ,Rio de Janeiro,Sudeste,Serviços Domésticos,1570.0
+2015,33,RJ,Rio de Janeiro,Sudeste,Transporte e Logística,3472.0
+2015,35,SP,São Paulo,Sudeste,"Adm. Pública, Saúde e Educação",5670.75
+2015,35,SP,São Paulo,Sudeste,Agropecuária,3227.0
+2015,35,SP,São Paulo,Sudeste,Alojamento e Alimentação,3052.25
+2015,35,SP,São Paulo,Sudeste,Comércio e Reparação,3597.25
+2015,35,SP,São Paulo,Sudeste,Construção,3448.0
+2015,35,SP,São Paulo,Sudeste,Indústria Geral,4456.25
+2015,35,SP,São Paulo,Sudeste,Informação e Finanças,6127.75
+2015,35,SP,São Paulo,Sudeste,Outros Serviços,3365.0
+2015,35,SP,São Paulo,Sudeste,Serviços Domésticos,1687.75
+2015,35,SP,São Paulo,Sudeste,Transporte e Logística,4134.25
+2015,41,PR,Paraná,Sul,"Adm. Pública, Saúde e Educação",4809.75
+2015,41,PR,Paraná,Sul,Agropecuária,2943.5
+2015,41,PR,Paraná,Sul,Alojamento e Alimentação,2472.75
+2015,41,PR,Paraná,Sul,Comércio e Reparação,3283.25
+2015,41,PR,Paraná,Sul,Construção,3102.5
+2015,41,PR,Paraná,Sul,Indústria Geral,3232.5
+2015,41,PR,Paraná,Sul,Informação e Finanças,4606.0
+2015,41,PR,Paraná,Sul,Outros Serviços,3211.75
+2015,41,PR,Paraná,Sul,Serviços Domésticos,1416.25
+2015,41,PR,Paraná,Sul,Transporte e Logística,3662.25
+2015,42,SC,Santa Catarina,Sul,"Adm. Pública, Saúde e Educação",4774.0
+2015,42,SC,Santa Catarina,Sul,Agropecuária,2834.75
+2015,42,SC,Santa Catarina,Sul,Alojamento e Alimentação,2809.5
+2015,42,SC,Santa Catarina,Sul,Comércio e Reparação,3202.25
+2015,42,SC,Santa Catarina,Sul,Construção,3384.0
+2015,42,SC,Santa Catarina,Sul,Indústria Geral,3201.5
+2015,42,SC,Santa Catarina,Sul,Informação e Finanças,4179.75
+2015,42,SC,Santa Catarina,Sul,Outros Serviços,3224.5
+2015,42,SC,Santa Catarina,Sul,Serviços Domésticos,1711.0
+2015,42,SC,Santa Catarina,Sul,Transporte e Logística,3634.0
+2015,43,RS,Rio Grande do Sul,Sul,"Adm. Pública, Saúde e Educação",4977.0
+2015,43,RS,Rio Grande do Sul,Sul,Agropecuária,3067.5
+2015,43,RS,Rio Grande do Sul,Sul,Alojamento e Alimentação,2175.75
+2015,43,RS,Rio Grande do Sul,Sul,Comércio e Reparação,2869.25
+2015,43,RS,Rio Grande do Sul,Sul,Construção,2862.75
+2015,43,RS,Rio Grande do Sul,Sul,Indústria Geral,3314.25
+2015,43,RS,Rio Grande do Sul,Sul,Informação e Finanças,4316.0
+2015,43,RS,Rio Grande do Sul,Sul,Outros Serviços,2764.0
+2015,43,RS,Rio Grande do Sul,Sul,Serviços Domésticos,1417.0
+2015,43,RS,Rio Grande do Sul,Sul,Transporte e Logística,3531.75
+2015,50,MS,Mato Grosso do Sul,Centro-Oeste,"Adm. Pública, Saúde e Educação",4763.5
+2015,50,MS,Mato Grosso do Sul,Centro-Oeste,Agropecuária,2936.25
+2015,50,MS,Mato Grosso do Sul,Centro-Oeste,Alojamento e Alimentação,2283.75
+2015,50,MS,Mato Grosso do Sul,Centro-Oeste,Comércio e Reparação,2760.0
+2015,50,MS,Mato Grosso do Sul,Centro-Oeste,Construção,2765.75
+2015,50,MS,Mato Grosso do Sul,Centro-Oeste,Indústria Geral,2704.0
+2015,50,MS,Mato Grosso do Sul,Centro-Oeste,Informação e Finanças,3773.0
+2015,50,MS,Mato Grosso do Sul,Centro-Oeste,Outros Serviços,2367.25
+2015,50,MS,Mato Grosso do Sul,Centro-Oeste,Serviços Domésticos,1302.5
+2015,50,MS,Mato Grosso do Sul,Centro-Oeste,Transporte e Logística,3430.0
+2015,51,MT,Mato Grosso,Centro-Oeste,"Adm. Pública, Saúde e Educação",4437.75
+2015,51,MT,Mato Grosso,Centro-Oeste,Agropecuária,3006.75
+2015,51,MT,Mato Grosso,Centro-Oeste,Alojamento e Alimentação,2541.75
+2015,51,MT,Mato Grosso,Centro-Oeste,Comércio e Reparação,3034.25
+2015,51,MT,Mato Grosso,Centro-Oeste,Construção,3090.5
+2015,51,MT,Mato Grosso,Centro-Oeste,Indústria Geral,2904.5
+2015,51,MT,Mato Grosso,Centro-Oeste,Informação e Finanças,4113.0
+2015,51,MT,Mato Grosso,Centro-Oeste,Outros Serviços,2564.25
+2015,51,MT,Mato Grosso,Centro-Oeste,Serviços Domésticos,1254.0
+2015,51,MT,Mato Grosso,Centro-Oeste,Transporte e Logística,3796.75
+2015,52,GO,Goiás,Centro-Oeste,"Adm. Pública, Saúde e Educação",4227.5
+2015,52,GO,Goiás,Centro-Oeste,Agropecuária,3021.25
+2015,52,GO,Goiás,Centro-Oeste,Alojamento e Alimentação,2397.5
+2015,52,GO,Goiás,Centro-Oeste,Comércio e Reparação,2887.5
+2015,52,GO,Goiás,Centro-Oeste,Construção,2719.25
+2015,52,GO,Goiás,Centro-Oeste,Indústria Geral,2715.5
+2015,52,GO,Goiás,Centro-Oeste,Informação e Finanças,3956.75
+2015,52,GO,Goiás,Centro-Oeste,Outros Serviços,2515.25
+2015,52,GO,Goiás,Centro-Oeste,Serviços Domésticos,1362.25
+2015,52,GO,Goiás,Centro-Oeste,Transporte e Logística,3378.0
+2015,53,DF,Distrito Federal,Centro-Oeste,"Adm. Pública, Saúde e Educação",10844.75
+2015,53,DF,Distrito Federal,Centro-Oeste,Agropecuária,4389.0
+2015,53,DF,Distrito Federal,Centro-Oeste,Alojamento e Alimentação,3008.75
+2015,53,DF,Distrito Federal,Centro-Oeste,Comércio e Reparação,3448.25
+2015,53,DF,Distrito Federal,Centro-Oeste,Construção,3211.75
+2015,53,DF,Distrito Federal,Centro-Oeste,Indústria Geral,4416.5
+2015,53,DF,Distrito Federal,Centro-Oeste,Informação e Finanças,5769.75
+2015,53,DF,Distrito Federal,Centro-Oeste,Outros Serviços,3495.25
+2015,53,DF,Distrito Federal,Centro-Oeste,Serviços Domésticos,1680.25
+2015,53,DF,Distrito Federal,Centro-Oeste,Transporte e Logística,4792.25
+2016,11,RO,Rondônia,Norte,"Adm. Pública, Saúde e Educação",3959.0
+2016,11,RO,Rondônia,Norte,Agropecuária,1971.25
+2016,11,RO,Rondônia,Norte,Alojamento e Alimentação,1818.0
+2016,11,RO,Rondônia,Norte,Comércio e Reparação,2210.5
+2016,11,RO,Rondônia,Norte,Construção,2155.75
+2016,11,RO,Rondônia,Norte,Indústria Geral,2287.5
+2016,11,RO,Rondônia,Norte,Informação e Finanças,3369.5
+2016,11,RO,Rondônia,Norte,Outros Serviços,2336.75
+2016,11,RO,Rondônia,Norte,Serviços Domésticos,1043.5
+2016,11,RO,Rondônia,Norte,Transporte e Logística,3042.5
+2016,12,AC,Acre,Norte,"Adm. Pública, Saúde e Educação",4330.5
+2016,12,AC,Acre,Norte,Agropecuária,1389.75
+2016,12,AC,Acre,Norte,Alojamento e Alimentação,2047.25
+2016,12,AC,Acre,Norte,Comércio e Reparação,2152.5
+2016,12,AC,Acre,Norte,Construção,1991.0
+2016,12,AC,Acre,Norte,Indústria Geral,1776.5
+2016,12,AC,Acre,Norte,Informação e Finanças,3032.5
+2016,12,AC,Acre,Norte,Outros Serviços,2215.75
+2016,12,AC,Acre,Norte,Serviços Domésticos,1021.25
+2016,12,AC,Acre,Norte,Transporte e Logística,2236.5
+2016,13,AM,Amazonas,Norte,"Adm. Pública, Saúde e Educação",4239.5
+2016,13,AM,Amazonas,Norte,Agropecuária,811.25
+2016,13,AM,Amazonas,Norte,Alojamento e Alimentação,1782.25
+2016,13,AM,Amazonas,Norte,Comércio e Reparação,2155.75
+2016,13,AM,Amazonas,Norte,Construção,1966.5
+2016,13,AM,Amazonas,Norte,Indústria Geral,2685.5
+2016,13,AM,Amazonas,Norte,Informação e Finanças,3283.5
+2016,13,AM,Amazonas,Norte,Outros Serviços,2078.25
+2016,13,AM,Amazonas,Norte,Serviços Domésticos,1127.5
+2016,13,AM,Amazonas,Norte,Transporte e Logística,2175.0
+2016,14,RR,Roraima,Norte,"Adm. Pública, Saúde e Educação",5333.75
+2016,14,RR,Roraima,Norte,Agropecuária,1567.75
+2016,14,RR,Roraima,Norte,Alojamento e Alimentação,1907.5
+2016,14,RR,Roraima,Norte,Comércio e Reparação,2256.25
+2016,14,RR,Roraima,Norte,Construção,1971.25
+2016,14,RR,Roraima,Norte,Indústria Geral,2721.0
+2016,14,RR,Roraima,Norte,Informação e Finanças,3449.5
+2016,14,RR,Roraima,Norte,Outros Serviços,2168.0
+2016,14,RR,Roraima,Norte,Serviços Domésticos,1163.25
+2016,14,RR,Roraima,Norte,Transporte e Logística,2749.5
+2016,15,PA,Pará,Norte,"Adm. Pública, Saúde e Educação",3505.5
+2016,15,PA,Pará,Norte,Agropecuária,1171.0
+2016,15,PA,Pará,Norte,Alojamento e Alimentação,1448.5
+2016,15,PA,Pará,Norte,Comércio e Reparação,1885.75
+2016,15,PA,Pará,Norte,Construção,1926.0
+2016,15,PA,Pará,Norte,Indústria Geral,2050.5
+2016,15,PA,Pará,Norte,Informação e Finanças,2913.0
+2016,15,PA,Pará,Norte,Outros Serviços,1515.25
+2016,15,PA,Pará,Norte,Serviços Domésticos,965.5
+2016,15,PA,Pará,Norte,Transporte e Logística,2321.5
+2016,16,AP,Amapá,Norte,"Adm. Pública, Saúde e Educação",5456.25
+2016,16,AP,Amapá,Norte,Agropecuária,1290.0
+2016,16,AP,Amapá,Norte,Alojamento e Alimentação,1995.75
+2016,16,AP,Amapá,Norte,Comércio e Reparação,2308.25
+2016,16,AP,Amapá,Norte,Construção,2273.75
+2016,16,AP,Amapá,Norte,Indústria Geral,2635.5
+2016,16,AP,Amapá,Norte,Informação e Finanças,3522.0
+2016,16,AP,Amapá,Norte,Outros Serviços,1792.25
+2016,16,AP,Amapá,Norte,Serviços Domésticos,1123.75
+2016,16,AP,Amapá,Norte,Transporte e Logística,2262.5
+2016,17,TO,Tocantins,Norte,"Adm. Pública, Saúde e Educação",3968.5
+2016,17,TO,Tocantins,Norte,Agropecuária,1916.25
+2016,17,TO,Tocantins,Norte,Alojamento e Alimentação,1966.5
+2016,17,TO,Tocantins,Norte,Comércio e Reparação,2389.75
+2016,17,TO,Tocantins,Norte,Construção,2287.0
+2016,17,TO,Tocantins,Norte,Indústria Geral,1968.0
+2016,17,TO,Tocantins,Norte,Informação e Finanças,3530.5
+2016,17,TO,Tocantins,Norte,Outros Serviços,2052.75
+2016,17,TO,Tocantins,Norte,Serviços Domésticos,987.75
+2016,17,TO,Tocantins,Norte,Transporte e Logística,2662.25
+2016,21,MA,Maranhão,Nordeste,"Adm. Pública, Saúde e Educação",2889.5
+2016,21,MA,Maranhão,Nordeste,Agropecuária,670.5
+2016,21,MA,Maranhão,Nordeste,Alojamento e Alimentação,1413.5
+2016,21,MA,Maranhão,Nordeste,Comércio e Reparação,1761.5
+2016,21,MA,Maranhão,Nordeste,Construção,1606.0
+2016,21,MA,Maranhão,Nordeste,Indústria Geral,1886.0
+2016,21,MA,Maranhão,Nordeste,Informação e Finanças,2751.75
+2016,21,MA,Maranhão,Nordeste,Outros Serviços,1466.75
+2016,21,MA,Maranhão,Nordeste,Serviços Domésticos,826.0
+2016,21,MA,Maranhão,Nordeste,Transporte e Logística,1829.0
+2016,22,PI,Piauí,Nordeste,"Adm. Pública, Saúde e Educação",4048.25
+2016,22,PI,Piauí,Nordeste,Agropecuária,542.5
+2016,22,PI,Piauí,Nordeste,Alojamento e Alimentação,1512.75
+2016,22,PI,Piauí,Nordeste,Comércio e Reparação,1684.5
+2016,22,PI,Piauí,Nordeste,Construção,1771.0
+2016,22,PI,Piauí,Nordeste,Indústria Geral,1872.5
+2016,22,PI,Piauí,Nordeste,Informação e Finanças,3145.0
+2016,22,PI,Piauí,Nordeste,Outros Serviços,1428.0
+2016,22,PI,Piauí,Nordeste,Serviços Domésticos,832.0
+2016,22,PI,Piauí,Nordeste,Transporte e Logística,2687.75
+2016,23,CE,Ceará,Nordeste,"Adm. Pública, Saúde e Educação",3680.75
+2016,23,CE,Ceará,Nordeste,Agropecuária,720.5
+2016,23,CE,Ceará,Nordeste,Alojamento e Alimentação,1748.25
+2016,23,CE,Ceará,Nordeste,Comércio e Reparação,1933.75
+2016,23,CE,Ceará,Nordeste,Construção,1924.25
+2016,23,CE,Ceará,Nordeste,Indústria Geral,1880.25
+2016,23,CE,Ceará,Nordeste,Informação e Finanças,3319.0
+2016,23,CE,Ceará,Nordeste,Outros Serviços,1894.0
+2016,23,CE,Ceará,Nordeste,Serviços Domésticos,936.75
+2016,23,CE,Ceará,Nordeste,Transporte e Logística,2340.5
+2016,24,RN,Rio Grande do Norte,Nordeste,"Adm. Pública, Saúde e Educação",4064.75
+2016,24,RN,Rio Grande do Norte,Nordeste,Agropecuária,1175.0
+2016,24,RN,Rio Grande do Norte,Nordeste,Alojamento e Alimentação,1569.0
+2016,24,RN,Rio Grande do Norte,Nordeste,Comércio e Reparação,1871.5
+2016,24,RN,Rio Grande do Norte,Nordeste,Construção,1925.5
+2016,24,RN,Rio Grande do Norte,Nordeste,Indústria Geral,1943.5
+2016,24,RN,Rio Grande do Norte,Nordeste,Informação e Finanças,3163.25
+2016,24,RN,Rio Grande do Norte,Nordeste,Outros Serviços,1650.5
+2016,24,RN,Rio Grande do Norte,Nordeste,Serviços Domésticos,987.25
+2016,24,RN,Rio Grande do Norte,Nordeste,Transporte e Logística,2258.5
+2016,25,PB,Paraíba,Nordeste,"Adm. Pública, Saúde e Educação",3709.0
+2016,25,PB,Paraíba,Nordeste,Agropecuária,800.0
+2016,25,PB,Paraíba,Nordeste,Alojamento e Alimentação,1580.25
+2016,25,PB,Paraíba,Nordeste,Comércio e Reparação,1876.25
+2016,25,PB,Paraíba,Nordeste,Construção,1682.25
+2016,25,PB,Paraíba,Nordeste,Indústria Geral,1681.75
+2016,25,PB,Paraíba,Nordeste,Informação e Finanças,3088.0
+2016,25,PB,Paraíba,Nordeste,Outros Serviços,1594.0
+2016,25,PB,Paraíba,Nordeste,Serviços Domésticos,837.0
+2016,25,PB,Paraíba,Nordeste,Transporte e Logística,2001.5
+2016,26,PE,Pernambuco,Nordeste,"Adm. Pública, Saúde e Educação",4022.0
+2016,26,PE,Pernambuco,Nordeste,Agropecuária,903.25
+2016,26,PE,Pernambuco,Nordeste,Alojamento e Alimentação,1819.5
+2016,26,PE,Pernambuco,Nordeste,Comércio e Reparação,2282.25
+2016,26,PE,Pernambuco,Nordeste,Construção,1976.75
+2016,26,PE,Pernambuco,Nordeste,Indústria Geral,1939.25
+2016,26,PE,Pernambuco,Nordeste,Informação e Finanças,3502.5
+2016,26,PE,Pernambuco,Nordeste,Outros Serviços,2093.5
+2016,26,PE,Pernambuco,Nordeste,Serviços Domésticos,1021.0
+2016,26,PE,Pernambuco,Nordeste,Transporte e Logística,2288.5
+2016,27,AL,Alagoas,Nordeste,"Adm. Pública, Saúde e Educação",3517.0
+2016,27,AL,Alagoas,Nordeste,Agropecuária,1036.5
+2016,27,AL,Alagoas,Nordeste,Alojamento e Alimentação,1740.75
+2016,27,AL,Alagoas,Nordeste,Comércio e Reparação,1854.0
+2016,27,AL,Alagoas,Nordeste,Construção,1671.25
+2016,27,AL,Alagoas,Nordeste,Indústria Geral,1883.5
+2016,27,AL,Alagoas,Nordeste,Informação e Finanças,2894.0
+2016,27,AL,Alagoas,Nordeste,Outros Serviços,1624.75
+2016,27,AL,Alagoas,Nordeste,Serviços Domésticos,961.25
+2016,27,AL,Alagoas,Nordeste,Transporte e Logística,2167.0
+2016,28,SE,Sergipe,Nordeste,"Adm. Pública, Saúde e Educação",4800.5
+2016,28,SE,Sergipe,Nordeste,Agropecuária,943.5
+2016,28,SE,Sergipe,Nordeste,Alojamento e Alimentação,1679.75
+2016,28,SE,Sergipe,Nordeste,Comércio e Reparação,1956.5
+2016,28,SE,Sergipe,Nordeste,Construção,1896.75
+2016,28,SE,Sergipe,Nordeste,Indústria Geral,2618.75
+2016,28,SE,Sergipe,Nordeste,Informação e Finanças,3345.5
+2016,28,SE,Sergipe,Nordeste,Outros Serviços,1889.5
+2016,28,SE,Sergipe,Nordeste,Serviços Domésticos,1010.25
+2016,28,SE,Sergipe,Nordeste,Transporte e Logística,2177.0
+2016,29,BA,Bahia,Nordeste,"Adm. Pública, Saúde e Educação",3378.5
+2016,29,BA,Bahia,Nordeste,Agropecuária,881.5
+2016,29,BA,Bahia,Nordeste,Alojamento e Alimentação,1712.0
+2016,29,BA,Bahia,Nordeste,Comércio e Reparação,1948.5
+2016,29,BA,Bahia,Nordeste,Construção,1795.75
+2016,29,BA,Bahia,Nordeste,Indústria Geral,2180.25
+2016,29,BA,Bahia,Nordeste,Informação e Finanças,3307.75
+2016,29,BA,Bahia,Nordeste,Outros Serviços,1652.75
+2016,29,BA,Bahia,Nordeste,Serviços Domésticos,801.25
+2016,29,BA,Bahia,Nordeste,Transporte e Logística,2218.0
+2016,31,MG,Minas Gerais,Sudeste,"Adm. Pública, Saúde e Educação",4046.75
+2016,31,MG,Minas Gerais,Sudeste,Agropecuária,1888.75
+2016,31,MG,Minas Gerais,Sudeste,Alojamento e Alimentação,1944.25
+2016,31,MG,Minas Gerais,Sudeste,Comércio e Reparação,2436.75
+2016,31,MG,Minas Gerais,Sudeste,Construção,2613.75
+2016,31,MG,Minas Gerais,Sudeste,Indústria Geral,2831.0
+2016,31,MG,Minas Gerais,Sudeste,Informação e Finanças,3752.75
+2016,31,MG,Minas Gerais,Sudeste,Outros Serviços,2072.5
+2016,31,MG,Minas Gerais,Sudeste,Serviços Domésticos,1233.75
+2016,31,MG,Minas Gerais,Sudeste,Transporte e Logística,3079.75
+2016,32,ES,Espírito Santo,Sudeste,"Adm. Pública, Saúde e Educação",4394.75
+2016,32,ES,Espírito Santo,Sudeste,Agropecuária,2149.25
+2016,32,ES,Espírito Santo,Sudeste,Alojamento e Alimentação,2215.0
+2016,32,ES,Espírito Santo,Sudeste,Comércio e Reparação,2794.25
+2016,32,ES,Espírito Santo,Sudeste,Construção,2671.75
+2016,32,ES,Espírito Santo,Sudeste,Indústria Geral,3448.0
+2016,32,ES,Espírito Santo,Sudeste,Informação e Finanças,3891.0
+2016,32,ES,Espírito Santo,Sudeste,Outros Serviços,2477.5
+2016,32,ES,Espírito Santo,Sudeste,Serviços Domésticos,1290.5
+2016,32,ES,Espírito Santo,Sudeste,Transporte e Logística,3197.5
+2016,33,RJ,Rio de Janeiro,Sudeste,"Adm. Pública, Saúde e Educação",4999.0
+2016,33,RJ,Rio de Janeiro,Sudeste,Agropecuária,2149.25
+2016,33,RJ,Rio de Janeiro,Sudeste,Alojamento e Alimentação,2377.75
+2016,33,RJ,Rio de Janeiro,Sudeste,Comércio e Reparação,2905.5
+2016,33,RJ,Rio de Janeiro,Sudeste,Construção,2674.25
+2016,33,RJ,Rio de Janeiro,Sudeste,Indústria Geral,3943.5
+2016,33,RJ,Rio de Janeiro,Sudeste,Informação e Finanças,4747.5
+2016,33,RJ,Rio de Janeiro,Sudeste,Outros Serviços,2626.75
+2016,33,RJ,Rio de Janeiro,Sudeste,Serviços Domésticos,1568.25
+2016,33,RJ,Rio de Janeiro,Sudeste,Transporte e Logística,3942.0
+2016,35,SP,São Paulo,Sudeste,"Adm. Pública, Saúde e Educação",5516.75
+2016,35,SP,São Paulo,Sudeste,Agropecuária,3020.25
+2016,35,SP,São Paulo,Sudeste,Alojamento e Alimentação,2883.5
+2016,35,SP,São Paulo,Sudeste,Comércio e Reparação,3437.25
+2016,35,SP,São Paulo,Sudeste,Construção,3693.5
+2016,35,SP,São Paulo,Sudeste,Indústria Geral,4325.5
+2016,35,SP,São Paulo,Sudeste,Informação e Finanças,6073.0
+2016,35,SP,São Paulo,Sudeste,Outros Serviços,2966.25
+2016,35,SP,São Paulo,Sudeste,Serviços Domésticos,1646.25
+2016,35,SP,São Paulo,Sudeste,Transporte e Logística,4033.5
+2016,41,PR,Paraná,Sul,"Adm. Pública, Saúde e Educação",4893.0
+2016,41,PR,Paraná,Sul,Agropecuária,2708.0
+2016,41,PR,Paraná,Sul,Alojamento e Alimentação,2414.25
+2016,41,PR,Paraná,Sul,Comércio e Reparação,3080.5
+2016,41,PR,Paraná,Sul,Construção,2879.0
+2016,41,PR,Paraná,Sul,Indústria Geral,3145.0
+2016,41,PR,Paraná,Sul,Informação e Finanças,4496.0
+2016,41,PR,Paraná,Sul,Outros Serviços,2766.0
+2016,41,PR,Paraná,Sul,Serviços Domésticos,1399.25
+2016,41,PR,Paraná,Sul,Transporte e Logística,3614.25
+2016,42,SC,Santa Catarina,Sul,"Adm. Pública, Saúde e Educação",4536.75
+2016,42,SC,Santa Catarina,Sul,Agropecuária,2773.5
+2016,42,SC,Santa Catarina,Sul,Alojamento e Alimentação,2693.25
+2016,42,SC,Santa Catarina,Sul,Comércio e Reparação,3106.0
+2016,42,SC,Santa Catarina,Sul,Construção,3269.25
+2016,42,SC,Santa Catarina,Sul,Indústria Geral,3054.75
+2016,42,SC,Santa Catarina,Sul,Informação e Finanças,4025.25
+2016,42,SC,Santa Catarina,Sul,Outros Serviços,3051.25
+2016,42,SC,Santa Catarina,Sul,Serviços Domésticos,1676.25
+2016,42,SC,Santa Catarina,Sul,Transporte e Logística,3572.25
+2016,43,RS,Rio Grande do Sul,Sul,"Adm. Pública, Saúde e Educação",5151.25
+2016,43,RS,Rio Grande do Sul,Sul,Agropecuária,3034.0
+2016,43,RS,Rio Grande do Sul,Sul,Alojamento e Alimentação,2290.25
+2016,43,RS,Rio Grande do Sul,Sul,Comércio e Reparação,2863.75
+2016,43,RS,Rio Grande do Sul,Sul,Construção,2817.0
+2016,43,RS,Rio Grande do Sul,Sul,Indústria Geral,3221.0
+2016,43,RS,Rio Grande do Sul,Sul,Informação e Finanças,4456.25
+2016,43,RS,Rio Grande do Sul,Sul,Outros Serviços,2713.0
+2016,43,RS,Rio Grande do Sul,Sul,Serviços Domésticos,1423.0
+2016,43,RS,Rio Grande do Sul,Sul,Transporte e Logística,3391.25
+2016,50,MS,Mato Grosso do Sul,Centro-Oeste,"Adm. Pública, Saúde e Educação",4552.75
+2016,50,MS,Mato Grosso do Sul,Centro-Oeste,Agropecuária,3067.25
+2016,50,MS,Mato Grosso do Sul,Centro-Oeste,Alojamento e Alimentação,2248.75
+2016,50,MS,Mato Grosso do Sul,Centro-Oeste,Comércio e Reparação,2901.0
+2016,50,MS,Mato Grosso do Sul,Centro-Oeste,Construção,2813.75
+2016,50,MS,Mato Grosso do Sul,Centro-Oeste,Indústria Geral,3007.0
+2016,50,MS,Mato Grosso do Sul,Centro-Oeste,Informação e Finanças,3723.75
+2016,50,MS,Mato Grosso do Sul,Centro-Oeste,Outros Serviços,2475.25
+2016,50,MS,Mato Grosso do Sul,Centro-Oeste,Serviços Domésticos,1261.5
+2016,50,MS,Mato Grosso do Sul,Centro-Oeste,Transporte e Logística,3394.0
+2016,51,MT,Mato Grosso,Centro-Oeste,"Adm. Pública, Saúde e Educação",4561.75
+2016,51,MT,Mato Grosso,Centro-Oeste,Agropecuária,2946.75
+2016,51,MT,Mato Grosso,Centro-Oeste,Alojamento e Alimentação,2403.5
+2016,51,MT,Mato Grosso,Centro-Oeste,Comércio e Reparação,3031.5
+2016,51,MT,Mato Grosso,Centro-Oeste,Construção,2870.25
+2016,51,MT,Mato Grosso,Centro-Oeste,Indústria Geral,2797.0
+2016,51,MT,Mato Grosso,Centro-Oeste,Informação e Finanças,4019.0
+2016,51,MT,Mato Grosso,Centro-Oeste,Outros Serviços,2478.25
+2016,51,MT,Mato Grosso,Centro-Oeste,Serviços Domésticos,1346.25
+2016,51,MT,Mato Grosso,Centro-Oeste,Transporte e Logística,3687.5
+2016,52,GO,Goiás,Centro-Oeste,"Adm. Pública, Saúde e Educação",4193.25
+2016,52,GO,Goiás,Centro-Oeste,Agropecuária,2933.25
+2016,52,GO,Goiás,Centro-Oeste,Alojamento e Alimentação,2215.5
+2016,52,GO,Goiás,Centro-Oeste,Comércio e Reparação,2782.75
+2016,52,GO,Goiás,Centro-Oeste,Construção,2713.25
+2016,52,GO,Goiás,Centro-Oeste,Indústria Geral,2669.0
+2016,52,GO,Goiás,Centro-Oeste,Informação e Finanças,3827.25
+2016,52,GO,Goiás,Centro-Oeste,Outros Serviços,2396.0
+2016,52,GO,Goiás,Centro-Oeste,Serviços Domésticos,1352.25
+2016,52,GO,Goiás,Centro-Oeste,Transporte e Logística,3278.5
+2016,53,DF,Distrito Federal,Centro-Oeste,"Adm. Pública, Saúde e Educação",10598.25
+2016,53,DF,Distrito Federal,Centro-Oeste,Agropecuária,2706.5
+2016,53,DF,Distrito Federal,Centro-Oeste,Alojamento e Alimentação,2988.5
+2016,53,DF,Distrito Federal,Centro-Oeste,Comércio e Reparação,3375.75
+2016,53,DF,Distrito Federal,Centro-Oeste,Construção,3435.75
+2016,53,DF,Distrito Federal,Centro-Oeste,Indústria Geral,4709.25
+2016,53,DF,Distrito Federal,Centro-Oeste,Informação e Finanças,5701.75
+2016,53,DF,Distrito Federal,Centro-Oeste,Outros Serviços,3552.75
+2016,53,DF,Distrito Federal,Centro-Oeste,Serviços Domésticos,1725.5
+2016,53,DF,Distrito Federal,Centro-Oeste,Transporte e Logística,4210.5
+2017,11,RO,Rondônia,Norte,"Adm. Pública, Saúde e Educação",4168.5
+2017,11,RO,Rondônia,Norte,Agropecuária,2040.5
+2017,11,RO,Rondônia,Norte,Alojamento e Alimentação,2034.5
+2017,11,RO,Rondônia,Norte,Comércio e Reparação,2246.0
+2017,11,RO,Rondônia,Norte,Construção,2479.0
+2017,11,RO,Rondônia,Norte,Indústria Geral,2271.25
+2017,11,RO,Rondônia,Norte,Informação e Finanças,3377.0
+2017,11,RO,Rondônia,Norte,Outros Serviços,2068.25
+2017,11,RO,Rondônia,Norte,Serviços Domésticos,1036.25
+2017,11,RO,Rondônia,Norte,Transporte e Logística,3179.25
+2017,12,AC,Acre,Norte,"Adm. Pública, Saúde e Educação",4651.25
+2017,12,AC,Acre,Norte,Agropecuária,1501.5
+2017,12,AC,Acre,Norte,Alojamento e Alimentação,1789.5
+2017,12,AC,Acre,Norte,Comércio e Reparação,2289.5
+2017,12,AC,Acre,Norte,Construção,1984.0
+2017,12,AC,Acre,Norte,Indústria Geral,1571.25
+2017,12,AC,Acre,Norte,Informação e Finanças,3038.75
+2017,12,AC,Acre,Norte,Outros Serviços,1757.75
+2017,12,AC,Acre,Norte,Serviços Domésticos,999.25
+2017,12,AC,Acre,Norte,Transporte e Logística,2316.75
+2017,13,AM,Amazonas,Norte,"Adm. Pública, Saúde e Educação",4512.0
+2017,13,AM,Amazonas,Norte,Agropecuária,803.0
+2017,13,AM,Amazonas,Norte,Alojamento e Alimentação,1592.5
+2017,13,AM,Amazonas,Norte,Comércio e Reparação,2264.75
+2017,13,AM,Amazonas,Norte,Construção,1930.25
+2017,13,AM,Amazonas,Norte,Indústria Geral,2981.25
+2017,13,AM,Amazonas,Norte,Informação e Finanças,4030.5
+2017,13,AM,Amazonas,Norte,Outros Serviços,1887.0
+2017,13,AM,Amazonas,Norte,Serviços Domésticos,1029.0
+2017,13,AM,Amazonas,Norte,Transporte e Logística,2279.0
+2017,14,RR,Roraima,Norte,"Adm. Pública, Saúde e Educação",5504.5
+2017,14,RR,Roraima,Norte,Agropecuária,1596.5
+2017,14,RR,Roraima,Norte,Alojamento e Alimentação,1800.25
+2017,14,RR,Roraima,Norte,Comércio e Reparação,2159.0
+2017,14,RR,Roraima,Norte,Construção,1845.75
+2017,14,RR,Roraima,Norte,Indústria Geral,2885.25
+2017,14,RR,Roraima,Norte,Informação e Finanças,2896.75
+2017,14,RR,Roraima,Norte,Outros Serviços,2160.5
+2017,14,RR,Roraima,Norte,Serviços Domésticos,1213.25
+2017,14,RR,Roraima,Norte,Transporte e Logística,3284.25
+2017,15,PA,Pará,Norte,"Adm. Pública, Saúde e Educação",3641.25
+2017,15,PA,Pará,Norte,Agropecuária,1205.75
+2017,15,PA,Pará,Norte,Alojamento e Alimentação,1556.5
+2017,15,PA,Pará,Norte,Comércio e Reparação,1856.5
+2017,15,PA,Pará,Norte,Construção,1901.0
+2017,15,PA,Pará,Norte,Indústria Geral,1937.75
+2017,15,PA,Pará,Norte,Informação e Finanças,3098.5
+2017,15,PA,Pará,Norte,Outros Serviços,1575.0
+2017,15,PA,Pará,Norte,Serviços Domésticos,986.0
+2017,15,PA,Pará,Norte,Transporte e Logística,2395.0
+2017,16,AP,Amapá,Norte,"Adm. Pública, Saúde e Educação",5512.75
+2017,16,AP,Amapá,Norte,Agropecuária,1581.75
+2017,16,AP,Amapá,Norte,Alojamento e Alimentação,1959.0
+2017,16,AP,Amapá,Norte,Comércio e Reparação,3025.5
+2017,16,AP,Amapá,Norte,Construção,1673.0
+2017,16,AP,Amapá,Norte,Indústria Geral,2568.25
+2017,16,AP,Amapá,Norte,Informação e Finanças,3254.75
+2017,16,AP,Amapá,Norte,Outros Serviços,2089.5
+2017,16,AP,Amapá,Norte,Serviços Domésticos,1033.75
+2017,16,AP,Amapá,Norte,Transporte e Logística,2357.5
+2017,17,TO,Tocantins,Norte,"Adm. Pública, Saúde e Educação",3873.0
+2017,17,TO,Tocantins,Norte,Agropecuária,2193.0
+2017,17,TO,Tocantins,Norte,Alojamento e Alimentação,1877.0
+2017,17,TO,Tocantins,Norte,Comércio e Reparação,2391.0
+2017,17,TO,Tocantins,Norte,Construção,2150.5
+2017,17,TO,Tocantins,Norte,Indústria Geral,2106.5
+2017,17,TO,Tocantins,Norte,Informação e Finanças,3817.5
+2017,17,TO,Tocantins,Norte,Outros Serviços,1936.25
+2017,17,TO,Tocantins,Norte,Serviços Domésticos,1068.5
+2017,17,TO,Tocantins,Norte,Transporte e Logística,2903.25
+2017,21,MA,Maranhão,Nordeste,"Adm. Pública, Saúde e Educação",3247.5
+2017,21,MA,Maranhão,Nordeste,Agropecuária,754.0
+2017,21,MA,Maranhão,Nordeste,Alojamento e Alimentação,1440.25
+2017,21,MA,Maranhão,Nordeste,Comércio e Reparação,1781.25
+2017,21,MA,Maranhão,Nordeste,Construção,1580.5
+2017,21,MA,Maranhão,Nordeste,Indústria Geral,1828.0
+2017,21,MA,Maranhão,Nordeste,Informação e Finanças,3317.0
+2017,21,MA,Maranhão,Nordeste,Outros Serviços,1574.0
+2017,21,MA,Maranhão,Nordeste,Serviços Domésticos,810.75
+2017,21,MA,Maranhão,Nordeste,Transporte e Logística,1968.5
+2017,22,PI,Piauí,Nordeste,"Adm. Pública, Saúde e Educação",3840.0
+2017,22,PI,Piauí,Nordeste,Agropecuária,583.5
+2017,22,PI,Piauí,Nordeste,Alojamento e Alimentação,1395.25
+2017,22,PI,Piauí,Nordeste,Comércio e Reparação,1837.75
+2017,22,PI,Piauí,Nordeste,Construção,1679.75
+2017,22,PI,Piauí,Nordeste,Indústria Geral,1925.25
+2017,22,PI,Piauí,Nordeste,Informação e Finanças,3140.5
+2017,22,PI,Piauí,Nordeste,Outros Serviços,1458.0
+2017,22,PI,Piauí,Nordeste,Serviços Domésticos,823.75
+2017,22,PI,Piauí,Nordeste,Transporte e Logística,2429.75
+2017,23,CE,Ceará,Nordeste,"Adm. Pública, Saúde e Educação",3832.25
+2017,23,CE,Ceará,Nordeste,Agropecuária,765.75
+2017,23,CE,Ceará,Nordeste,Alojamento e Alimentação,1533.5
+2017,23,CE,Ceará,Nordeste,Comércio e Reparação,1947.75
+2017,23,CE,Ceará,Nordeste,Construção,1729.25
+2017,23,CE,Ceará,Nordeste,Indústria Geral,1915.5
+2017,23,CE,Ceará,Nordeste,Informação e Finanças,3395.25
+2017,23,CE,Ceará,Nordeste,Outros Serviços,1876.25
+2017,23,CE,Ceará,Nordeste,Serviços Domésticos,913.5
+2017,23,CE,Ceará,Nordeste,Transporte e Logística,2420.0
+2017,24,RN,Rio Grande do Norte,Nordeste,"Adm. Pública, Saúde e Educação",3949.0
+2017,24,RN,Rio Grande do Norte,Nordeste,Agropecuária,1111.75
+2017,24,RN,Rio Grande do Norte,Nordeste,Alojamento e Alimentação,1744.0
+2017,24,RN,Rio Grande do Norte,Nordeste,Comércio e Reparação,1866.0
+2017,24,RN,Rio Grande do Norte,Nordeste,Construção,1660.75
+2017,24,RN,Rio Grande do Norte,Nordeste,Indústria Geral,2216.0
+2017,24,RN,Rio Grande do Norte,Nordeste,Informação e Finanças,3149.5
+2017,24,RN,Rio Grande do Norte,Nordeste,Outros Serviços,1684.5
+2017,24,RN,Rio Grande do Norte,Nordeste,Serviços Domésticos,968.75
+2017,24,RN,Rio Grande do Norte,Nordeste,Transporte e Logística,2330.5
+2017,25,PB,Paraíba,Nordeste,"Adm. Pública, Saúde e Educação",4001.25
+2017,25,PB,Paraíba,Nordeste,Agropecuária,874.0
+2017,25,PB,Paraíba,Nordeste,Alojamento e Alimentação,1557.75
+2017,25,PB,Paraíba,Nordeste,Comércio e Reparação,1865.5
+2017,25,PB,Paraíba,Nordeste,Construção,1783.0
+2017,25,PB,Paraíba,Nordeste,Indústria Geral,2097.25
+2017,25,PB,Paraíba,Nordeste,Informação e Finanças,3189.25
+2017,25,PB,Paraíba,Nordeste,Outros Serviços,1776.25
+2017,25,PB,Paraíba,Nordeste,Serviços Domésticos,864.5
+2017,25,PB,Paraíba,Nordeste,Transporte e Logística,2181.25
+2017,26,PE,Pernambuco,Nordeste,"Adm. Pública, Saúde e Educação",4045.25
+2017,26,PE,Pernambuco,Nordeste,Agropecuária,900.0
+2017,26,PE,Pernambuco,Nordeste,Alojamento e Alimentação,1769.0
+2017,26,PE,Pernambuco,Nordeste,Comércio e Reparação,2322.25
+2017,26,PE,Pernambuco,Nordeste,Construção,1963.0
+2017,26,PE,Pernambuco,Nordeste,Indústria Geral,2138.5
+2017,26,PE,Pernambuco,Nordeste,Informação e Finanças,3580.0
+2017,26,PE,Pernambuco,Nordeste,Outros Serviços,2063.25
+2017,26,PE,Pernambuco,Nordeste,Serviços Domésticos,1005.25
+2017,26,PE,Pernambuco,Nordeste,Transporte e Logística,2052.25
+2017,27,AL,Alagoas,Nordeste,"Adm. Pública, Saúde e Educação",3200.25
+2017,27,AL,Alagoas,Nordeste,Agropecuária,1049.75
+2017,27,AL,Alagoas,Nordeste,Alojamento e Alimentação,1516.5
+2017,27,AL,Alagoas,Nordeste,Comércio e Reparação,1839.5
+2017,27,AL,Alagoas,Nordeste,Construção,1715.75
+2017,27,AL,Alagoas,Nordeste,Indústria Geral,1863.75
+2017,27,AL,Alagoas,Nordeste,Informação e Finanças,2912.75
+2017,27,AL,Alagoas,Nordeste,Outros Serviços,1605.75
+2017,27,AL,Alagoas,Nordeste,Serviços Domésticos,1011.0
+2017,27,AL,Alagoas,Nordeste,Transporte e Logística,2178.25
+2017,28,SE,Sergipe,Nordeste,"Adm. Pública, Saúde e Educação",4526.25
+2017,28,SE,Sergipe,Nordeste,Agropecuária,1002.75
+2017,28,SE,Sergipe,Nordeste,Alojamento e Alimentação,1668.75
+2017,28,SE,Sergipe,Nordeste,Comércio e Reparação,1986.0
+2017,28,SE,Sergipe,Nordeste,Construção,2118.5
+2017,28,SE,Sergipe,Nordeste,Indústria Geral,2482.75
+2017,28,SE,Sergipe,Nordeste,Informação e Finanças,3188.0
+2017,28,SE,Sergipe,Nordeste,Outros Serviços,1675.5
+2017,28,SE,Sergipe,Nordeste,Serviços Domésticos,992.5
+2017,28,SE,Sergipe,Nordeste,Transporte e Logística,1934.5
+2017,29,BA,Bahia,Nordeste,"Adm. Pública, Saúde e Educação",3521.5
+2017,29,BA,Bahia,Nordeste,Agropecuária,954.5
+2017,29,BA,Bahia,Nordeste,Alojamento e Alimentação,1630.25
+2017,29,BA,Bahia,Nordeste,Comércio e Reparação,1988.5
+2017,29,BA,Bahia,Nordeste,Construção,2008.5
+2017,29,BA,Bahia,Nordeste,Indústria Geral,2486.25
+2017,29,BA,Bahia,Nordeste,Informação e Finanças,3409.5
+2017,29,BA,Bahia,Nordeste,Outros Serviços,1624.75
+2017,29,BA,Bahia,Nordeste,Serviços Domésticos,795.75
+2017,29,BA,Bahia,Nordeste,Transporte e Logística,2170.0
+2017,31,MG,Minas Gerais,Sudeste,"Adm. Pública, Saúde e Educação",4079.25
+2017,31,MG,Minas Gerais,Sudeste,Agropecuária,2117.5
+2017,31,MG,Minas Gerais,Sudeste,Alojamento e Alimentação,1983.0
+2017,31,MG,Minas Gerais,Sudeste,Comércio e Reparação,2424.25
+2017,31,MG,Minas Gerais,Sudeste,Construção,2483.0
+2017,31,MG,Minas Gerais,Sudeste,Indústria Geral,2795.25
+2017,31,MG,Minas Gerais,Sudeste,Informação e Finanças,3948.25
+2017,31,MG,Minas Gerais,Sudeste,Outros Serviços,2095.25
+2017,31,MG,Minas Gerais,Sudeste,Serviços Domésticos,1232.75
+2017,31,MG,Minas Gerais,Sudeste,Transporte e Logística,3114.75
+2017,32,ES,Espírito Santo,Sudeste,"Adm. Pública, Saúde e Educação",4386.5
+2017,32,ES,Espírito Santo,Sudeste,Agropecuária,2186.0
+2017,32,ES,Espírito Santo,Sudeste,Alojamento e Alimentação,2223.75
+2017,32,ES,Espírito Santo,Sudeste,Comércio e Reparação,2852.0
+2017,32,ES,Espírito Santo,Sudeste,Construção,2648.75
+2017,32,ES,Espírito Santo,Sudeste,Indústria Geral,3426.5
+2017,32,ES,Espírito Santo,Sudeste,Informação e Finanças,3901.75
+2017,32,ES,Espírito Santo,Sudeste,Outros Serviços,2514.25
+2017,32,ES,Espírito Santo,Sudeste,Serviços Domésticos,1308.0
+2017,32,ES,Espírito Santo,Sudeste,Transporte e Logística,3262.75
+2017,33,RJ,Rio de Janeiro,Sudeste,"Adm. Pública, Saúde e Educação",5092.0
+2017,33,RJ,Rio de Janeiro,Sudeste,Agropecuária,1805.0
+2017,33,RJ,Rio de Janeiro,Sudeste,Alojamento e Alimentação,2492.0
+2017,33,RJ,Rio de Janeiro,Sudeste,Comércio e Reparação,2674.5
+2017,33,RJ,Rio de Janeiro,Sudeste,Construção,2431.75
+2017,33,RJ,Rio de Janeiro,Sudeste,Indústria Geral,3880.25
+2017,33,RJ,Rio de Janeiro,Sudeste,Informação e Finanças,4644.5
+2017,33,RJ,Rio de Janeiro,Sudeste,Outros Serviços,2639.0
+2017,33,RJ,Rio de Janeiro,Sudeste,Serviços Domésticos,1580.5
+2017,33,RJ,Rio de Janeiro,Sudeste,Transporte e Logística,3179.75
+2017,35,SP,São Paulo,Sudeste,"Adm. Pública, Saúde e Educação",5616.0
+2017,35,SP,São Paulo,Sudeste,Agropecuária,3172.75
+2017,35,SP,São Paulo,Sudeste,Alojamento e Alimentação,2619.75
+2017,35,SP,São Paulo,Sudeste,Comércio e Reparação,3417.75
+2017,35,SP,São Paulo,Sudeste,Construção,3459.0
+2017,35,SP,São Paulo,Sudeste,Indústria Geral,4394.0
+2017,35,SP,São Paulo,Sudeste,Informação e Finanças,6121.25
+2017,35,SP,São Paulo,Sudeste,Outros Serviços,3012.0
+2017,35,SP,São Paulo,Sudeste,Serviços Domésticos,1665.0
+2017,35,SP,São Paulo,Sudeste,Transporte e Logística,3984.0
+2017,41,PR,Paraná,Sul,"Adm. Pública, Saúde e Educação",5070.5
+2017,41,PR,Paraná,Sul,Agropecuária,2704.75
+2017,41,PR,Paraná,Sul,Alojamento e Alimentação,2620.0
+2017,41,PR,Paraná,Sul,Comércio e Reparação,3176.5
+2017,41,PR,Paraná,Sul,Construção,2880.0
+2017,41,PR,Paraná,Sul,Indústria Geral,3030.75
+2017,41,PR,Paraná,Sul,Informação e Finanças,4563.5
+2017,41,PR,Paraná,Sul,Outros Serviços,2822.5
+2017,41,PR,Paraná,Sul,Serviços Domésticos,1448.0
+2017,41,PR,Paraná,Sul,Transporte e Logística,3654.0
+2017,42,SC,Santa Catarina,Sul,"Adm. Pública, Saúde e Educação",4843.75
+2017,42,SC,Santa Catarina,Sul,Agropecuária,2981.5
+2017,42,SC,Santa Catarina,Sul,Alojamento e Alimentação,2698.0
+2017,42,SC,Santa Catarina,Sul,Comércio e Reparação,3176.75
+2017,42,SC,Santa Catarina,Sul,Construção,3242.25
+2017,42,SC,Santa Catarina,Sul,Indústria Geral,3298.75
+2017,42,SC,Santa Catarina,Sul,Informação e Finanças,4278.0
+2017,42,SC,Santa Catarina,Sul,Outros Serviços,3273.5
+2017,42,SC,Santa Catarina,Sul,Serviços Domésticos,1736.5
+2017,42,SC,Santa Catarina,Sul,Transporte e Logística,3793.75
+2017,43,RS,Rio Grande do Sul,Sul,"Adm. Pública, Saúde e Educação",5122.0
+2017,43,RS,Rio Grande do Sul,Sul,Agropecuária,3196.5
+2017,43,RS,Rio Grande do Sul,Sul,Alojamento e Alimentação,2328.75
+2017,43,RS,Rio Grande do Sul,Sul,Comércio e Reparação,2984.75
+2017,43,RS,Rio Grande do Sul,Sul,Construção,2825.0
+2017,43,RS,Rio Grande do Sul,Sul,Indústria Geral,3283.25
+2017,43,RS,Rio Grande do Sul,Sul,Informação e Finanças,4408.5
+2017,43,RS,Rio Grande do Sul,Sul,Outros Serviços,2884.5
+2017,43,RS,Rio Grande do Sul,Sul,Serviços Domésticos,1414.75
+2017,43,RS,Rio Grande do Sul,Sul,Transporte e Logística,3434.25
+2017,50,MS,Mato Grosso do Sul,Centro-Oeste,"Adm. Pública, Saúde e Educação",4900.5
+2017,50,MS,Mato Grosso do Sul,Centro-Oeste,Agropecuária,3457.0
+2017,50,MS,Mato Grosso do Sul,Centro-Oeste,Alojamento e Alimentação,2168.5
+2017,50,MS,Mato Grosso do Sul,Centro-Oeste,Comércio e Reparação,2973.0
+2017,50,MS,Mato Grosso do Sul,Centro-Oeste,Construção,2832.5
+2017,50,MS,Mato Grosso do Sul,Centro-Oeste,Indústria Geral,3028.0
+2017,50,MS,Mato Grosso do Sul,Centro-Oeste,Informação e Finanças,3832.5
+2017,50,MS,Mato Grosso do Sul,Centro-Oeste,Outros Serviços,2630.5
+2017,50,MS,Mato Grosso do Sul,Centro-Oeste,Serviços Domésticos,1343.75
+2017,50,MS,Mato Grosso do Sul,Centro-Oeste,Transporte e Logística,3556.0
+2017,51,MT,Mato Grosso,Centro-Oeste,"Adm. Pública, Saúde e Educação",4936.0
+2017,51,MT,Mato Grosso,Centro-Oeste,Agropecuária,3090.75
+2017,51,MT,Mato Grosso,Centro-Oeste,Alojamento e Alimentação,2396.75
+2017,51,MT,Mato Grosso,Centro-Oeste,Comércio e Reparação,2995.0
+2017,51,MT,Mato Grosso,Centro-Oeste,Construção,2887.5
+2017,51,MT,Mato Grosso,Centro-Oeste,Indústria Geral,2813.25
+2017,51,MT,Mato Grosso,Centro-Oeste,Informação e Finanças,3958.5
+2017,51,MT,Mato Grosso,Centro-Oeste,Outros Serviços,2538.25
+2017,51,MT,Mato Grosso,Centro-Oeste,Serviços Domésticos,1333.75
+2017,51,MT,Mato Grosso,Centro-Oeste,Transporte e Logística,3694.0
+2017,52,GO,Goiás,Centro-Oeste,"Adm. Pública, Saúde e Educação",4499.5
+2017,52,GO,Goiás,Centro-Oeste,Agropecuária,2833.5
+2017,52,GO,Goiás,Centro-Oeste,Alojamento e Alimentação,2215.5
+2017,52,GO,Goiás,Centro-Oeste,Comércio e Reparação,2923.75
+2017,52,GO,Goiás,Centro-Oeste,Construção,2683.25
+2017,52,GO,Goiás,Centro-Oeste,Indústria Geral,2793.25
+2017,52,GO,Goiás,Centro-Oeste,Informação e Finanças,3959.75
+2017,52,GO,Goiás,Centro-Oeste,Outros Serviços,2416.25
+2017,52,GO,Goiás,Centro-Oeste,Serviços Domésticos,1394.25
+2017,52,GO,Goiás,Centro-Oeste,Transporte e Logística,3500.75
+2017,53,DF,Distrito Federal,Centro-Oeste,"Adm. Pública, Saúde e Educação",10238.75
+2017,53,DF,Distrito Federal,Centro-Oeste,Agropecuária,3242.0
+2017,53,DF,Distrito Federal,Centro-Oeste,Alojamento e Alimentação,2649.0
+2017,53,DF,Distrito Federal,Centro-Oeste,Comércio e Reparação,3197.5
+2017,53,DF,Distrito Federal,Centro-Oeste,Construção,3454.5
+2017,53,DF,Distrito Federal,Centro-Oeste,Indústria Geral,3508.25
+2017,53,DF,Distrito Federal,Centro-Oeste,Informação e Finanças,5599.5
+2017,53,DF,Distrito Federal,Centro-Oeste,Outros Serviços,3681.25
+2017,53,DF,Distrito Federal,Centro-Oeste,Serviços Domésticos,1705.75
+2017,53,DF,Distrito Federal,Centro-Oeste,Transporte e Logística,4217.75
+2018,11,RO,Rondônia,Norte,"Adm. Pública, Saúde e Educação",4399.25
+2018,11,RO,Rondônia,Norte,Agropecuária,2322.0
+2018,11,RO,Rondônia,Norte,Alojamento e Alimentação,1899.0
+2018,11,RO,Rondônia,Norte,Comércio e Reparação,2559.75
+2018,11,RO,Rondônia,Norte,Construção,2248.75
+2018,11,RO,Rondônia,Norte,Indústria Geral,2699.0
+2018,11,RO,Rondônia,Norte,Informação e Finanças,3377.0
+2018,11,RO,Rondônia,Norte,Outros Serviços,2293.5
+2018,11,RO,Rondônia,Norte,Serviços Domésticos,1028.0
+2018,11,RO,Rondônia,Norte,Transporte e Logística,3123.25
+2018,12,AC,Acre,Norte,"Adm. Pública, Saúde e Educação",4431.5
+2018,12,AC,Acre,Norte,Agropecuária,1433.5
+2018,12,AC,Acre,Norte,Alojamento e Alimentação,1744.75
+2018,12,AC,Acre,Norte,Comércio e Reparação,2198.5
+2018,12,AC,Acre,Norte,Construção,1931.0
+2018,12,AC,Acre,Norte,Indústria Geral,1449.5
+2018,12,AC,Acre,Norte,Informação e Finanças,2698.25
+2018,12,AC,Acre,Norte,Outros Serviços,1860.0
+2018,12,AC,Acre,Norte,Serviços Domésticos,953.75
+2018,12,AC,Acre,Norte,Transporte e Logística,2381.25
+2018,13,AM,Amazonas,Norte,"Adm. Pública, Saúde e Educação",4304.75
+2018,13,AM,Amazonas,Norte,Agropecuária,754.0
+2018,13,AM,Amazonas,Norte,Alojamento e Alimentação,1605.5
+2018,13,AM,Amazonas,Norte,Comércio e Reparação,2170.25
+2018,13,AM,Amazonas,Norte,Construção,1735.75
+2018,13,AM,Amazonas,Norte,Indústria Geral,2503.75
+2018,13,AM,Amazonas,Norte,Informação e Finanças,3437.25
+2018,13,AM,Amazonas,Norte,Outros Serviços,1704.5
+2018,13,AM,Amazonas,Norte,Serviços Domésticos,1010.5
+2018,13,AM,Amazonas,Norte,Transporte e Logística,2378.0
+2018,14,RR,Roraima,Norte,"Adm. Pública, Saúde e Educação",5614.5
+2018,14,RR,Roraima,Norte,Agropecuária,1670.5
+2018,14,RR,Roraima,Norte,Alojamento e Alimentação,1918.75
+2018,14,RR,Roraima,Norte,Comércio e Reparação,2148.75
+2018,14,RR,Roraima,Norte,Construção,1848.75
+2018,14,RR,Roraima,Norte,Indústria Geral,2637.25
+2018,14,RR,Roraima,Norte,Informação e Finanças,2998.0
+2018,14,RR,Roraima,Norte,Outros Serviços,2217.0
+2018,14,RR,Roraima,Norte,Serviços Domésticos,1189.75
+2018,14,RR,Roraima,Norte,Transporte e Logística,3307.5
+2018,15,PA,Pará,Norte,"Adm. Pública, Saúde e Educação",4001.0
+2018,15,PA,Pará,Norte,Agropecuária,1237.75
+2018,15,PA,Pará,Norte,Alojamento e Alimentação,1490.75
+2018,15,PA,Pará,Norte,Comércio e Reparação,1846.25
+2018,15,PA,Pará,Norte,Construção,1854.75
+2018,15,PA,Pará,Norte,Indústria Geral,1969.0
+2018,15,PA,Pará,Norte,Informação e Finanças,2843.75
+2018,15,PA,Pará,Norte,Outros Serviços,1623.0
+2018,15,PA,Pará,Norte,Serviços Domésticos,957.5
+2018,15,PA,Pará,Norte,Transporte e Logística,2343.25
+2018,16,AP,Amapá,Norte,"Adm. Pública, Saúde e Educação",5222.75
+2018,16,AP,Amapá,Norte,Agropecuária,1416.25
+2018,16,AP,Amapá,Norte,Alojamento e Alimentação,1818.25
+2018,16,AP,Amapá,Norte,Comércio e Reparação,2262.75
+2018,16,AP,Amapá,Norte,Construção,1623.75
+2018,16,AP,Amapá,Norte,Indústria Geral,2346.0
+2018,16,AP,Amapá,Norte,Informação e Finanças,2521.25
+2018,16,AP,Amapá,Norte,Outros Serviços,1796.75
+2018,16,AP,Amapá,Norte,Serviços Domésticos,1081.5
+2018,16,AP,Amapá,Norte,Transporte e Logística,2188.5
+2018,17,TO,Tocantins,Norte,"Adm. Pública, Saúde e Educação",4224.5
+2018,17,TO,Tocantins,Norte,Agropecuária,2048.75
+2018,17,TO,Tocantins,Norte,Alojamento e Alimentação,2021.0
+2018,17,TO,Tocantins,Norte,Comércio e Reparação,2350.75
+2018,17,TO,Tocantins,Norte,Construção,2038.25
+2018,17,TO,Tocantins,Norte,Indústria Geral,2173.0
+2018,17,TO,Tocantins,Norte,Informação e Finanças,3454.25
+2018,17,TO,Tocantins,Norte,Outros Serviços,2010.5
+2018,17,TO,Tocantins,Norte,Serviços Domésticos,1031.25
+2018,17,TO,Tocantins,Norte,Transporte e Logística,2928.75
+2018,21,MA,Maranhão,Nordeste,"Adm. Pública, Saúde e Educação",3178.25
+2018,21,MA,Maranhão,Nordeste,Agropecuária,817.5
+2018,21,MA,Maranhão,Nordeste,Alojamento e Alimentação,1501.75
+2018,21,MA,Maranhão,Nordeste,Comércio e Reparação,1961.75
+2018,21,MA,Maranhão,Nordeste,Construção,1500.75
+2018,21,MA,Maranhão,Nordeste,Indústria Geral,1808.0
+2018,21,MA,Maranhão,Nordeste,Informação e Finanças,2755.0
+2018,21,MA,Maranhão,Nordeste,Outros Serviços,1516.5
+2018,21,MA,Maranhão,Nordeste,Serviços Domésticos,804.0
+2018,21,MA,Maranhão,Nordeste,Transporte e Logística,2128.25
+2018,22,PI,Piauí,Nordeste,"Adm. Pública, Saúde e Educação",3569.75
+2018,22,PI,Piauí,Nordeste,Agropecuária,642.5
+2018,22,PI,Piauí,Nordeste,Alojamento e Alimentação,1399.0
+2018,22,PI,Piauí,Nordeste,Comércio e Reparação,1907.25
+2018,22,PI,Piauí,Nordeste,Construção,1634.5
+2018,22,PI,Piauí,Nordeste,Indústria Geral,1782.5
+2018,22,PI,Piauí,Nordeste,Informação e Finanças,2742.0
+2018,22,PI,Piauí,Nordeste,Outros Serviços,1585.5
+2018,22,PI,Piauí,Nordeste,Serviços Domésticos,773.75
+2018,22,PI,Piauí,Nordeste,Transporte e Logística,2116.5
+2018,23,CE,Ceará,Nordeste,"Adm. Pública, Saúde e Educação",3958.75
+2018,23,CE,Ceará,Nordeste,Agropecuária,672.75
+2018,23,CE,Ceará,Nordeste,Alojamento e Alimentação,1521.25
+2018,23,CE,Ceará,Nordeste,Comércio e Reparação,1980.75
+2018,23,CE,Ceará,Nordeste,Construção,1893.25
+2018,23,CE,Ceará,Nordeste,Indústria Geral,1812.25
+2018,23,CE,Ceará,Nordeste,Informação e Finanças,4176.75
+2018,23,CE,Ceará,Nordeste,Outros Serviços,1732.5
+2018,23,CE,Ceará,Nordeste,Serviços Domésticos,878.5
+2018,23,CE,Ceará,Nordeste,Transporte e Logística,2369.5
+2018,24,RN,Rio Grande do Norte,Nordeste,"Adm. Pública, Saúde e Educação",4041.5
+2018,24,RN,Rio Grande do Norte,Nordeste,Agropecuária,978.5
+2018,24,RN,Rio Grande do Norte,Nordeste,Alojamento e Alimentação,1906.25
+2018,24,RN,Rio Grande do Norte,Nordeste,Comércio e Reparação,1860.75
+2018,24,RN,Rio Grande do Norte,Nordeste,Construção,1629.25
+2018,24,RN,Rio Grande do Norte,Nordeste,Indústria Geral,2151.0
+2018,24,RN,Rio Grande do Norte,Nordeste,Informação e Finanças,2801.0
+2018,24,RN,Rio Grande do Norte,Nordeste,Outros Serviços,1663.25
+2018,24,RN,Rio Grande do Norte,Nordeste,Serviços Domésticos,915.5
+2018,24,RN,Rio Grande do Norte,Nordeste,Transporte e Logística,2668.5
+2018,25,PB,Paraíba,Nordeste,"Adm. Pública, Saúde e Educação",4197.5
+2018,25,PB,Paraíba,Nordeste,Agropecuária,960.5
+2018,25,PB,Paraíba,Nordeste,Alojamento e Alimentação,1616.75
+2018,25,PB,Paraíba,Nordeste,Comércio e Reparação,2007.75
+2018,25,PB,Paraíba,Nordeste,Construção,1780.5
+2018,25,PB,Paraíba,Nordeste,Indústria Geral,1900.75
+2018,25,PB,Paraíba,Nordeste,Informação e Finanças,2994.5
+2018,25,PB,Paraíba,Nordeste,Outros Serviços,1882.5
+2018,25,PB,Paraíba,Nordeste,Serviços Domésticos,848.25
+2018,25,PB,Paraíba,Nordeste,Transporte e Logística,2225.75
+2018,26,PE,Pernambuco,Nordeste,"Adm. Pública, Saúde e Educação",4179.5
+2018,26,PE,Pernambuco,Nordeste,Agropecuária,894.25
+2018,26,PE,Pernambuco,Nordeste,Alojamento e Alimentação,1610.25
+2018,26,PE,Pernambuco,Nordeste,Comércio e Reparação,2186.5
+2018,26,PE,Pernambuco,Nordeste,Construção,1696.25
+2018,26,PE,Pernambuco,Nordeste,Indústria Geral,2290.0
+2018,26,PE,Pernambuco,Nordeste,Informação e Finanças,3345.25
+2018,26,PE,Pernambuco,Nordeste,Outros Serviços,1734.75
+2018,26,PE,Pernambuco,Nordeste,Serviços Domésticos,942.5
+2018,26,PE,Pernambuco,Nordeste,Transporte e Logística,2322.25
+2018,27,AL,Alagoas,Nordeste,"Adm. Pública, Saúde e Educação",3472.25
+2018,27,AL,Alagoas,Nordeste,Agropecuária,1133.75
+2018,27,AL,Alagoas,Nordeste,Alojamento e Alimentação,1677.5
+2018,27,AL,Alagoas,Nordeste,Comércio e Reparação,1975.0
+2018,27,AL,Alagoas,Nordeste,Construção,1658.75
+2018,27,AL,Alagoas,Nordeste,Indústria Geral,2002.5
+2018,27,AL,Alagoas,Nordeste,Informação e Finanças,2930.0
+2018,27,AL,Alagoas,Nordeste,Outros Serviços,1810.5
+2018,27,AL,Alagoas,Nordeste,Serviços Domésticos,1057.25
+2018,27,AL,Alagoas,Nordeste,Transporte e Logística,2110.0
+2018,28,SE,Sergipe,Nordeste,"Adm. Pública, Saúde e Educação",4311.0
+2018,28,SE,Sergipe,Nordeste,Agropecuária,1056.0
+2018,28,SE,Sergipe,Nordeste,Alojamento e Alimentação,1639.0
+2018,28,SE,Sergipe,Nordeste,Comércio e Reparação,1986.5
+2018,28,SE,Sergipe,Nordeste,Construção,1881.5
+2018,28,SE,Sergipe,Nordeste,Indústria Geral,2158.5
+2018,28,SE,Sergipe,Nordeste,Informação e Finanças,3170.25
+2018,28,SE,Sergipe,Nordeste,Outros Serviços,1637.25
+2018,28,SE,Sergipe,Nordeste,Serviços Domésticos,971.25
+2018,28,SE,Sergipe,Nordeste,Transporte e Logística,1992.75
+2018,29,BA,Bahia,Nordeste,"Adm. Pública, Saúde e Educação",3792.75
+2018,29,BA,Bahia,Nordeste,Agropecuária,989.25
+2018,29,BA,Bahia,Nordeste,Alojamento e Alimentação,1625.25
+2018,29,BA,Bahia,Nordeste,Comércio e Reparação,1877.25
+2018,29,BA,Bahia,Nordeste,Construção,1903.25
+2018,29,BA,Bahia,Nordeste,Indústria Geral,2685.75
+2018,29,BA,Bahia,Nordeste,Informação e Finanças,3565.75
+2018,29,BA,Bahia,Nordeste,Outros Serviços,1724.25
+2018,29,BA,Bahia,Nordeste,Serviços Domésticos,844.75
+2018,29,BA,Bahia,Nordeste,Transporte e Logística,2310.75
+2018,31,MG,Minas Gerais,Sudeste,"Adm. Pública, Saúde e Educação",4162.0
+2018,31,MG,Minas Gerais,Sudeste,Agropecuária,2056.75
+2018,31,MG,Minas Gerais,Sudeste,Alojamento e Alimentação,1922.5
+2018,31,MG,Minas Gerais,Sudeste,Comércio e Reparação,2446.0
+2018,31,MG,Minas Gerais,Sudeste,Construção,2615.25
+2018,31,MG,Minas Gerais,Sudeste,Indústria Geral,2842.0
+2018,31,MG,Minas Gerais,Sudeste,Informação e Finanças,4014.25
+2018,31,MG,Minas Gerais,Sudeste,Outros Serviços,2128.75
+2018,31,MG,Minas Gerais,Sudeste,Serviços Domésticos,1251.5
+2018,31,MG,Minas Gerais,Sudeste,Transporte e Logística,3157.0
+2018,32,ES,Espírito Santo,Sudeste,"Adm. Pública, Saúde e Educação",4395.5
+2018,32,ES,Espírito Santo,Sudeste,Agropecuária,1895.0
+2018,32,ES,Espírito Santo,Sudeste,Alojamento e Alimentação,2168.25
+2018,32,ES,Espírito Santo,Sudeste,Comércio e Reparação,2724.75
+2018,32,ES,Espírito Santo,Sudeste,Construção,2541.75
+2018,32,ES,Espírito Santo,Sudeste,Indústria Geral,3346.75
+2018,32,ES,Espírito Santo,Sudeste,Informação e Finanças,3831.75
+2018,32,ES,Espírito Santo,Sudeste,Outros Serviços,2468.25
+2018,32,ES,Espírito Santo,Sudeste,Serviços Domésticos,1270.0
+2018,32,ES,Espírito Santo,Sudeste,Transporte e Logística,3341.75
+2018,33,RJ,Rio de Janeiro,Sudeste,"Adm. Pública, Saúde e Educação",5523.5
+2018,33,RJ,Rio de Janeiro,Sudeste,Agropecuária,1729.25
+2018,33,RJ,Rio de Janeiro,Sudeste,Alojamento e Alimentação,2267.5
+2018,33,RJ,Rio de Janeiro,Sudeste,Comércio e Reparação,2745.5
+2018,33,RJ,Rio de Janeiro,Sudeste,Construção,2591.0
+2018,33,RJ,Rio de Janeiro,Sudeste,Indústria Geral,4412.75
+2018,33,RJ,Rio de Janeiro,Sudeste,Informação e Finanças,4584.25
+2018,33,RJ,Rio de Janeiro,Sudeste,Outros Serviços,2654.25
+2018,33,RJ,Rio de Janeiro,Sudeste,Serviços Domésticos,1566.75
+2018,33,RJ,Rio de Janeiro,Sudeste,Transporte e Logística,3111.5
+2018,35,SP,São Paulo,Sudeste,"Adm. Pública, Saúde e Educação",5929.75
+2018,35,SP,São Paulo,Sudeste,Agropecuária,2936.75
+2018,35,SP,São Paulo,Sudeste,Alojamento e Alimentação,2774.25
+2018,35,SP,São Paulo,Sudeste,Comércio e Reparação,3293.25
+2018,35,SP,São Paulo,Sudeste,Construção,3257.25
+2018,35,SP,São Paulo,Sudeste,Indústria Geral,4512.0
+2018,35,SP,São Paulo,Sudeste,Informação e Finanças,6299.0
+2018,35,SP,São Paulo,Sudeste,Outros Serviços,3023.25
+2018,35,SP,São Paulo,Sudeste,Serviços Domésticos,1668.0
+2018,35,SP,São Paulo,Sudeste,Transporte e Logística,3985.0
+2018,41,PR,Paraná,Sul,"Adm. Pública, Saúde e Educação",5259.25
+2018,41,PR,Paraná,Sul,Agropecuária,2679.25
+2018,41,PR,Paraná,Sul,Alojamento e Alimentação,2553.5
+2018,41,PR,Paraná,Sul,Comércio e Reparação,3154.75
+2018,41,PR,Paraná,Sul,Construção,2979.25
+2018,41,PR,Paraná,Sul,Indústria Geral,3173.0
+2018,41,PR,Paraná,Sul,Informação e Finanças,4491.75
+2018,41,PR,Paraná,Sul,Outros Serviços,2801.25
+2018,41,PR,Paraná,Sul,Serviços Domésticos,1482.75
+2018,41,PR,Paraná,Sul,Transporte e Logística,3583.25
+2018,42,SC,Santa Catarina,Sul,"Adm. Pública, Saúde e Educação",4995.75
+2018,42,SC,Santa Catarina,Sul,Agropecuária,2998.5
+2018,42,SC,Santa Catarina,Sul,Alojamento e Alimentação,2672.25
+2018,42,SC,Santa Catarina,Sul,Comércio e Reparação,3228.75
+2018,42,SC,Santa Catarina,Sul,Construção,3191.75
+2018,42,SC,Santa Catarina,Sul,Indústria Geral,3201.25
+2018,42,SC,Santa Catarina,Sul,Informação e Finanças,4281.0
+2018,42,SC,Santa Catarina,Sul,Outros Serviços,3094.25
+2018,42,SC,Santa Catarina,Sul,Serviços Domésticos,1748.75
+2018,42,SC,Santa Catarina,Sul,Transporte e Logística,3778.0
+2018,43,RS,Rio Grande do Sul,Sul,"Adm. Pública, Saúde e Educação",5124.0
+2018,43,RS,Rio Grande do Sul,Sul,Agropecuária,3001.0
+2018,43,RS,Rio Grande do Sul,Sul,Alojamento e Alimentação,2573.75
+2018,43,RS,Rio Grande do Sul,Sul,Comércio e Reparação,2849.0
+2018,43,RS,Rio Grande do Sul,Sul,Construção,2801.25
+2018,43,RS,Rio Grande do Sul,Sul,Indústria Geral,3285.5
+2018,43,RS,Rio Grande do Sul,Sul,Informação e Finanças,4466.5
+2018,43,RS,Rio Grande do Sul,Sul,Outros Serviços,2824.25
+2018,43,RS,Rio Grande do Sul,Sul,Serviços Domésticos,1439.0
+2018,43,RS,Rio Grande do Sul,Sul,Transporte e Logística,3435.0
+2018,50,MS,Mato Grosso do Sul,Centro-Oeste,"Adm. Pública, Saúde e Educação",5235.25
+2018,50,MS,Mato Grosso do Sul,Centro-Oeste,Agropecuária,3542.5
+2018,50,MS,Mato Grosso do Sul,Centro-Oeste,Alojamento e Alimentação,2274.0
+2018,50,MS,Mato Grosso do Sul,Centro-Oeste,Comércio e Reparação,3036.0
+2018,50,MS,Mato Grosso do Sul,Centro-Oeste,Construção,2654.0
+2018,50,MS,Mato Grosso do Sul,Centro-Oeste,Indústria Geral,2758.25
+2018,50,MS,Mato Grosso do Sul,Centro-Oeste,Informação e Finanças,3992.75
+2018,50,MS,Mato Grosso do Sul,Centro-Oeste,Outros Serviços,2710.0
+2018,50,MS,Mato Grosso do Sul,Centro-Oeste,Serviços Domésticos,1340.75
+2018,50,MS,Mato Grosso do Sul,Centro-Oeste,Transporte e Logística,3519.0
+2018,51,MT,Mato Grosso,Centro-Oeste,"Adm. Pública, Saúde e Educação",4936.25
+2018,51,MT,Mato Grosso,Centro-Oeste,Agropecuária,3330.5
+2018,51,MT,Mato Grosso,Centro-Oeste,Alojamento e Alimentação,2454.75
+2018,51,MT,Mato Grosso,Centro-Oeste,Comércio e Reparação,3015.0
+2018,51,MT,Mato Grosso,Centro-Oeste,Construção,3006.5
+2018,51,MT,Mato Grosso,Centro-Oeste,Indústria Geral,2770.5
+2018,51,MT,Mato Grosso,Centro-Oeste,Informação e Finanças,4200.0
+2018,51,MT,Mato Grosso,Centro-Oeste,Outros Serviços,2599.25
+2018,51,MT,Mato Grosso,Centro-Oeste,Serviços Domésticos,1371.5
+2018,51,MT,Mato Grosso,Centro-Oeste,Transporte e Logística,3935.5
+2018,52,GO,Goiás,Centro-Oeste,"Adm. Pública, Saúde e Educação",4315.0
+2018,52,GO,Goiás,Centro-Oeste,Agropecuária,2713.25
+2018,52,GO,Goiás,Centro-Oeste,Alojamento e Alimentação,2181.5
+2018,52,GO,Goiás,Centro-Oeste,Comércio e Reparação,2840.5
+2018,52,GO,Goiás,Centro-Oeste,Construção,2579.75
+2018,52,GO,Goiás,Centro-Oeste,Indústria Geral,2695.5
+2018,52,GO,Goiás,Centro-Oeste,Informação e Finanças,4329.25
+2018,52,GO,Goiás,Centro-Oeste,Outros Serviços,2392.25
+2018,52,GO,Goiás,Centro-Oeste,Serviços Domésticos,1360.5
+2018,52,GO,Goiás,Centro-Oeste,Transporte e Logística,3397.5
+2018,53,DF,Distrito Federal,Centro-Oeste,"Adm. Pública, Saúde e Educação",9877.25
+2018,53,DF,Distrito Federal,Centro-Oeste,Agropecuária,3257.0
+2018,53,DF,Distrito Federal,Centro-Oeste,Alojamento e Alimentação,3226.25
+2018,53,DF,Distrito Federal,Centro-Oeste,Comércio e Reparação,3618.25
+2018,53,DF,Distrito Federal,Centro-Oeste,Construção,4276.5
+2018,53,DF,Distrito Federal,Centro-Oeste,Indústria Geral,3821.0
+2018,53,DF,Distrito Federal,Centro-Oeste,Informação e Finanças,6040.25
+2018,53,DF,Distrito Federal,Centro-Oeste,Outros Serviços,4013.0
+2018,53,DF,Distrito Federal,Centro-Oeste,Serviços Domésticos,1790.5
+2018,53,DF,Distrito Federal,Centro-Oeste,Transporte e Logística,4485.5
+2019,11,RO,Rondônia,Norte,"Adm. Pública, Saúde e Educação",4274.25
+2019,11,RO,Rondônia,Norte,Agropecuária,2329.25
+2019,11,RO,Rondônia,Norte,Alojamento e Alimentação,1731.25
+2019,11,RO,Rondônia,Norte,Comércio e Reparação,2590.75
+2019,11,RO,Rondônia,Norte,Construção,2222.5
+2019,11,RO,Rondônia,Norte,Indústria Geral,2374.5
+2019,11,RO,Rondônia,Norte,Informação e Finanças,3409.5
+2019,11,RO,Rondônia,Norte,Outros Serviços,2081.25
+2019,11,RO,Rondônia,Norte,Serviços Domésticos,1051.0
+2019,11,RO,Rondônia,Norte,Transporte e Logística,3156.25
+2019,12,AC,Acre,Norte,"Adm. Pública, Saúde e Educação",4801.0
+2019,12,AC,Acre,Norte,Agropecuária,1509.75
+2019,12,AC,Acre,Norte,Alojamento e Alimentação,1641.5
+2019,12,AC,Acre,Norte,Comércio e Reparação,2425.75
+2019,12,AC,Acre,Norte,Construção,1986.75
+2019,12,AC,Acre,Norte,Indústria Geral,1322.5
+2019,12,AC,Acre,Norte,Informação e Finanças,2679.25
+2019,12,AC,Acre,Norte,Outros Serviços,1753.0
+2019,12,AC,Acre,Norte,Serviços Domésticos,961.25
+2019,12,AC,Acre,Norte,Transporte e Logística,2422.25
+2019,13,AM,Amazonas,Norte,"Adm. Pública, Saúde e Educação",4144.5
+2019,13,AM,Amazonas,Norte,Agropecuária,721.5
+2019,13,AM,Amazonas,Norte,Alojamento e Alimentação,1573.75
+2019,13,AM,Amazonas,Norte,Comércio e Reparação,2105.5
+2019,13,AM,Amazonas,Norte,Construção,1860.25
+2019,13,AM,Amazonas,Norte,Indústria Geral,2624.75
+2019,13,AM,Amazonas,Norte,Informação e Finanças,3189.0
+2019,13,AM,Amazonas,Norte,Outros Serviços,1941.5
+2019,13,AM,Amazonas,Norte,Serviços Domésticos,1047.0
+2019,13,AM,Amazonas,Norte,Transporte e Logística,2227.25
+2019,14,RR,Roraima,Norte,"Adm. Pública, Saúde e Educação",5542.25
+2019,14,RR,Roraima,Norte,Agropecuária,1683.5
+2019,14,RR,Roraima,Norte,Alojamento e Alimentação,1694.5
+2019,14,RR,Roraima,Norte,Comércio e Reparação,2484.75
+2019,14,RR,Roraima,Norte,Construção,2003.25
+2019,14,RR,Roraima,Norte,Indústria Geral,2555.5
+2019,14,RR,Roraima,Norte,Informação e Finanças,3487.75
+2019,14,RR,Roraima,Norte,Outros Serviços,2049.5
+2019,14,RR,Roraima,Norte,Serviços Domésticos,1158.75
+2019,14,RR,Roraima,Norte,Transporte e Logística,2298.75
+2019,15,PA,Pará,Norte,"Adm. Pública, Saúde e Educação",4064.5
+2019,15,PA,Pará,Norte,Agropecuária,1251.25
+2019,15,PA,Pará,Norte,Alojamento e Alimentação,1360.25
+2019,15,PA,Pará,Norte,Comércio e Reparação,1860.75
+2019,15,PA,Pará,Norte,Construção,1656.75
+2019,15,PA,Pará,Norte,Indústria Geral,1962.0
+2019,15,PA,Pará,Norte,Informação e Finanças,3097.0
+2019,15,PA,Pará,Norte,Outros Serviços,1697.25
+2019,15,PA,Pará,Norte,Serviços Domésticos,916.0
+2019,15,PA,Pará,Norte,Transporte e Logística,2391.25
+2019,16,AP,Amapá,Norte,"Adm. Pública, Saúde e Educação",4871.25
+2019,16,AP,Amapá,Norte,Agropecuária,1498.25
+2019,16,AP,Amapá,Norte,Alojamento e Alimentação,1493.25
+2019,16,AP,Amapá,Norte,Comércio e Reparação,2100.5
+2019,16,AP,Amapá,Norte,Construção,1790.25
+2019,16,AP,Amapá,Norte,Indústria Geral,2202.5
+2019,16,AP,Amapá,Norte,Informação e Finanças,3084.0
+2019,16,AP,Amapá,Norte,Outros Serviços,1720.5
+2019,16,AP,Amapá,Norte,Serviços Domésticos,1056.5
+2019,16,AP,Amapá,Norte,Transporte e Logística,2058.5
+2019,17,TO,Tocantins,Norte,"Adm. Pública, Saúde e Educação",4216.25
+2019,17,TO,Tocantins,Norte,Agropecuária,1930.5
+2019,17,TO,Tocantins,Norte,Alojamento e Alimentação,1947.25
+2019,17,TO,Tocantins,Norte,Comércio e Reparação,2312.75
+2019,17,TO,Tocantins,Norte,Construção,2100.5
+2019,17,TO,Tocantins,Norte,Indústria Geral,1997.0
+2019,17,TO,Tocantins,Norte,Informação e Finanças,3538.75
+2019,17,TO,Tocantins,Norte,Outros Serviços,1944.0
+2019,17,TO,Tocantins,Norte,Serviços Domésticos,982.0
+2019,17,TO,Tocantins,Norte,Transporte e Logística,2554.75
+2019,21,MA,Maranhão,Nordeste,"Adm. Pública, Saúde e Educação",3329.25
+2019,21,MA,Maranhão,Nordeste,Agropecuária,779.25
+2019,21,MA,Maranhão,Nordeste,Alojamento e Alimentação,1449.5
+2019,21,MA,Maranhão,Nordeste,Comércio e Reparação,1879.0
+2019,21,MA,Maranhão,Nordeste,Construção,1510.25
+2019,21,MA,Maranhão,Nordeste,Indústria Geral,1804.25
+2019,21,MA,Maranhão,Nordeste,Informação e Finanças,2786.25
+2019,21,MA,Maranhão,Nordeste,Outros Serviços,1574.75
+2019,21,MA,Maranhão,Nordeste,Serviços Domésticos,793.0
+2019,21,MA,Maranhão,Nordeste,Transporte e Logística,2037.25
+2019,22,PI,Piauí,Nordeste,"Adm. Pública, Saúde e Educação",3577.75
+2019,22,PI,Piauí,Nordeste,Agropecuária,605.75
+2019,22,PI,Piauí,Nordeste,Alojamento e Alimentação,1384.25
+2019,22,PI,Piauí,Nordeste,Comércio e Reparação,1799.75
+2019,22,PI,Piauí,Nordeste,Construção,1466.75
+2019,22,PI,Piauí,Nordeste,Indústria Geral,1651.5
+2019,22,PI,Piauí,Nordeste,Informação e Finanças,3150.75
+2019,22,PI,Piauí,Nordeste,Outros Serviços,1603.75
+2019,22,PI,Piauí,Nordeste,Serviços Domésticos,788.5
+2019,22,PI,Piauí,Nordeste,Transporte e Logística,2164.25
+2019,23,CE,Ceará,Nordeste,"Adm. Pública, Saúde e Educação",4238.0
+2019,23,CE,Ceará,Nordeste,Agropecuária,672.25
+2019,23,CE,Ceará,Nordeste,Alojamento e Alimentação,1677.5
+2019,23,CE,Ceará,Nordeste,Comércio e Reparação,1983.0
+2019,23,CE,Ceará,Nordeste,Construção,2211.5
+2019,23,CE,Ceará,Nordeste,Indústria Geral,1877.25
+2019,23,CE,Ceará,Nordeste,Informação e Finanças,4245.25
+2019,23,CE,Ceará,Nordeste,Outros Serviços,1719.5
+2019,23,CE,Ceará,Nordeste,Serviços Domésticos,895.25
+2019,23,CE,Ceará,Nordeste,Transporte e Logística,2178.75
+2019,24,RN,Rio Grande do Norte,Nordeste,"Adm. Pública, Saúde e Educação",4476.0
+2019,24,RN,Rio Grande do Norte,Nordeste,Agropecuária,948.5
+2019,24,RN,Rio Grande do Norte,Nordeste,Alojamento e Alimentação,1649.25
+2019,24,RN,Rio Grande do Norte,Nordeste,Comércio e Reparação,2083.25
+2019,24,RN,Rio Grande do Norte,Nordeste,Construção,1825.0
+2019,24,RN,Rio Grande do Norte,Nordeste,Indústria Geral,2417.75
+2019,24,RN,Rio Grande do Norte,Nordeste,Informação e Finanças,3200.5
+2019,24,RN,Rio Grande do Norte,Nordeste,Outros Serviços,1583.5
+2019,24,RN,Rio Grande do Norte,Nordeste,Serviços Domésticos,923.5
+2019,24,RN,Rio Grande do Norte,Nordeste,Transporte e Logística,2045.5
+2019,25,PB,Paraíba,Nordeste,"Adm. Pública, Saúde e Educação",4160.0
+2019,25,PB,Paraíba,Nordeste,Agropecuária,907.25
+2019,25,PB,Paraíba,Nordeste,Alojamento e Alimentação,1572.5
+2019,25,PB,Paraíba,Nordeste,Comércio e Reparação,2018.5
+2019,25,PB,Paraíba,Nordeste,Construção,1866.75
+2019,25,PB,Paraíba,Nordeste,Indústria Geral,1852.5
+2019,25,PB,Paraíba,Nordeste,Informação e Finanças,3324.25
+2019,25,PB,Paraíba,Nordeste,Outros Serviços,1687.75
+2019,25,PB,Paraíba,Nordeste,Serviços Domésticos,839.5
+2019,25,PB,Paraíba,Nordeste,Transporte e Logística,2042.25
+2019,26,PE,Pernambuco,Nordeste,"Adm. Pública, Saúde e Educação",4150.25
+2019,26,PE,Pernambuco,Nordeste,Agropecuária,836.0
+2019,26,PE,Pernambuco,Nordeste,Alojamento e Alimentação,1562.75
+2019,26,PE,Pernambuco,Nordeste,Comércio e Reparação,2167.25
+2019,26,PE,Pernambuco,Nordeste,Construção,1647.25
+2019,26,PE,Pernambuco,Nordeste,Indústria Geral,2212.5
+2019,26,PE,Pernambuco,Nordeste,Informação e Finanças,3260.0
+2019,26,PE,Pernambuco,Nordeste,Outros Serviços,1990.75
+2019,26,PE,Pernambuco,Nordeste,Serviços Domésticos,978.25
+2019,26,PE,Pernambuco,Nordeste,Transporte e Logística,2255.75
+2019,27,AL,Alagoas,Nordeste,"Adm. Pública, Saúde e Educação",3581.75
+2019,27,AL,Alagoas,Nordeste,Agropecuária,1178.25
+2019,27,AL,Alagoas,Nordeste,Alojamento e Alimentação,1865.25
+2019,27,AL,Alagoas,Nordeste,Comércio e Reparação,1984.25
+2019,27,AL,Alagoas,Nordeste,Construção,1603.0
+2019,27,AL,Alagoas,Nordeste,Indústria Geral,2020.75
+2019,27,AL,Alagoas,Nordeste,Informação e Finanças,2915.75
+2019,27,AL,Alagoas,Nordeste,Outros Serviços,1539.75
+2019,27,AL,Alagoas,Nordeste,Serviços Domésticos,1009.0
+2019,27,AL,Alagoas,Nordeste,Transporte e Logística,2234.25
+2019,28,SE,Sergipe,Nordeste,"Adm. Pública, Saúde e Educação",4230.5
+2019,28,SE,Sergipe,Nordeste,Agropecuária,855.75
+2019,28,SE,Sergipe,Nordeste,Alojamento e Alimentação,1641.5
+2019,28,SE,Sergipe,Nordeste,Comércio e Reparação,1883.25
+2019,28,SE,Sergipe,Nordeste,Construção,1729.25
+2019,28,SE,Sergipe,Nordeste,Indústria Geral,1984.0
+2019,28,SE,Sergipe,Nordeste,Informação e Finanças,3051.0
+2019,28,SE,Sergipe,Nordeste,Outros Serviços,1561.0
+2019,28,SE,Sergipe,Nordeste,Serviços Domésticos,897.0
+2019,28,SE,Sergipe,Nordeste,Transporte e Logística,2089.0
+2019,29,BA,Bahia,Nordeste,"Adm. Pública, Saúde e Educação",4006.0
+2019,29,BA,Bahia,Nordeste,Agropecuária,1015.25
+2019,29,BA,Bahia,Nordeste,Alojamento e Alimentação,1494.75
+2019,29,BA,Bahia,Nordeste,Comércio e Reparação,1844.75
+2019,29,BA,Bahia,Nordeste,Construção,1614.25
+2019,29,BA,Bahia,Nordeste,Indústria Geral,2087.75
+2019,29,BA,Bahia,Nordeste,Informação e Finanças,3096.25
+2019,29,BA,Bahia,Nordeste,Outros Serviços,1650.0
+2019,29,BA,Bahia,Nordeste,Serviços Domésticos,804.0
+2019,29,BA,Bahia,Nordeste,Transporte e Logística,2416.25
+2019,31,MG,Minas Gerais,Sudeste,"Adm. Pública, Saúde e Educação",4071.0
+2019,31,MG,Minas Gerais,Sudeste,Agropecuária,2220.5
+2019,31,MG,Minas Gerais,Sudeste,Alojamento e Alimentação,1924.25
+2019,31,MG,Minas Gerais,Sudeste,Comércio e Reparação,2429.75
+2019,31,MG,Minas Gerais,Sudeste,Construção,2417.25
+2019,31,MG,Minas Gerais,Sudeste,Indústria Geral,2806.75
+2019,31,MG,Minas Gerais,Sudeste,Informação e Finanças,3861.5
+2019,31,MG,Minas Gerais,Sudeste,Outros Serviços,2173.5
+2019,31,MG,Minas Gerais,Sudeste,Serviços Domésticos,1214.75
+2019,31,MG,Minas Gerais,Sudeste,Transporte e Logística,2995.0
+2019,32,ES,Espírito Santo,Sudeste,"Adm. Pública, Saúde e Educação",4761.5
+2019,32,ES,Espírito Santo,Sudeste,Agropecuária,1853.75
+2019,32,ES,Espírito Santo,Sudeste,Alojamento e Alimentação,2095.75
+2019,32,ES,Espírito Santo,Sudeste,Comércio e Reparação,2760.5
+2019,32,ES,Espírito Santo,Sudeste,Construção,2468.5
+2019,32,ES,Espírito Santo,Sudeste,Indústria Geral,3467.0
+2019,32,ES,Espírito Santo,Sudeste,Informação e Finanças,4034.5
+2019,32,ES,Espírito Santo,Sudeste,Outros Serviços,2362.75
+2019,32,ES,Espírito Santo,Sudeste,Serviços Domésticos,1259.75
+2019,32,ES,Espírito Santo,Sudeste,Transporte e Logística,3202.75
+2019,33,RJ,Rio de Janeiro,Sudeste,"Adm. Pública, Saúde e Educação",5625.0
+2019,33,RJ,Rio de Janeiro,Sudeste,Agropecuária,1663.5
+2019,33,RJ,Rio de Janeiro,Sudeste,Alojamento e Alimentação,2270.75
+2019,33,RJ,Rio de Janeiro,Sudeste,Comércio e Reparação,2819.25
+2019,33,RJ,Rio de Janeiro,Sudeste,Construção,2741.75
+2019,33,RJ,Rio de Janeiro,Sudeste,Indústria Geral,4773.5
+2019,33,RJ,Rio de Janeiro,Sudeste,Informação e Finanças,4841.0
+2019,33,RJ,Rio de Janeiro,Sudeste,Outros Serviços,2687.5
+2019,33,RJ,Rio de Janeiro,Sudeste,Serviços Domésticos,1555.0
+2019,33,RJ,Rio de Janeiro,Sudeste,Transporte e Logística,3441.25
+2019,35,SP,São Paulo,Sudeste,"Adm. Pública, Saúde e Educação",5963.25
+2019,35,SP,São Paulo,Sudeste,Agropecuária,3256.5
+2019,35,SP,São Paulo,Sudeste,Alojamento e Alimentação,2558.75
+2019,35,SP,São Paulo,Sudeste,Comércio e Reparação,3441.5
+2019,35,SP,São Paulo,Sudeste,Construção,3253.5
+2019,35,SP,São Paulo,Sudeste,Indústria Geral,4334.0
+2019,35,SP,São Paulo,Sudeste,Informação e Finanças,5868.5
+2019,35,SP,São Paulo,Sudeste,Outros Serviços,3095.25
+2019,35,SP,São Paulo,Sudeste,Serviços Domésticos,1682.5
+2019,35,SP,São Paulo,Sudeste,Transporte e Logística,3922.25
+2019,41,PR,Paraná,Sul,"Adm. Pública, Saúde e Educação",5114.75
+2019,41,PR,Paraná,Sul,Agropecuária,2771.0
+2019,41,PR,Paraná,Sul,Alojamento e Alimentação,2434.75
+2019,41,PR,Paraná,Sul,Comércio e Reparação,3129.5
+2019,41,PR,Paraná,Sul,Construção,3033.25
+2019,41,PR,Paraná,Sul,Indústria Geral,3572.0
+2019,41,PR,Paraná,Sul,Informação e Finanças,4977.5
+2019,41,PR,Paraná,Sul,Outros Serviços,2861.5
+2019,41,PR,Paraná,Sul,Serviços Domésticos,1451.75
+2019,41,PR,Paraná,Sul,Transporte e Logística,3629.25
+2019,42,SC,Santa Catarina,Sul,"Adm. Pública, Saúde e Educação",4986.25
+2019,42,SC,Santa Catarina,Sul,Agropecuária,2900.5
+2019,42,SC,Santa Catarina,Sul,Alojamento e Alimentação,2693.25
+2019,42,SC,Santa Catarina,Sul,Comércio e Reparação,3208.0
+2019,42,SC,Santa Catarina,Sul,Construção,3280.0
+2019,42,SC,Santa Catarina,Sul,Indústria Geral,3235.5
+2019,42,SC,Santa Catarina,Sul,Informação e Finanças,4559.25
+2019,42,SC,Santa Catarina,Sul,Outros Serviços,3050.0
+2019,42,SC,Santa Catarina,Sul,Serviços Domésticos,1741.0
+2019,42,SC,Santa Catarina,Sul,Transporte e Logística,3989.0
+2019,43,RS,Rio Grande do Sul,Sul,"Adm. Pública, Saúde e Educação",5244.0
+2019,43,RS,Rio Grande do Sul,Sul,Agropecuária,2977.0
+2019,43,RS,Rio Grande do Sul,Sul,Alojamento e Alimentação,2469.5
+2019,43,RS,Rio Grande do Sul,Sul,Comércio e Reparação,2852.0
+2019,43,RS,Rio Grande do Sul,Sul,Construção,2849.75
+2019,43,RS,Rio Grande do Sul,Sul,Indústria Geral,3353.5
+2019,43,RS,Rio Grande do Sul,Sul,Informação e Finanças,4750.25
+2019,43,RS,Rio Grande do Sul,Sul,Outros Serviços,2734.75
+2019,43,RS,Rio Grande do Sul,Sul,Serviços Domésticos,1430.75
+2019,43,RS,Rio Grande do Sul,Sul,Transporte e Logística,3499.25
+2019,50,MS,Mato Grosso do Sul,Centro-Oeste,"Adm. Pública, Saúde e Educação",5234.0
+2019,50,MS,Mato Grosso do Sul,Centro-Oeste,Agropecuária,3151.0
+2019,50,MS,Mato Grosso do Sul,Centro-Oeste,Alojamento e Alimentação,2036.75
+2019,50,MS,Mato Grosso do Sul,Centro-Oeste,Comércio e Reparação,3043.75
+2019,50,MS,Mato Grosso do Sul,Centro-Oeste,Construção,2731.25
+2019,50,MS,Mato Grosso do Sul,Centro-Oeste,Indústria Geral,3030.75
+2019,50,MS,Mato Grosso do Sul,Centro-Oeste,Informação e Finanças,4108.75
+2019,50,MS,Mato Grosso do Sul,Centro-Oeste,Outros Serviços,2498.5
+2019,50,MS,Mato Grosso do Sul,Centro-Oeste,Serviços Domésticos,1364.25
+2019,50,MS,Mato Grosso do Sul,Centro-Oeste,Transporte e Logística,3495.75
+2019,51,MT,Mato Grosso,Centro-Oeste,"Adm. Pública, Saúde e Educação",4884.25
+2019,51,MT,Mato Grosso,Centro-Oeste,Agropecuária,3079.5
+2019,51,MT,Mato Grosso,Centro-Oeste,Alojamento e Alimentação,2430.5
+2019,51,MT,Mato Grosso,Centro-Oeste,Comércio e Reparação,3055.5
+2019,51,MT,Mato Grosso,Centro-Oeste,Construção,3111.75
+2019,51,MT,Mato Grosso,Centro-Oeste,Indústria Geral,2883.5
+2019,51,MT,Mato Grosso,Centro-Oeste,Informação e Finanças,3945.75
+2019,51,MT,Mato Grosso,Centro-Oeste,Outros Serviços,2618.0
+2019,51,MT,Mato Grosso,Centro-Oeste,Serviços Domésticos,1361.75
+2019,51,MT,Mato Grosso,Centro-Oeste,Transporte e Logística,3826.75
+2019,52,GO,Goiás,Centro-Oeste,"Adm. Pública, Saúde e Educação",4527.75
+2019,52,GO,Goiás,Centro-Oeste,Agropecuária,2687.25
+2019,52,GO,Goiás,Centro-Oeste,Alojamento e Alimentação,2091.0
+2019,52,GO,Goiás,Centro-Oeste,Comércio e Reparação,2649.5
+2019,52,GO,Goiás,Centro-Oeste,Construção,2694.5
+2019,52,GO,Goiás,Centro-Oeste,Indústria Geral,2795.25
+2019,52,GO,Goiás,Centro-Oeste,Informação e Finanças,4318.75
+2019,52,GO,Goiás,Centro-Oeste,Outros Serviços,2333.0
+2019,52,GO,Goiás,Centro-Oeste,Serviços Domésticos,1368.0
+2019,52,GO,Goiás,Centro-Oeste,Transporte e Logística,3063.25
+2019,53,DF,Distrito Federal,Centro-Oeste,"Adm. Pública, Saúde e Educação",10021.5
+2019,53,DF,Distrito Federal,Centro-Oeste,Agropecuária,4318.0
+2019,53,DF,Distrito Federal,Centro-Oeste,Alojamento e Alimentação,2847.0
+2019,53,DF,Distrito Federal,Centro-Oeste,Comércio e Reparação,3263.5
+2019,53,DF,Distrito Federal,Centro-Oeste,Construção,3297.25
+2019,53,DF,Distrito Federal,Centro-Oeste,Indústria Geral,3867.25
+2019,53,DF,Distrito Federal,Centro-Oeste,Informação e Finanças,5893.0
+2019,53,DF,Distrito Federal,Centro-Oeste,Outros Serviços,3516.25
+2019,53,DF,Distrito Federal,Centro-Oeste,Serviços Domésticos,1724.25
+2019,53,DF,Distrito Federal,Centro-Oeste,Transporte e Logística,4151.25
+2020,11,RO,Rondônia,Norte,"Adm. Pública, Saúde e Educação",4336.0
+2020,11,RO,Rondônia,Norte,Agropecuária,2374.0
+2020,11,RO,Rondônia,Norte,Alojamento e Alimentação,1815.0
+2020,11,RO,Rondônia,Norte,Comércio e Reparação,2310.0
+2020,11,RO,Rondônia,Norte,Construção,2261.5
+2020,11,RO,Rondônia,Norte,Indústria Geral,2280.75
+2020,11,RO,Rondônia,Norte,Informação e Finanças,3059.25
+2020,11,RO,Rondônia,Norte,Outros Serviços,2370.5
+2020,11,RO,Rondônia,Norte,Serviços Domésticos,1064.5
+2020,11,RO,Rondônia,Norte,Transporte e Logística,3220.25
+2020,12,AC,Acre,Norte,"Adm. Pública, Saúde e Educação",4630.0
+2020,12,AC,Acre,Norte,Agropecuária,1781.0
+2020,12,AC,Acre,Norte,Alojamento e Alimentação,2010.5
+2020,12,AC,Acre,Norte,Comércio e Reparação,2282.75
+2020,12,AC,Acre,Norte,Construção,1786.75
+2020,12,AC,Acre,Norte,Indústria Geral,1910.75
+2020,12,AC,Acre,Norte,Informação e Finanças,2799.25
+2020,12,AC,Acre,Norte,Outros Serviços,2017.25
+2020,12,AC,Acre,Norte,Serviços Domésticos,1011.5
+2020,12,AC,Acre,Norte,Transporte e Logística,2205.5
+2020,13,AM,Amazonas,Norte,"Adm. Pública, Saúde e Educação",4692.75
+2020,13,AM,Amazonas,Norte,Agropecuária,783.5
+2020,13,AM,Amazonas,Norte,Alojamento e Alimentação,1559.5
+2020,13,AM,Amazonas,Norte,Comércio e Reparação,2161.5
+2020,13,AM,Amazonas,Norte,Construção,2074.75
+2020,13,AM,Amazonas,Norte,Indústria Geral,2666.0
+2020,13,AM,Amazonas,Norte,Informação e Finanças,3189.25
+2020,13,AM,Amazonas,Norte,Outros Serviços,1743.0
+2020,13,AM,Amazonas,Norte,Serviços Domésticos,1074.0
+2020,13,AM,Amazonas,Norte,Transporte e Logística,2219.0
+2020,14,RR,Roraima,Norte,"Adm. Pública, Saúde e Educação",5904.25
+2020,14,RR,Roraima,Norte,Agropecuária,1779.25
+2020,14,RR,Roraima,Norte,Alojamento e Alimentação,1666.5
+2020,14,RR,Roraima,Norte,Comércio e Reparação,2287.25
+2020,14,RR,Roraima,Norte,Construção,1631.75
+2020,14,RR,Roraima,Norte,Indústria Geral,2236.25
+2020,14,RR,Roraima,Norte,Informação e Finanças,3554.0
+2020,14,RR,Roraima,Norte,Outros Serviços,1840.0
+2020,14,RR,Roraima,Norte,Serviços Domésticos,1087.75
+2020,14,RR,Roraima,Norte,Transporte e Logística,2304.5
+2020,15,PA,Pará,Norte,"Adm. Pública, Saúde e Educação",4425.75
+2020,15,PA,Pará,Norte,Agropecuária,1359.0
+2020,15,PA,Pará,Norte,Alojamento e Alimentação,1503.0
+2020,15,PA,Pará,Norte,Comércio e Reparação,1872.25
+2020,15,PA,Pará,Norte,Construção,1788.0
+2020,15,PA,Pará,Norte,Indústria Geral,1967.0
+2020,15,PA,Pará,Norte,Informação e Finanças,3265.75
+2020,15,PA,Pará,Norte,Outros Serviços,1712.5
+2020,15,PA,Pará,Norte,Serviços Domésticos,915.25
+2020,15,PA,Pará,Norte,Transporte e Logística,2165.25
+2020,16,AP,Amapá,Norte,"Adm. Pública, Saúde e Educação",5037.5
+2020,16,AP,Amapá,Norte,Agropecuária,1323.25
+2020,16,AP,Amapá,Norte,Alojamento e Alimentação,1703.75
+2020,16,AP,Amapá,Norte,Comércio e Reparação,1908.0
+2020,16,AP,Amapá,Norte,Construção,1829.75
+2020,16,AP,Amapá,Norte,Indústria Geral,2031.75
+2020,16,AP,Amapá,Norte,Informação e Finanças,3066.75
+2020,16,AP,Amapá,Norte,Outros Serviços,1702.25
+2020,16,AP,Amapá,Norte,Serviços Domésticos,1133.25
+2020,16,AP,Amapá,Norte,Transporte e Logística,2130.75
+2020,17,TO,Tocantins,Norte,"Adm. Pública, Saúde e Educação",4139.0
+2020,17,TO,Tocantins,Norte,Agropecuária,1810.25
+2020,17,TO,Tocantins,Norte,Alojamento e Alimentação,1625.5
+2020,17,TO,Tocantins,Norte,Comércio e Reparação,2301.5
+2020,17,TO,Tocantins,Norte,Construção,1844.75
+2020,17,TO,Tocantins,Norte,Indústria Geral,1970.75
+2020,17,TO,Tocantins,Norte,Informação e Finanças,3636.0
+2020,17,TO,Tocantins,Norte,Outros Serviços,2163.0
+2020,17,TO,Tocantins,Norte,Serviços Domésticos,1008.75
+2020,17,TO,Tocantins,Norte,Transporte e Logística,2155.5
+2020,21,MA,Maranhão,Nordeste,"Adm. Pública, Saúde e Educação",3287.25
+2020,21,MA,Maranhão,Nordeste,Agropecuária,833.25
+2020,21,MA,Maranhão,Nordeste,Alojamento e Alimentação,1372.75
+2020,21,MA,Maranhão,Nordeste,Comércio e Reparação,1954.75
+2020,21,MA,Maranhão,Nordeste,Construção,1497.0
+2020,21,MA,Maranhão,Nordeste,Indústria Geral,1844.5
+2020,21,MA,Maranhão,Nordeste,Informação e Finanças,2818.0
+2020,21,MA,Maranhão,Nordeste,Outros Serviços,1585.25
+2020,21,MA,Maranhão,Nordeste,Serviços Domésticos,784.75
+2020,21,MA,Maranhão,Nordeste,Transporte e Logística,1877.25
+2020,22,PI,Piauí,Nordeste,"Adm. Pública, Saúde e Educação",3795.0
+2020,22,PI,Piauí,Nordeste,Agropecuária,603.0
+2020,22,PI,Piauí,Nordeste,Alojamento e Alimentação,1303.0
+2020,22,PI,Piauí,Nordeste,Comércio e Reparação,1803.75
+2020,22,PI,Piauí,Nordeste,Construção,1466.25
+2020,22,PI,Piauí,Nordeste,Indústria Geral,1608.5
+2020,22,PI,Piauí,Nordeste,Informação e Finanças,2427.75
+2020,22,PI,Piauí,Nordeste,Outros Serviços,1583.5
+2020,22,PI,Piauí,Nordeste,Serviços Domésticos,979.5
+2020,22,PI,Piauí,Nordeste,Transporte e Logística,2554.75
+2020,23,CE,Ceará,Nordeste,"Adm. Pública, Saúde e Educação",4038.25
+2020,23,CE,Ceará,Nordeste,Agropecuária,751.75
+2020,23,CE,Ceará,Nordeste,Alojamento e Alimentação,1806.0
+2020,23,CE,Ceará,Nordeste,Comércio e Reparação,2025.0
+2020,23,CE,Ceará,Nordeste,Construção,2072.5
+2020,23,CE,Ceará,Nordeste,Indústria Geral,2133.5
+2020,23,CE,Ceará,Nordeste,Informação e Finanças,3472.75
+2020,23,CE,Ceará,Nordeste,Outros Serviços,1679.25
+2020,23,CE,Ceará,Nordeste,Serviços Domésticos,918.25
+2020,23,CE,Ceará,Nordeste,Transporte e Logística,2114.75
+2020,24,RN,Rio Grande do Norte,Nordeste,"Adm. Pública, Saúde e Educação",4629.25
+2020,24,RN,Rio Grande do Norte,Nordeste,Agropecuária,931.75
+2020,24,RN,Rio Grande do Norte,Nordeste,Alojamento e Alimentação,1473.5
+2020,24,RN,Rio Grande do Norte,Nordeste,Comércio e Reparação,2213.0
+2020,24,RN,Rio Grande do Norte,Nordeste,Construção,1731.25
+2020,24,RN,Rio Grande do Norte,Nordeste,Indústria Geral,2312.0
+2020,24,RN,Rio Grande do Norte,Nordeste,Informação e Finanças,3740.75
+2020,24,RN,Rio Grande do Norte,Nordeste,Outros Serviços,2050.75
+2020,24,RN,Rio Grande do Norte,Nordeste,Serviços Domésticos,889.5
+2020,24,RN,Rio Grande do Norte,Nordeste,Transporte e Logística,2306.75
+2020,25,PB,Paraíba,Nordeste,"Adm. Pública, Saúde e Educação",4171.0
+2020,25,PB,Paraíba,Nordeste,Agropecuária,871.25
+2020,25,PB,Paraíba,Nordeste,Alojamento e Alimentação,1538.5
+2020,25,PB,Paraíba,Nordeste,Comércio e Reparação,1997.25
+2020,25,PB,Paraíba,Nordeste,Construção,1663.0
+2020,25,PB,Paraíba,Nordeste,Indústria Geral,1793.0
+2020,25,PB,Paraíba,Nordeste,Informação e Finanças,4476.25
+2020,25,PB,Paraíba,Nordeste,Outros Serviços,1700.0
+2020,25,PB,Paraíba,Nordeste,Serviços Domésticos,842.5
+2020,25,PB,Paraíba,Nordeste,Transporte e Logística,1833.0
+2020,26,PE,Pernambuco,Nordeste,"Adm. Pública, Saúde e Educação",4189.75
+2020,26,PE,Pernambuco,Nordeste,Agropecuária,889.0
+2020,26,PE,Pernambuco,Nordeste,Alojamento e Alimentação,1604.5
+2020,26,PE,Pernambuco,Nordeste,Comércio e Reparação,2062.5
+2020,26,PE,Pernambuco,Nordeste,Construção,1904.25
+2020,26,PE,Pernambuco,Nordeste,Indústria Geral,2086.25
+2020,26,PE,Pernambuco,Nordeste,Informação e Finanças,3097.25
+2020,26,PE,Pernambuco,Nordeste,Outros Serviços,1886.5
+2020,26,PE,Pernambuco,Nordeste,Serviços Domésticos,956.25
+2020,26,PE,Pernambuco,Nordeste,Transporte e Logística,2178.75
+2020,27,AL,Alagoas,Nordeste,"Adm. Pública, Saúde e Educação",3319.75
+2020,27,AL,Alagoas,Nordeste,Agropecuária,1362.5
+2020,27,AL,Alagoas,Nordeste,Alojamento e Alimentação,1608.75
+2020,27,AL,Alagoas,Nordeste,Comércio e Reparação,1776.75
+2020,27,AL,Alagoas,Nordeste,Construção,1656.25
+2020,27,AL,Alagoas,Nordeste,Indústria Geral,2273.0
+2020,27,AL,Alagoas,Nordeste,Informação e Finanças,2616.5
+2020,27,AL,Alagoas,Nordeste,Outros Serviços,1643.5
+2020,27,AL,Alagoas,Nordeste,Serviços Domésticos,924.0
+2020,27,AL,Alagoas,Nordeste,Transporte e Logística,2130.25
+2020,28,SE,Sergipe,Nordeste,"Adm. Pública, Saúde e Educação",4297.75
+2020,28,SE,Sergipe,Nordeste,Agropecuária,891.0
+2020,28,SE,Sergipe,Nordeste,Alojamento e Alimentação,1864.25
+2020,28,SE,Sergipe,Nordeste,Comércio e Reparação,2301.25
+2020,28,SE,Sergipe,Nordeste,Construção,1717.75
+2020,28,SE,Sergipe,Nordeste,Indústria Geral,2054.5
+2020,28,SE,Sergipe,Nordeste,Informação e Finanças,3020.75
+2020,28,SE,Sergipe,Nordeste,Outros Serviços,1497.0
+2020,28,SE,Sergipe,Nordeste,Serviços Domésticos,884.5
+2020,28,SE,Sergipe,Nordeste,Transporte e Logística,1946.5
+2020,29,BA,Bahia,Nordeste,"Adm. Pública, Saúde e Educação",3857.5
+2020,29,BA,Bahia,Nordeste,Agropecuária,1294.0
+2020,29,BA,Bahia,Nordeste,Alojamento e Alimentação,1507.25
+2020,29,BA,Bahia,Nordeste,Comércio e Reparação,1944.75
+2020,29,BA,Bahia,Nordeste,Construção,1677.25
+2020,29,BA,Bahia,Nordeste,Indústria Geral,2600.5
+2020,29,BA,Bahia,Nordeste,Informação e Finanças,3161.5
+2020,29,BA,Bahia,Nordeste,Outros Serviços,1782.25
+2020,29,BA,Bahia,Nordeste,Serviços Domésticos,836.0
+2020,29,BA,Bahia,Nordeste,Transporte e Logística,2402.25
+2020,31,MG,Minas Gerais,Sudeste,"Adm. Pública, Saúde e Educação",4242.25
+2020,31,MG,Minas Gerais,Sudeste,Agropecuária,2166.25
+2020,31,MG,Minas Gerais,Sudeste,Alojamento e Alimentação,2115.25
+2020,31,MG,Minas Gerais,Sudeste,Comércio e Reparação,2501.25
+2020,31,MG,Minas Gerais,Sudeste,Construção,2446.75
+2020,31,MG,Minas Gerais,Sudeste,Indústria Geral,2956.5
+2020,31,MG,Minas Gerais,Sudeste,Informação e Finanças,3851.0
+2020,31,MG,Minas Gerais,Sudeste,Outros Serviços,2295.75
+2020,31,MG,Minas Gerais,Sudeste,Serviços Domésticos,1209.75
+2020,31,MG,Minas Gerais,Sudeste,Transporte e Logística,2954.75
+2020,32,ES,Espírito Santo,Sudeste,"Adm. Pública, Saúde e Educação",4621.0
+2020,32,ES,Espírito Santo,Sudeste,Agropecuária,1962.75
+2020,32,ES,Espírito Santo,Sudeste,Alojamento e Alimentação,2150.75
+2020,32,ES,Espírito Santo,Sudeste,Comércio e Reparação,2756.25
+2020,32,ES,Espírito Santo,Sudeste,Construção,2447.0
+2020,32,ES,Espírito Santo,Sudeste,Indústria Geral,3552.75
+2020,32,ES,Espírito Santo,Sudeste,Informação e Finanças,3873.5
+2020,32,ES,Espírito Santo,Sudeste,Outros Serviços,2476.25
+2020,32,ES,Espírito Santo,Sudeste,Serviços Domésticos,1215.0
+2020,32,ES,Espírito Santo,Sudeste,Transporte e Logística,3226.75
+2020,33,RJ,Rio de Janeiro,Sudeste,"Adm. Pública, Saúde e Educação",6156.0
+2020,33,RJ,Rio de Janeiro,Sudeste,Agropecuária,1635.5
+2020,33,RJ,Rio de Janeiro,Sudeste,Alojamento e Alimentação,2213.75
+2020,33,RJ,Rio de Janeiro,Sudeste,Comércio e Reparação,3015.5
+2020,33,RJ,Rio de Janeiro,Sudeste,Construção,2786.75
+2020,33,RJ,Rio de Janeiro,Sudeste,Indústria Geral,5136.0
+2020,33,RJ,Rio de Janeiro,Sudeste,Informação e Finanças,5271.75
+2020,33,RJ,Rio de Janeiro,Sudeste,Outros Serviços,2884.25
+2020,33,RJ,Rio de Janeiro,Sudeste,Serviços Domésticos,1505.25
+2020,33,RJ,Rio de Janeiro,Sudeste,Transporte e Logística,3663.75
+2020,35,SP,São Paulo,Sudeste,"Adm. Pública, Saúde e Educação",5811.75
+2020,35,SP,São Paulo,Sudeste,Agropecuária,3066.75
+2020,35,SP,São Paulo,Sudeste,Alojamento e Alimentação,2703.25
+2020,35,SP,São Paulo,Sudeste,Comércio e Reparação,3621.0
+2020,35,SP,São Paulo,Sudeste,Construção,3373.0
+2020,35,SP,São Paulo,Sudeste,Indústria Geral,4856.75
+2020,35,SP,São Paulo,Sudeste,Informação e Finanças,6126.5
+2020,35,SP,São Paulo,Sudeste,Outros Serviços,3229.75
+2020,35,SP,São Paulo,Sudeste,Serviços Domésticos,1614.0
+2020,35,SP,São Paulo,Sudeste,Transporte e Logística,3727.0
+2020,41,PR,Paraná,Sul,"Adm. Pública, Saúde e Educação",5475.5
+2020,41,PR,Paraná,Sul,Agropecuária,2913.5
+2020,41,PR,Paraná,Sul,Alojamento e Alimentação,2435.25
+2020,41,PR,Paraná,Sul,Comércio e Reparação,3241.75
+2020,41,PR,Paraná,Sul,Construção,2944.75
+2020,41,PR,Paraná,Sul,Indústria Geral,3285.5
+2020,41,PR,Paraná,Sul,Informação e Finanças,4805.0
+2020,41,PR,Paraná,Sul,Outros Serviços,2713.75
+2020,41,PR,Paraná,Sul,Serviços Domésticos,1398.0
+2020,41,PR,Paraná,Sul,Transporte e Logística,3529.25
+2020,42,SC,Santa Catarina,Sul,"Adm. Pública, Saúde e Educação",5208.25
+2020,42,SC,Santa Catarina,Sul,Agropecuária,2944.75
+2020,42,SC,Santa Catarina,Sul,Alojamento e Alimentação,2847.25
+2020,42,SC,Santa Catarina,Sul,Comércio e Reparação,3224.25
+2020,42,SC,Santa Catarina,Sul,Construção,3361.25
+2020,42,SC,Santa Catarina,Sul,Indústria Geral,3312.75
+2020,42,SC,Santa Catarina,Sul,Informação e Finanças,4957.75
+2020,42,SC,Santa Catarina,Sul,Outros Serviços,3175.0
+2020,42,SC,Santa Catarina,Sul,Serviços Domésticos,1748.25
+2020,42,SC,Santa Catarina,Sul,Transporte e Logística,3510.25
+2020,43,RS,Rio Grande do Sul,Sul,"Adm. Pública, Saúde e Educação",5327.75
+2020,43,RS,Rio Grande do Sul,Sul,Agropecuária,2967.5
+2020,43,RS,Rio Grande do Sul,Sul,Alojamento e Alimentação,2109.0
+2020,43,RS,Rio Grande do Sul,Sul,Comércio e Reparação,2856.25
+2020,43,RS,Rio Grande do Sul,Sul,Construção,2821.5
+2020,43,RS,Rio Grande do Sul,Sul,Indústria Geral,3801.25
+2020,43,RS,Rio Grande do Sul,Sul,Informação e Finanças,4678.25
+2020,43,RS,Rio Grande do Sul,Sul,Outros Serviços,2746.75
+2020,43,RS,Rio Grande do Sul,Sul,Serviços Domésticos,1410.25
+2020,43,RS,Rio Grande do Sul,Sul,Transporte e Logística,3321.0
+2020,50,MS,Mato Grosso do Sul,Centro-Oeste,"Adm. Pública, Saúde e Educação",5237.0
+2020,50,MS,Mato Grosso do Sul,Centro-Oeste,Agropecuária,3607.5
+2020,50,MS,Mato Grosso do Sul,Centro-Oeste,Alojamento e Alimentação,2279.75
+2020,50,MS,Mato Grosso do Sul,Centro-Oeste,Comércio e Reparação,2821.25
+2020,50,MS,Mato Grosso do Sul,Centro-Oeste,Construção,2780.25
+2020,50,MS,Mato Grosso do Sul,Centro-Oeste,Indústria Geral,3447.75
+2020,50,MS,Mato Grosso do Sul,Centro-Oeste,Informação e Finanças,3856.75
+2020,50,MS,Mato Grosso do Sul,Centro-Oeste,Outros Serviços,2409.25
+2020,50,MS,Mato Grosso do Sul,Centro-Oeste,Serviços Domésticos,1287.75
+2020,50,MS,Mato Grosso do Sul,Centro-Oeste,Transporte e Logística,3116.5
+2020,51,MT,Mato Grosso,Centro-Oeste,"Adm. Pública, Saúde e Educação",5219.5
+2020,51,MT,Mato Grosso,Centro-Oeste,Agropecuária,3182.75
+2020,51,MT,Mato Grosso,Centro-Oeste,Alojamento e Alimentação,2317.25
+2020,51,MT,Mato Grosso,Centro-Oeste,Comércio e Reparação,3062.5
+2020,51,MT,Mato Grosso,Centro-Oeste,Construção,2923.5
+2020,51,MT,Mato Grosso,Centro-Oeste,Indústria Geral,2697.5
+2020,51,MT,Mato Grosso,Centro-Oeste,Informação e Finanças,4879.5
+2020,51,MT,Mato Grosso,Centro-Oeste,Outros Serviços,2629.75
+2020,51,MT,Mato Grosso,Centro-Oeste,Serviços Domésticos,1290.75
+2020,51,MT,Mato Grosso,Centro-Oeste,Transporte e Logística,3416.25
+2020,52,GO,Goiás,Centro-Oeste,"Adm. Pública, Saúde e Educação",4733.5
+2020,52,GO,Goiás,Centro-Oeste,Agropecuária,2976.0
+2020,52,GO,Goiás,Centro-Oeste,Alojamento e Alimentação,2116.75
+2020,52,GO,Goiás,Centro-Oeste,Comércio e Reparação,2779.5
+2020,52,GO,Goiás,Centro-Oeste,Construção,2378.5
+2020,52,GO,Goiás,Centro-Oeste,Indústria Geral,2943.5
+2020,52,GO,Goiás,Centro-Oeste,Informação e Finanças,3766.25
+2020,52,GO,Goiás,Centro-Oeste,Outros Serviços,2684.5
+2020,52,GO,Goiás,Centro-Oeste,Serviços Domésticos,1424.5
+2020,52,GO,Goiás,Centro-Oeste,Transporte e Logística,3070.0
+2020,53,DF,Distrito Federal,Centro-Oeste,"Adm. Pública, Saúde e Educação",9988.75
+2020,53,DF,Distrito Federal,Centro-Oeste,Agropecuária,3062.5
+2020,53,DF,Distrito Federal,Centro-Oeste,Alojamento e Alimentação,2671.75
+2020,53,DF,Distrito Federal,Centro-Oeste,Comércio e Reparação,3452.5
+2020,53,DF,Distrito Federal,Centro-Oeste,Construção,3685.75
+2020,53,DF,Distrito Federal,Centro-Oeste,Indústria Geral,4138.0
+2020,53,DF,Distrito Federal,Centro-Oeste,Informação e Finanças,5617.5
+2020,53,DF,Distrito Federal,Centro-Oeste,Outros Serviços,3696.5
+2020,53,DF,Distrito Federal,Centro-Oeste,Serviços Domésticos,1717.5
+2020,53,DF,Distrito Federal,Centro-Oeste,Transporte e Logística,3627.0
+2021,11,RO,Rondônia,Norte,"Adm. Pública, Saúde e Educação",3906.0
+2021,11,RO,Rondônia,Norte,Agropecuária,2405.0
+2021,11,RO,Rondônia,Norte,Alojamento e Alimentação,1893.75
+2021,11,RO,Rondônia,Norte,Comércio e Reparação,2499.0
+2021,11,RO,Rondônia,Norte,Construção,2173.5
+2021,11,RO,Rondônia,Norte,Indústria Geral,2163.25
+2021,11,RO,Rondônia,Norte,Informação e Finanças,3027.5
+2021,11,RO,Rondônia,Norte,Outros Serviços,2240.5
+2021,11,RO,Rondônia,Norte,Serviços Domésticos,1054.0
+2021,11,RO,Rondônia,Norte,Transporte e Logística,2939.5
+2021,12,AC,Acre,Norte,"Adm. Pública, Saúde e Educação",4522.0
+2021,12,AC,Acre,Norte,Agropecuária,1914.25
+2021,12,AC,Acre,Norte,Alojamento e Alimentação,1941.25
+2021,12,AC,Acre,Norte,Comércio e Reparação,2118.0
+2021,12,AC,Acre,Norte,Construção,1783.25
+2021,12,AC,Acre,Norte,Indústria Geral,1853.5
+2021,12,AC,Acre,Norte,Informação e Finanças,2627.75
+2021,12,AC,Acre,Norte,Outros Serviços,2011.75
+2021,12,AC,Acre,Norte,Serviços Domésticos,1072.75
+2021,12,AC,Acre,Norte,Transporte e Logística,2227.25
+2021,13,AM,Amazonas,Norte,"Adm. Pública, Saúde e Educação",3854.75
+2021,13,AM,Amazonas,Norte,Agropecuária,947.25
+2021,13,AM,Amazonas,Norte,Alojamento e Alimentação,1362.25
+2021,13,AM,Amazonas,Norte,Comércio e Reparação,2065.75
+2021,13,AM,Amazonas,Norte,Construção,1655.5
+2021,13,AM,Amazonas,Norte,Indústria Geral,2446.0
+2021,13,AM,Amazonas,Norte,Informação e Finanças,3166.25
+2021,13,AM,Amazonas,Norte,Outros Serviços,1690.5
+2021,13,AM,Amazonas,Norte,Serviços Domésticos,984.0
+2021,13,AM,Amazonas,Norte,Transporte e Logística,1968.75
+2021,14,RR,Roraima,Norte,"Adm. Pública, Saúde e Educação",4857.0
+2021,14,RR,Roraima,Norte,Agropecuária,1584.0
+2021,14,RR,Roraima,Norte,Alojamento e Alimentação,1860.75
+2021,14,RR,Roraima,Norte,Comércio e Reparação,1988.5
+2021,14,RR,Roraima,Norte,Construção,1638.75
+2021,14,RR,Roraima,Norte,Indústria Geral,2272.5
+2021,14,RR,Roraima,Norte,Informação e Finanças,3271.75
+2021,14,RR,Roraima,Norte,Outros Serviços,2351.75
+2021,14,RR,Roraima,Norte,Serviços Domésticos,1091.0
+2021,14,RR,Roraima,Norte,Transporte e Logística,2044.0
+2021,15,PA,Pará,Norte,"Adm. Pública, Saúde e Educação",4124.5
+2021,15,PA,Pará,Norte,Agropecuária,1304.0
+2021,15,PA,Pará,Norte,Alojamento e Alimentação,1972.75
+2021,15,PA,Pará,Norte,Comércio e Reparação,1883.25
+2021,15,PA,Pará,Norte,Construção,1779.75
+2021,15,PA,Pará,Norte,Indústria Geral,1906.0
+2021,15,PA,Pará,Norte,Informação e Finanças,3182.75
+2021,15,PA,Pará,Norte,Outros Serviços,1524.25
+2021,15,PA,Pará,Norte,Serviços Domésticos,874.5
+2021,15,PA,Pará,Norte,Transporte e Logística,1966.75
+2021,16,AP,Amapá,Norte,"Adm. Pública, Saúde e Educação",5001.75
+2021,16,AP,Amapá,Norte,Agropecuária,1230.25
+2021,16,AP,Amapá,Norte,Alojamento e Alimentação,1961.5
+2021,16,AP,Amapá,Norte,Comércio e Reparação,2209.75
+2021,16,AP,Amapá,Norte,Construção,1569.0
+2021,16,AP,Amapá,Norte,Indústria Geral,1899.75
+2021,16,AP,Amapá,Norte,Informação e Finanças,2916.0
+2021,16,AP,Amapá,Norte,Outros Serviços,2329.75
+2021,16,AP,Amapá,Norte,Serviços Domésticos,1097.25
+2021,16,AP,Amapá,Norte,Transporte e Logística,1904.0
+2021,17,TO,Tocantins,Norte,"Adm. Pública, Saúde e Educação",4206.0
+2021,17,TO,Tocantins,Norte,Agropecuária,2101.0
+2021,17,TO,Tocantins,Norte,Alojamento e Alimentação,1797.25
+2021,17,TO,Tocantins,Norte,Comércio e Reparação,2197.0
+2021,17,TO,Tocantins,Norte,Construção,1747.25
+2021,17,TO,Tocantins,Norte,Indústria Geral,1935.25
+2021,17,TO,Tocantins,Norte,Informação e Finanças,4351.75
+2021,17,TO,Tocantins,Norte,Outros Serviços,1821.25
+2021,17,TO,Tocantins,Norte,Serviços Domésticos,956.75
+2021,17,TO,Tocantins,Norte,Transporte e Logística,2154.75
+2021,21,MA,Maranhão,Nordeste,"Adm. Pública, Saúde e Educação",3097.5
+2021,21,MA,Maranhão,Nordeste,Agropecuária,978.25
+2021,21,MA,Maranhão,Nordeste,Alojamento e Alimentação,1419.25
+2021,21,MA,Maranhão,Nordeste,Comércio e Reparação,1869.5
+2021,21,MA,Maranhão,Nordeste,Construção,1590.0
+2021,21,MA,Maranhão,Nordeste,Indústria Geral,1691.25
+2021,21,MA,Maranhão,Nordeste,Informação e Finanças,2297.0
+2021,21,MA,Maranhão,Nordeste,Outros Serviços,1498.75
+2021,21,MA,Maranhão,Nordeste,Serviços Domésticos,760.75
+2021,21,MA,Maranhão,Nordeste,Transporte e Logística,1983.0
+2021,22,PI,Piauí,Nordeste,"Adm. Pública, Saúde e Educação",3728.5
+2021,22,PI,Piauí,Nordeste,Agropecuária,619.5
+2021,22,PI,Piauí,Nordeste,Alojamento e Alimentação,1335.5
+2021,22,PI,Piauí,Nordeste,Comércio e Reparação,1708.5
+2021,22,PI,Piauí,Nordeste,Construção,1523.75
+2021,22,PI,Piauí,Nordeste,Indústria Geral,1640.5
+2021,22,PI,Piauí,Nordeste,Informação e Finanças,2760.25
+2021,22,PI,Piauí,Nordeste,Outros Serviços,1519.25
+2021,22,PI,Piauí,Nordeste,Serviços Domésticos,710.0
+2021,22,PI,Piauí,Nordeste,Transporte e Logística,2214.75
+2021,23,CE,Ceará,Nordeste,"Adm. Pública, Saúde e Educação",3693.75
+2021,23,CE,Ceará,Nordeste,Agropecuária,774.0
+2021,23,CE,Ceará,Nordeste,Alojamento e Alimentação,1743.5
+2021,23,CE,Ceará,Nordeste,Comércio e Reparação,2006.5
+2021,23,CE,Ceará,Nordeste,Construção,1800.5
+2021,23,CE,Ceará,Nordeste,Indústria Geral,1999.25
+2021,23,CE,Ceará,Nordeste,Informação e Finanças,3526.25
+2021,23,CE,Ceará,Nordeste,Outros Serviços,1619.5
+2021,23,CE,Ceará,Nordeste,Serviços Domésticos,835.25
+2021,23,CE,Ceará,Nordeste,Transporte e Logística,2006.0
+2021,24,RN,Rio Grande do Norte,Nordeste,"Adm. Pública, Saúde e Educação",4384.5
+2021,24,RN,Rio Grande do Norte,Nordeste,Agropecuária,977.5
+2021,24,RN,Rio Grande do Norte,Nordeste,Alojamento e Alimentação,1685.25
+2021,24,RN,Rio Grande do Norte,Nordeste,Comércio e Reparação,2109.0
+2021,24,RN,Rio Grande do Norte,Nordeste,Construção,1569.25
+2021,24,RN,Rio Grande do Norte,Nordeste,Indústria Geral,2271.5
+2021,24,RN,Rio Grande do Norte,Nordeste,Informação e Finanças,3442.25
+2021,24,RN,Rio Grande do Norte,Nordeste,Outros Serviços,1915.25
+2021,24,RN,Rio Grande do Norte,Nordeste,Serviços Domésticos,850.0
+2021,24,RN,Rio Grande do Norte,Nordeste,Transporte e Logística,1978.5
+2021,25,PB,Paraíba,Nordeste,"Adm. Pública, Saúde e Educação",3960.5
+2021,25,PB,Paraíba,Nordeste,Agropecuária,816.25
+2021,25,PB,Paraíba,Nordeste,Alojamento e Alimentação,1546.25
+2021,25,PB,Paraíba,Nordeste,Comércio e Reparação,1823.25
+2021,25,PB,Paraíba,Nordeste,Construção,1538.25
+2021,25,PB,Paraíba,Nordeste,Indústria Geral,1687.5
+2021,25,PB,Paraíba,Nordeste,Informação e Finanças,3982.0
+2021,25,PB,Paraíba,Nordeste,Outros Serviços,1505.0
+2021,25,PB,Paraíba,Nordeste,Serviços Domésticos,821.0
+2021,25,PB,Paraíba,Nordeste,Transporte e Logística,1945.5
+2021,26,PE,Pernambuco,Nordeste,"Adm. Pública, Saúde e Educação",3952.25
+2021,26,PE,Pernambuco,Nordeste,Agropecuária,965.75
+2021,26,PE,Pernambuco,Nordeste,Alojamento e Alimentação,1458.75
+2021,26,PE,Pernambuco,Nordeste,Comércio e Reparação,2057.0
+2021,26,PE,Pernambuco,Nordeste,Construção,1695.0
+2021,26,PE,Pernambuco,Nordeste,Indústria Geral,1780.75
+2021,26,PE,Pernambuco,Nordeste,Informação e Finanças,3145.25
+2021,26,PE,Pernambuco,Nordeste,Outros Serviços,1828.25
+2021,26,PE,Pernambuco,Nordeste,Serviços Domésticos,916.5
+2021,26,PE,Pernambuco,Nordeste,Transporte e Logística,2044.25
+2021,27,AL,Alagoas,Nordeste,"Adm. Pública, Saúde e Educação",3700.5
+2021,27,AL,Alagoas,Nordeste,Agropecuária,1160.0
+2021,27,AL,Alagoas,Nordeste,Alojamento e Alimentação,1433.25
+2021,27,AL,Alagoas,Nordeste,Comércio e Reparação,1799.0
+2021,27,AL,Alagoas,Nordeste,Construção,1606.0
+2021,27,AL,Alagoas,Nordeste,Indústria Geral,1777.5
+2021,27,AL,Alagoas,Nordeste,Informação e Finanças,3038.25
+2021,27,AL,Alagoas,Nordeste,Outros Serviços,1803.5
+2021,27,AL,Alagoas,Nordeste,Serviços Domésticos,941.75
+2021,27,AL,Alagoas,Nordeste,Transporte e Logística,1853.5
+2021,28,SE,Sergipe,Nordeste,"Adm. Pública, Saúde e Educação",4411.75
+2021,28,SE,Sergipe,Nordeste,Agropecuária,931.0
+2021,28,SE,Sergipe,Nordeste,Alojamento e Alimentação,1356.0
+2021,28,SE,Sergipe,Nordeste,Comércio e Reparação,1734.0
+2021,28,SE,Sergipe,Nordeste,Construção,1711.25
+2021,28,SE,Sergipe,Nordeste,Indústria Geral,2446.75
+2021,28,SE,Sergipe,Nordeste,Informação e Finanças,3098.75
+2021,28,SE,Sergipe,Nordeste,Outros Serviços,1548.5
+2021,28,SE,Sergipe,Nordeste,Serviços Domésticos,939.75
+2021,28,SE,Sergipe,Nordeste,Transporte e Logística,1906.5
+2021,29,BA,Bahia,Nordeste,"Adm. Pública, Saúde e Educação",3299.5
+2021,29,BA,Bahia,Nordeste,Agropecuária,928.0
+2021,29,BA,Bahia,Nordeste,Alojamento e Alimentação,1422.75
+2021,29,BA,Bahia,Nordeste,Comércio e Reparação,1828.25
+2021,29,BA,Bahia,Nordeste,Construção,1746.5
+2021,29,BA,Bahia,Nordeste,Indústria Geral,2372.0
+2021,29,BA,Bahia,Nordeste,Informação e Finanças,3272.0
+2021,29,BA,Bahia,Nordeste,Outros Serviços,1563.0
+2021,29,BA,Bahia,Nordeste,Serviços Domésticos,798.25
+2021,29,BA,Bahia,Nordeste,Transporte e Logística,2169.5
+2021,31,MG,Minas Gerais,Sudeste,"Adm. Pública, Saúde e Educação",4092.25
+2021,31,MG,Minas Gerais,Sudeste,Agropecuária,2173.75
+2021,31,MG,Minas Gerais,Sudeste,Alojamento e Alimentação,1997.75
+2021,31,MG,Minas Gerais,Sudeste,Comércio e Reparação,2330.75
+2021,31,MG,Minas Gerais,Sudeste,Construção,2430.75
+2021,31,MG,Minas Gerais,Sudeste,Indústria Geral,2817.25
+2021,31,MG,Minas Gerais,Sudeste,Informação e Finanças,3932.5
+2021,31,MG,Minas Gerais,Sudeste,Outros Serviços,2083.75
+2021,31,MG,Minas Gerais,Sudeste,Serviços Domésticos,1169.75
+2021,31,MG,Minas Gerais,Sudeste,Transporte e Logística,3022.25
+2021,32,ES,Espírito Santo,Sudeste,"Adm. Pública, Saúde e Educação",4457.25
+2021,32,ES,Espírito Santo,Sudeste,Agropecuária,1934.0
+2021,32,ES,Espírito Santo,Sudeste,Alojamento e Alimentação,2097.75
+2021,32,ES,Espírito Santo,Sudeste,Comércio e Reparação,2506.75
+2021,32,ES,Espírito Santo,Sudeste,Construção,2577.25
+2021,32,ES,Espírito Santo,Sudeste,Indústria Geral,3343.75
+2021,32,ES,Espírito Santo,Sudeste,Informação e Finanças,3986.5
+2021,32,ES,Espírito Santo,Sudeste,Outros Serviços,2364.5
+2021,32,ES,Espírito Santo,Sudeste,Serviços Domésticos,1179.5
+2021,32,ES,Espírito Santo,Sudeste,Transporte e Logística,3246.5
+2021,33,RJ,Rio de Janeiro,Sudeste,"Adm. Pública, Saúde e Educação",5707.0
+2021,33,RJ,Rio de Janeiro,Sudeste,Agropecuária,1826.0
+2021,33,RJ,Rio de Janeiro,Sudeste,Alojamento e Alimentação,2078.25
+2021,33,RJ,Rio de Janeiro,Sudeste,Comércio e Reparação,2535.5
+2021,33,RJ,Rio de Janeiro,Sudeste,Construção,2677.75
+2021,33,RJ,Rio de Janeiro,Sudeste,Indústria Geral,4460.25
+2021,33,RJ,Rio de Janeiro,Sudeste,Informação e Finanças,5288.5
+2021,33,RJ,Rio de Janeiro,Sudeste,Outros Serviços,2810.75
+2021,33,RJ,Rio de Janeiro,Sudeste,Serviços Domésticos,1394.5
+2021,33,RJ,Rio de Janeiro,Sudeste,Transporte e Logística,3081.25
+2021,35,SP,São Paulo,Sudeste,"Adm. Pública, Saúde e Educação",5619.75
+2021,35,SP,São Paulo,Sudeste,Agropecuária,2778.75
+2021,35,SP,São Paulo,Sudeste,Alojamento e Alimentação,2243.25
+2021,35,SP,São Paulo,Sudeste,Comércio e Reparação,3175.25
+2021,35,SP,São Paulo,Sudeste,Construção,2784.5
+2021,35,SP,São Paulo,Sudeste,Indústria Geral,3996.75
+2021,35,SP,São Paulo,Sudeste,Informação e Finanças,5505.5
+2021,35,SP,São Paulo,Sudeste,Outros Serviços,2810.5
+2021,35,SP,São Paulo,Sudeste,Serviços Domésticos,1484.0
+2021,35,SP,São Paulo,Sudeste,Transporte e Logística,3511.75
+2021,41,PR,Paraná,Sul,"Adm. Pública, Saúde e Educação",4996.5
+2021,41,PR,Paraná,Sul,Agropecuária,2703.25
+2021,41,PR,Paraná,Sul,Alojamento e Alimentação,3052.75
+2021,41,PR,Paraná,Sul,Comércio e Reparação,2989.5
+2021,41,PR,Paraná,Sul,Construção,2830.0
+2021,41,PR,Paraná,Sul,Indústria Geral,3072.5
+2021,41,PR,Paraná,Sul,Informação e Finanças,4421.5
+2021,41,PR,Paraná,Sul,Outros Serviços,2786.75
+2021,41,PR,Paraná,Sul,Serviços Domésticos,1325.0
+2021,41,PR,Paraná,Sul,Transporte e Logística,3210.25
+2021,42,SC,Santa Catarina,Sul,"Adm. Pública, Saúde e Educação",5161.5
+2021,42,SC,Santa Catarina,Sul,Agropecuária,3386.0
+2021,42,SC,Santa Catarina,Sul,Alojamento e Alimentação,2887.0
+2021,42,SC,Santa Catarina,Sul,Comércio e Reparação,3201.75
+2021,42,SC,Santa Catarina,Sul,Construção,3157.75
+2021,42,SC,Santa Catarina,Sul,Indústria Geral,3098.0
+2021,42,SC,Santa Catarina,Sul,Informação e Finanças,4532.75
+2021,42,SC,Santa Catarina,Sul,Outros Serviços,2979.5
+2021,42,SC,Santa Catarina,Sul,Serviços Domésticos,1638.75
+2021,42,SC,Santa Catarina,Sul,Transporte e Logística,3465.0
+2021,43,RS,Rio Grande do Sul,Sul,"Adm. Pública, Saúde e Educação",5058.75
+2021,43,RS,Rio Grande do Sul,Sul,Agropecuária,3074.0
+2021,43,RS,Rio Grande do Sul,Sul,Alojamento e Alimentação,2292.75
+2021,43,RS,Rio Grande do Sul,Sul,Comércio e Reparação,2840.25
+2021,43,RS,Rio Grande do Sul,Sul,Construção,2719.5
+2021,43,RS,Rio Grande do Sul,Sul,Indústria Geral,3266.0
+2021,43,RS,Rio Grande do Sul,Sul,Informação e Finanças,4724.5
+2021,43,RS,Rio Grande do Sul,Sul,Outros Serviços,2829.0
+2021,43,RS,Rio Grande do Sul,Sul,Serviços Domésticos,1407.5
+2021,43,RS,Rio Grande do Sul,Sul,Transporte e Logística,3242.0
+2021,50,MS,Mato Grosso do Sul,Centro-Oeste,"Adm. Pública, Saúde e Educação",4994.5
+2021,50,MS,Mato Grosso do Sul,Centro-Oeste,Agropecuária,3303.0
+2021,50,MS,Mato Grosso do Sul,Centro-Oeste,Alojamento e Alimentação,1912.0
+2021,50,MS,Mato Grosso do Sul,Centro-Oeste,Comércio e Reparação,2814.5
+2021,50,MS,Mato Grosso do Sul,Centro-Oeste,Construção,2720.0
+2021,50,MS,Mato Grosso do Sul,Centro-Oeste,Indústria Geral,2973.0
+2021,50,MS,Mato Grosso do Sul,Centro-Oeste,Informação e Finanças,4079.0
+2021,50,MS,Mato Grosso do Sul,Centro-Oeste,Outros Serviços,2398.5
+2021,50,MS,Mato Grosso do Sul,Centro-Oeste,Serviços Domésticos,1242.75
+2021,50,MS,Mato Grosso do Sul,Centro-Oeste,Transporte e Logística,3129.5
+2021,51,MT,Mato Grosso,Centro-Oeste,"Adm. Pública, Saúde e Educação",4842.75
+2021,51,MT,Mato Grosso,Centro-Oeste,Agropecuária,3477.0
+2021,51,MT,Mato Grosso,Centro-Oeste,Alojamento e Alimentação,2389.0
+2021,51,MT,Mato Grosso,Centro-Oeste,Comércio e Reparação,2798.75
+2021,51,MT,Mato Grosso,Centro-Oeste,Construção,2613.75
+2021,51,MT,Mato Grosso,Centro-Oeste,Indústria Geral,2485.25
+2021,51,MT,Mato Grosso,Centro-Oeste,Informação e Finanças,3804.75
+2021,51,MT,Mato Grosso,Centro-Oeste,Outros Serviços,2441.0
+2021,51,MT,Mato Grosso,Centro-Oeste,Serviços Domésticos,1322.25
+2021,51,MT,Mato Grosso,Centro-Oeste,Transporte e Logística,3290.5
+2021,52,GO,Goiás,Centro-Oeste,"Adm. Pública, Saúde e Educação",4491.0
+2021,52,GO,Goiás,Centro-Oeste,Agropecuária,3158.25
+2021,52,GO,Goiás,Centro-Oeste,Alojamento e Alimentação,2066.0
+2021,52,GO,Goiás,Centro-Oeste,Comércio e Reparação,2695.5
+2021,52,GO,Goiás,Centro-Oeste,Construção,2380.0
+2021,52,GO,Goiás,Centro-Oeste,Indústria Geral,2751.0
+2021,52,GO,Goiás,Centro-Oeste,Informação e Finanças,3586.0
+2021,52,GO,Goiás,Centro-Oeste,Outros Serviços,2332.25
+2021,52,GO,Goiás,Centro-Oeste,Serviços Domésticos,1279.75
+2021,52,GO,Goiás,Centro-Oeste,Transporte e Logística,2670.0
+2021,53,DF,Distrito Federal,Centro-Oeste,"Adm. Pública, Saúde e Educação",9811.25
+2021,53,DF,Distrito Federal,Centro-Oeste,Agropecuária,3607.75
+2021,53,DF,Distrito Federal,Centro-Oeste,Alojamento e Alimentação,2506.5
+2021,53,DF,Distrito Federal,Centro-Oeste,Comércio e Reparação,2918.25
+2021,53,DF,Distrito Federal,Centro-Oeste,Construção,3037.0
+2021,53,DF,Distrito Federal,Centro-Oeste,Indústria Geral,3308.0
+2021,53,DF,Distrito Federal,Centro-Oeste,Informação e Finanças,5581.25
+2021,53,DF,Distrito Federal,Centro-Oeste,Outros Serviços,3376.5
+2021,53,DF,Distrito Federal,Centro-Oeste,Serviços Domésticos,1560.25
+2021,53,DF,Distrito Federal,Centro-Oeste,Transporte e Logística,3486.25
+2022,11,RO,Rondônia,Norte,"Adm. Pública, Saúde e Educação",4063.75
+2022,11,RO,Rondônia,Norte,Agropecuária,2672.75
+2022,11,RO,Rondônia,Norte,Alojamento e Alimentação,2096.5
+2022,11,RO,Rondônia,Norte,Comércio e Reparação,2502.5
+2022,11,RO,Rondônia,Norte,Construção,2398.75
+2022,11,RO,Rondônia,Norte,Indústria Geral,2326.25
+2022,11,RO,Rondônia,Norte,Informação e Finanças,3547.5
+2022,11,RO,Rondônia,Norte,Outros Serviços,2355.75
+2022,11,RO,Rondônia,Norte,Serviços Domésticos,1118.0
+2022,11,RO,Rondônia,Norte,Transporte e Logística,2795.0
+2022,12,AC,Acre,Norte,"Adm. Pública, Saúde e Educação",4296.0
+2022,12,AC,Acre,Norte,Agropecuária,1905.0
+2022,12,AC,Acre,Norte,Alojamento e Alimentação,1841.5
+2022,12,AC,Acre,Norte,Comércio e Reparação,2339.0
+2022,12,AC,Acre,Norte,Construção,1880.25
+2022,12,AC,Acre,Norte,Indústria Geral,1935.25
+2022,12,AC,Acre,Norte,Informação e Finanças,2612.25
+2022,12,AC,Acre,Norte,Outros Serviços,1813.75
+2022,12,AC,Acre,Norte,Serviços Domésticos,1045.25
+2022,12,AC,Acre,Norte,Transporte e Logística,2344.0
+2022,13,AM,Amazonas,Norte,"Adm. Pública, Saúde e Educação",3850.0
+2022,13,AM,Amazonas,Norte,Agropecuária,972.5
+2022,13,AM,Amazonas,Norte,Alojamento e Alimentação,1665.25
+2022,13,AM,Amazonas,Norte,Comércio e Reparação,2033.25
+2022,13,AM,Amazonas,Norte,Construção,1906.25
+2022,13,AM,Amazonas,Norte,Indústria Geral,2705.75
+2022,13,AM,Amazonas,Norte,Informação e Finanças,3264.75
+2022,13,AM,Amazonas,Norte,Outros Serviços,1900.75
+2022,13,AM,Amazonas,Norte,Serviços Domésticos,1012.5
+2022,13,AM,Amazonas,Norte,Transporte e Logística,2205.5
+2022,14,RR,Roraima,Norte,"Adm. Pública, Saúde e Educação",4673.75
+2022,14,RR,Roraima,Norte,Agropecuária,2745.25
+2022,14,RR,Roraima,Norte,Alojamento e Alimentação,1849.5
+2022,14,RR,Roraima,Norte,Comércio e Reparação,2211.0
+2022,14,RR,Roraima,Norte,Construção,1767.25
+2022,14,RR,Roraima,Norte,Indústria Geral,2441.75
+2022,14,RR,Roraima,Norte,Informação e Finanças,3149.25
+2022,14,RR,Roraima,Norte,Outros Serviços,2194.5
+2022,14,RR,Roraima,Norte,Serviços Domésticos,1153.25
+2022,14,RR,Roraima,Norte,Transporte e Logística,2278.0
+2022,15,PA,Pará,Norte,"Adm. Pública, Saúde e Educação",3970.5
+2022,15,PA,Pará,Norte,Agropecuária,1446.5
+2022,15,PA,Pará,Norte,Alojamento e Alimentação,1463.5
+2022,15,PA,Pará,Norte,Comércio e Reparação,1948.25
+2022,15,PA,Pará,Norte,Construção,2050.5
+2022,15,PA,Pará,Norte,Indústria Geral,2058.25
+2022,15,PA,Pará,Norte,Informação e Finanças,3207.0
+2022,15,PA,Pará,Norte,Outros Serviços,1610.5
+2022,15,PA,Pará,Norte,Serviços Domésticos,935.0
+2022,15,PA,Pará,Norte,Transporte e Logística,2222.0
+2022,16,AP,Amapá,Norte,"Adm. Pública, Saúde e Educação",4777.25
+2022,16,AP,Amapá,Norte,Agropecuária,1224.0
+2022,16,AP,Amapá,Norte,Alojamento e Alimentação,1637.0
+2022,16,AP,Amapá,Norte,Comércio e Reparação,2372.75
+2022,16,AP,Amapá,Norte,Construção,1692.0
+2022,16,AP,Amapá,Norte,Indústria Geral,2364.5
+2022,16,AP,Amapá,Norte,Informação e Finanças,2848.75
+2022,16,AP,Amapá,Norte,Outros Serviços,1717.5
+2022,16,AP,Amapá,Norte,Serviços Domésticos,1032.25
+2022,16,AP,Amapá,Norte,Transporte e Logística,2201.0
+2022,17,TO,Tocantins,Norte,"Adm. Pública, Saúde e Educação",3869.0
+2022,17,TO,Tocantins,Norte,Agropecuária,2272.0
+2022,17,TO,Tocantins,Norte,Alojamento e Alimentação,2105.75
+2022,17,TO,Tocantins,Norte,Comércio e Reparação,2361.0
+2022,17,TO,Tocantins,Norte,Construção,2077.75
+2022,17,TO,Tocantins,Norte,Indústria Geral,2443.25
+2022,17,TO,Tocantins,Norte,Informação e Finanças,4608.5
+2022,17,TO,Tocantins,Norte,Outros Serviços,1995.0
+2022,17,TO,Tocantins,Norte,Serviços Domésticos,951.25
+2022,17,TO,Tocantins,Norte,Transporte e Logística,3114.75
+2022,21,MA,Maranhão,Nordeste,"Adm. Pública, Saúde e Educação",3038.75
+2022,21,MA,Maranhão,Nordeste,Agropecuária,992.0
+2022,21,MA,Maranhão,Nordeste,Alojamento e Alimentação,1420.75
+2022,21,MA,Maranhão,Nordeste,Comércio e Reparação,1828.75
+2022,21,MA,Maranhão,Nordeste,Construção,1522.5
+2022,21,MA,Maranhão,Nordeste,Indústria Geral,1991.25
+2022,21,MA,Maranhão,Nordeste,Informação e Finanças,2659.25
+2022,21,MA,Maranhão,Nordeste,Outros Serviços,1417.5
+2022,21,MA,Maranhão,Nordeste,Serviços Domésticos,754.25
+2022,21,MA,Maranhão,Nordeste,Transporte e Logística,2039.25
+2022,22,PI,Piauí,Nordeste,"Adm. Pública, Saúde e Educação",3926.25
+2022,22,PI,Piauí,Nordeste,Agropecuária,695.5
+2022,22,PI,Piauí,Nordeste,Alojamento e Alimentação,1340.25
+2022,22,PI,Piauí,Nordeste,Comércio e Reparação,1792.25
+2022,22,PI,Piauí,Nordeste,Construção,1492.75
+2022,22,PI,Piauí,Nordeste,Indústria Geral,1709.0
+2022,22,PI,Piauí,Nordeste,Informação e Finanças,2969.75
+2022,22,PI,Piauí,Nordeste,Outros Serviços,1479.75
+2022,22,PI,Piauí,Nordeste,Serviços Domésticos,784.0
+2022,22,PI,Piauí,Nordeste,Transporte e Logística,2440.75
+2022,23,CE,Ceará,Nordeste,"Adm. Pública, Saúde e Educação",3606.0
+2022,23,CE,Ceará,Nordeste,Agropecuária,788.5
+2022,23,CE,Ceará,Nordeste,Alojamento e Alimentação,1551.75
+2022,23,CE,Ceará,Nordeste,Comércio e Reparação,1844.5
+2022,23,CE,Ceará,Nordeste,Construção,1766.0
+2022,23,CE,Ceará,Nordeste,Indústria Geral,1736.25
+2022,23,CE,Ceará,Nordeste,Informação e Finanças,2914.75
+2022,23,CE,Ceará,Nordeste,Outros Serviços,1919.25
+2022,23,CE,Ceará,Nordeste,Serviços Domésticos,820.0
+2022,23,CE,Ceará,Nordeste,Transporte e Logística,2198.75
+2022,24,RN,Rio Grande do Norte,Nordeste,"Adm. Pública, Saúde e Educação",3691.0
+2022,24,RN,Rio Grande do Norte,Nordeste,Agropecuária,1003.25
+2022,24,RN,Rio Grande do Norte,Nordeste,Alojamento e Alimentação,1687.75
+2022,24,RN,Rio Grande do Norte,Nordeste,Comércio e Reparação,2148.0
+2022,24,RN,Rio Grande do Norte,Nordeste,Construção,1589.0
+2022,24,RN,Rio Grande do Norte,Nordeste,Indústria Geral,2255.0
+2022,24,RN,Rio Grande do Norte,Nordeste,Informação e Finanças,3351.0
+2022,24,RN,Rio Grande do Norte,Nordeste,Outros Serviços,1747.0
+2022,24,RN,Rio Grande do Norte,Nordeste,Serviços Domésticos,871.75
+2022,24,RN,Rio Grande do Norte,Nordeste,Transporte e Logística,2324.25
+2022,25,PB,Paraíba,Nordeste,"Adm. Pública, Saúde e Educação",3924.5
+2022,25,PB,Paraíba,Nordeste,Agropecuária,989.5
+2022,25,PB,Paraíba,Nordeste,Alojamento e Alimentação,1422.0
+2022,25,PB,Paraíba,Nordeste,Comércio e Reparação,1905.25
+2022,25,PB,Paraíba,Nordeste,Construção,1640.0
+2022,25,PB,Paraíba,Nordeste,Indústria Geral,1881.25
+2022,25,PB,Paraíba,Nordeste,Informação e Finanças,2978.25
+2022,25,PB,Paraíba,Nordeste,Outros Serviços,1610.5
+2022,25,PB,Paraíba,Nordeste,Serviços Domésticos,808.0
+2022,25,PB,Paraíba,Nordeste,Transporte e Logística,1898.25
+2022,26,PE,Pernambuco,Nordeste,"Adm. Pública, Saúde e Educação",3609.25
+2022,26,PE,Pernambuco,Nordeste,Agropecuária,1022.75
+2022,26,PE,Pernambuco,Nordeste,Alojamento e Alimentação,1560.75
+2022,26,PE,Pernambuco,Nordeste,Comércio e Reparação,1982.0
+2022,26,PE,Pernambuco,Nordeste,Construção,1779.5
+2022,26,PE,Pernambuco,Nordeste,Indústria Geral,1933.25
+2022,26,PE,Pernambuco,Nordeste,Informação e Finanças,2982.75
+2022,26,PE,Pernambuco,Nordeste,Outros Serviços,1513.0
+2022,26,PE,Pernambuco,Nordeste,Serviços Domésticos,893.5
+2022,26,PE,Pernambuco,Nordeste,Transporte e Logística,2056.25
+2022,27,AL,Alagoas,Nordeste,"Adm. Pública, Saúde e Educação",3263.75
+2022,27,AL,Alagoas,Nordeste,Agropecuária,1206.5
+2022,27,AL,Alagoas,Nordeste,Alojamento e Alimentação,1511.75
+2022,27,AL,Alagoas,Nordeste,Comércio e Reparação,1835.5
+2022,27,AL,Alagoas,Nordeste,Construção,1656.25
+2022,27,AL,Alagoas,Nordeste,Indústria Geral,1974.0
+2022,27,AL,Alagoas,Nordeste,Informação e Finanças,2779.0
+2022,27,AL,Alagoas,Nordeste,Outros Serviços,1619.75
+2022,27,AL,Alagoas,Nordeste,Serviços Domésticos,959.5
+2022,27,AL,Alagoas,Nordeste,Transporte e Logística,1956.25
+2022,28,SE,Sergipe,Nordeste,"Adm. Pública, Saúde e Educação",4025.0
+2022,28,SE,Sergipe,Nordeste,Agropecuária,992.0
+2022,28,SE,Sergipe,Nordeste,Alojamento e Alimentação,1344.5
+2022,28,SE,Sergipe,Nordeste,Comércio e Reparação,1754.75
+2022,28,SE,Sergipe,Nordeste,Construção,1500.25
+2022,28,SE,Sergipe,Nordeste,Indústria Geral,2116.25
+2022,28,SE,Sergipe,Nordeste,Informação e Finanças,2907.0
+2022,28,SE,Sergipe,Nordeste,Outros Serviços,1674.5
+2022,28,SE,Sergipe,Nordeste,Serviços Domésticos,877.5
+2022,28,SE,Sergipe,Nordeste,Transporte e Logística,1779.75
+2022,29,BA,Bahia,Nordeste,"Adm. Pública, Saúde e Educação",3255.0
+2022,29,BA,Bahia,Nordeste,Agropecuária,984.75
+2022,29,BA,Bahia,Nordeste,Alojamento e Alimentação,1481.0
+2022,29,BA,Bahia,Nordeste,Comércio e Reparação,1784.25
+2022,29,BA,Bahia,Nordeste,Construção,1709.75
+2022,29,BA,Bahia,Nordeste,Indústria Geral,2183.5
+2022,29,BA,Bahia,Nordeste,Informação e Finanças,2876.75
+2022,29,BA,Bahia,Nordeste,Outros Serviços,1672.0
+2022,29,BA,Bahia,Nordeste,Serviços Domésticos,800.75
+2022,29,BA,Bahia,Nordeste,Transporte e Logística,2120.75
+2022,31,MG,Minas Gerais,Sudeste,"Adm. Pública, Saúde e Educação",3717.25
+2022,31,MG,Minas Gerais,Sudeste,Agropecuária,2157.75
+2022,31,MG,Minas Gerais,Sudeste,Alojamento e Alimentação,2027.75
+2022,31,MG,Minas Gerais,Sudeste,Comércio e Reparação,2528.5
+2022,31,MG,Minas Gerais,Sudeste,Construção,2484.0
+2022,31,MG,Minas Gerais,Sudeste,Indústria Geral,2810.5
+2022,31,MG,Minas Gerais,Sudeste,Informação e Finanças,3904.0
+2022,31,MG,Minas Gerais,Sudeste,Outros Serviços,2115.0
+2022,31,MG,Minas Gerais,Sudeste,Serviços Domésticos,1216.75
+2022,31,MG,Minas Gerais,Sudeste,Transporte e Logística,3218.25
+2022,32,ES,Espírito Santo,Sudeste,"Adm. Pública, Saúde e Educação",4302.5
+2022,32,ES,Espírito Santo,Sudeste,Agropecuária,2338.75
+2022,32,ES,Espírito Santo,Sudeste,Alojamento e Alimentação,2067.25
+2022,32,ES,Espírito Santo,Sudeste,Comércio e Reparação,2741.0
+2022,32,ES,Espírito Santo,Sudeste,Construção,2774.0
+2022,32,ES,Espírito Santo,Sudeste,Indústria Geral,3566.0
+2022,32,ES,Espírito Santo,Sudeste,Informação e Finanças,4008.75
+2022,32,ES,Espírito Santo,Sudeste,Outros Serviços,2450.75
+2022,32,ES,Espírito Santo,Sudeste,Serviços Domésticos,1278.5
+2022,32,ES,Espírito Santo,Sudeste,Transporte e Logística,3454.5
+2022,33,RJ,Rio de Janeiro,Sudeste,"Adm. Pública, Saúde e Educação",5448.0
+2022,33,RJ,Rio de Janeiro,Sudeste,Agropecuária,1988.25
+2022,33,RJ,Rio de Janeiro,Sudeste,Alojamento e Alimentação,2099.0
+2022,33,RJ,Rio de Janeiro,Sudeste,Comércio e Reparação,2746.0
+2022,33,RJ,Rio de Janeiro,Sudeste,Construção,2437.25
+2022,33,RJ,Rio de Janeiro,Sudeste,Indústria Geral,4431.0
+2022,33,RJ,Rio de Janeiro,Sudeste,Informação e Finanças,5294.25
+2022,33,RJ,Rio de Janeiro,Sudeste,Outros Serviços,2779.25
+2022,33,RJ,Rio de Janeiro,Sudeste,Serviços Domésticos,1353.25
+2022,33,RJ,Rio de Janeiro,Sudeste,Transporte e Logística,3303.25
+2022,35,SP,São Paulo,Sudeste,"Adm. Pública, Saúde e Educação",5042.25
+2022,35,SP,São Paulo,Sudeste,Agropecuária,2813.0
+2022,35,SP,São Paulo,Sudeste,Alojamento e Alimentação,2434.5
+2022,35,SP,São Paulo,Sudeste,Comércio e Reparação,3248.5
+2022,35,SP,São Paulo,Sudeste,Construção,3258.75
+2022,35,SP,São Paulo,Sudeste,Indústria Geral,3744.75
+2022,35,SP,São Paulo,Sudeste,Informação e Finanças,5798.75
+2022,35,SP,São Paulo,Sudeste,Outros Serviços,3102.75
+2022,35,SP,São Paulo,Sudeste,Serviços Domésticos,1540.25
+2022,35,SP,São Paulo,Sudeste,Transporte e Logística,3406.0
+2022,41,PR,Paraná,Sul,"Adm. Pública, Saúde e Educação",4450.5
+2022,41,PR,Paraná,Sul,Agropecuária,2959.5
+2022,41,PR,Paraná,Sul,Alojamento e Alimentação,2460.75
+2022,41,PR,Paraná,Sul,Comércio e Reparação,3019.25
+2022,41,PR,Paraná,Sul,Construção,2942.5
+2022,41,PR,Paraná,Sul,Indústria Geral,3076.0
+2022,41,PR,Paraná,Sul,Informação e Finanças,4481.25
+2022,41,PR,Paraná,Sul,Outros Serviços,2922.75
+2022,41,PR,Paraná,Sul,Serviços Domésticos,1365.75
+2022,41,PR,Paraná,Sul,Transporte e Logística,3541.5
+2022,42,SC,Santa Catarina,Sul,"Adm. Pública, Saúde e Educação",4957.0
+2022,42,SC,Santa Catarina,Sul,Agropecuária,3313.75
+2022,42,SC,Santa Catarina,Sul,Alojamento e Alimentação,2778.0
+2022,42,SC,Santa Catarina,Sul,Comércio e Reparação,3190.5
+2022,42,SC,Santa Catarina,Sul,Construção,3428.5
+2022,42,SC,Santa Catarina,Sul,Indústria Geral,3125.0
+2022,42,SC,Santa Catarina,Sul,Informação e Finanças,4511.0
+2022,42,SC,Santa Catarina,Sul,Outros Serviços,3040.75
+2022,42,SC,Santa Catarina,Sul,Serviços Domésticos,1715.5
+2022,42,SC,Santa Catarina,Sul,Transporte e Logística,3624.0
+2022,43,RS,Rio Grande do Sul,Sul,"Adm. Pública, Saúde e Educação",4845.75
+2022,43,RS,Rio Grande do Sul,Sul,Agropecuária,3798.0
+2022,43,RS,Rio Grande do Sul,Sul,Alojamento e Alimentação,2419.75
+2022,43,RS,Rio Grande do Sul,Sul,Comércio e Reparação,2953.5
+2022,43,RS,Rio Grande do Sul,Sul,Construção,2915.25
+2022,43,RS,Rio Grande do Sul,Sul,Indústria Geral,3219.25
+2022,43,RS,Rio Grande do Sul,Sul,Informação e Finanças,4280.0
+2022,43,RS,Rio Grande do Sul,Sul,Outros Serviços,3002.25
+2022,43,RS,Rio Grande do Sul,Sul,Serviços Domésticos,1421.5
+2022,43,RS,Rio Grande do Sul,Sul,Transporte e Logística,3341.5
+2022,50,MS,Mato Grosso do Sul,Centro-Oeste,"Adm. Pública, Saúde e Educação",5264.0
+2022,50,MS,Mato Grosso do Sul,Centro-Oeste,Agropecuária,3677.25
+2022,50,MS,Mato Grosso do Sul,Centro-Oeste,Alojamento e Alimentação,2652.0
+2022,50,MS,Mato Grosso do Sul,Centro-Oeste,Comércio e Reparação,3082.0
+2022,50,MS,Mato Grosso do Sul,Centro-Oeste,Construção,2813.75
+2022,50,MS,Mato Grosso do Sul,Centro-Oeste,Indústria Geral,2989.5
+2022,50,MS,Mato Grosso do Sul,Centro-Oeste,Informação e Finanças,3810.75
+2022,50,MS,Mato Grosso do Sul,Centro-Oeste,Outros Serviços,2525.75
+2022,50,MS,Mato Grosso do Sul,Centro-Oeste,Serviços Domésticos,1324.0
+2022,50,MS,Mato Grosso do Sul,Centro-Oeste,Transporte e Logística,3754.75
+2022,51,MT,Mato Grosso,Centro-Oeste,"Adm. Pública, Saúde e Educação",4808.25
+2022,51,MT,Mato Grosso,Centro-Oeste,Agropecuária,4077.75
+2022,51,MT,Mato Grosso,Centro-Oeste,Alojamento e Alimentação,2611.0
+2022,51,MT,Mato Grosso,Centro-Oeste,Comércio e Reparação,3076.0
+2022,51,MT,Mato Grosso,Centro-Oeste,Construção,3059.5
+2022,51,MT,Mato Grosso,Centro-Oeste,Indústria Geral,3011.25
+2022,51,MT,Mato Grosso,Centro-Oeste,Informação e Finanças,3966.0
+2022,51,MT,Mato Grosso,Centro-Oeste,Outros Serviços,2998.75
+2022,51,MT,Mato Grosso,Centro-Oeste,Serviços Domésticos,1392.25
+2022,51,MT,Mato Grosso,Centro-Oeste,Transporte e Logística,3871.75
+2022,52,GO,Goiás,Centro-Oeste,"Adm. Pública, Saúde e Educação",4275.75
+2022,52,GO,Goiás,Centro-Oeste,Agropecuária,3795.75
+2022,52,GO,Goiás,Centro-Oeste,Alojamento e Alimentação,2296.5
+2022,52,GO,Goiás,Centro-Oeste,Comércio e Reparação,2781.75
+2022,52,GO,Goiás,Centro-Oeste,Construção,2575.0
+2022,52,GO,Goiás,Centro-Oeste,Indústria Geral,2670.5
+2022,52,GO,Goiás,Centro-Oeste,Informação e Finanças,3745.5
+2022,52,GO,Goiás,Centro-Oeste,Outros Serviços,2467.5
+2022,52,GO,Goiás,Centro-Oeste,Serviços Domésticos,1328.75
+2022,52,GO,Goiás,Centro-Oeste,Transporte e Logística,3314.25
+2022,53,DF,Distrito Federal,Centro-Oeste,"Adm. Pública, Saúde e Educação",8996.25
+2022,53,DF,Distrito Federal,Centro-Oeste,Agropecuária,4011.75
+2022,53,DF,Distrito Federal,Centro-Oeste,Alojamento e Alimentação,2661.0
+2022,53,DF,Distrito Federal,Centro-Oeste,Comércio e Reparação,3226.5
+2022,53,DF,Distrito Federal,Centro-Oeste,Construção,3545.75
+2022,53,DF,Distrito Federal,Centro-Oeste,Indústria Geral,3456.25
+2022,53,DF,Distrito Federal,Centro-Oeste,Informação e Finanças,5692.75
+2022,53,DF,Distrito Federal,Centro-Oeste,Outros Serviços,3723.75
+2022,53,DF,Distrito Federal,Centro-Oeste,Serviços Domésticos,1663.25
+2022,53,DF,Distrito Federal,Centro-Oeste,Transporte e Logística,3863.0
+2023,11,RO,Rondônia,Norte,"Adm. Pública, Saúde e Educação",4340.5
+2023,11,RO,Rondônia,Norte,Agropecuária,2661.0
+2023,11,RO,Rondônia,Norte,Alojamento e Alimentação,2170.5
+2023,11,RO,Rondônia,Norte,Comércio e Reparação,2703.0
+2023,11,RO,Rondônia,Norte,Construção,2359.5
+2023,11,RO,Rondônia,Norte,Indústria Geral,2688.5
+2023,11,RO,Rondônia,Norte,Informação e Finanças,3567.0
+2023,11,RO,Rondônia,Norte,Outros Serviços,2340.75
+2023,11,RO,Rondônia,Norte,Serviços Domésticos,1273.5
+2023,11,RO,Rondônia,Norte,Transporte e Logística,2814.25
+2023,12,AC,Acre,Norte,"Adm. Pública, Saúde e Educação",4409.75
+2023,12,AC,Acre,Norte,Agropecuária,1789.75
+2023,12,AC,Acre,Norte,Alojamento e Alimentação,1876.25
+2023,12,AC,Acre,Norte,Comércio e Reparação,2227.0
+2023,12,AC,Acre,Norte,Construção,1745.0
+2023,12,AC,Acre,Norte,Indústria Geral,2164.5
+2023,12,AC,Acre,Norte,Informação e Finanças,2532.75
+2023,12,AC,Acre,Norte,Outros Serviços,1945.0
+2023,12,AC,Acre,Norte,Serviços Domésticos,1044.5
+2023,12,AC,Acre,Norte,Transporte e Logística,2380.75
+2023,13,AM,Amazonas,Norte,"Adm. Pública, Saúde e Educação",3737.75
+2023,13,AM,Amazonas,Norte,Agropecuária,991.0
+2023,13,AM,Amazonas,Norte,Alojamento e Alimentação,1823.25
+2023,13,AM,Amazonas,Norte,Comércio e Reparação,2198.0
+2023,13,AM,Amazonas,Norte,Construção,2083.0
+2023,13,AM,Amazonas,Norte,Indústria Geral,2900.5
+2023,13,AM,Amazonas,Norte,Informação e Finanças,3344.25
+2023,13,AM,Amazonas,Norte,Outros Serviços,1695.5
+2023,13,AM,Amazonas,Norte,Serviços Domésticos,1131.25
+2023,13,AM,Amazonas,Norte,Transporte e Logística,2161.75
+2023,14,RR,Roraima,Norte,"Adm. Pública, Saúde e Educação",4954.25
+2023,14,RR,Roraima,Norte,Agropecuária,2301.25
+2023,14,RR,Roraima,Norte,Alojamento e Alimentação,2154.75
+2023,14,RR,Roraima,Norte,Comércio e Reparação,2549.5
+2023,14,RR,Roraima,Norte,Construção,1970.5
+2023,14,RR,Roraima,Norte,Indústria Geral,2316.5
+2023,14,RR,Roraima,Norte,Informação e Finanças,3424.75
+2023,14,RR,Roraima,Norte,Outros Serviços,2098.25
+2023,14,RR,Roraima,Norte,Serviços Domésticos,1165.0
+2023,14,RR,Roraima,Norte,Transporte e Logística,2563.75
+2023,15,PA,Pará,Norte,"Adm. Pública, Saúde e Educação",4198.5
+2023,15,PA,Pará,Norte,Agropecuária,1450.75
+2023,15,PA,Pará,Norte,Alojamento e Alimentação,1589.75
+2023,15,PA,Pará,Norte,Comércio e Reparação,2032.0
+2023,15,PA,Pará,Norte,Construção,2022.75
+2023,15,PA,Pará,Norte,Indústria Geral,2127.75
+2023,15,PA,Pará,Norte,Informação e Finanças,3468.25
+2023,15,PA,Pará,Norte,Outros Serviços,1743.0
+2023,15,PA,Pará,Norte,Serviços Domésticos,959.75
+2023,15,PA,Pará,Norte,Transporte e Logística,2687.25
+2023,16,AP,Amapá,Norte,"Adm. Pública, Saúde e Educação",5011.0
+2023,16,AP,Amapá,Norte,Agropecuária,1290.75
+2023,16,AP,Amapá,Norte,Alojamento e Alimentação,1882.75
+2023,16,AP,Amapá,Norte,Comércio e Reparação,2189.25
+2023,16,AP,Amapá,Norte,Construção,1995.25
+2023,16,AP,Amapá,Norte,Indústria Geral,2218.0
+2023,16,AP,Amapá,Norte,Informação e Finanças,3201.0
+2023,16,AP,Amapá,Norte,Outros Serviços,1983.75
+2023,16,AP,Amapá,Norte,Serviços Domésticos,1097.0
+2023,16,AP,Amapá,Norte,Transporte e Logística,2181.75
+2023,17,TO,Tocantins,Norte,"Adm. Pública, Saúde e Educação",3938.0
+2023,17,TO,Tocantins,Norte,Agropecuária,2355.0
+2023,17,TO,Tocantins,Norte,Alojamento e Alimentação,2086.0
+2023,17,TO,Tocantins,Norte,Comércio e Reparação,2496.5
+2023,17,TO,Tocantins,Norte,Construção,2503.0
+2023,17,TO,Tocantins,Norte,Indústria Geral,2647.0
+2023,17,TO,Tocantins,Norte,Informação e Finanças,3983.75
+2023,17,TO,Tocantins,Norte,Outros Serviços,2711.25
+2023,17,TO,Tocantins,Norte,Serviços Domésticos,1000.0
+2023,17,TO,Tocantins,Norte,Transporte e Logística,3325.25
+2023,21,MA,Maranhão,Nordeste,"Adm. Pública, Saúde e Educação",3152.75
+2023,21,MA,Maranhão,Nordeste,Agropecuária,1030.25
+2023,21,MA,Maranhão,Nordeste,Alojamento e Alimentação,1434.5
+2023,21,MA,Maranhão,Nordeste,Comércio e Reparação,1941.75
+2023,21,MA,Maranhão,Nordeste,Construção,1543.75
+2023,21,MA,Maranhão,Nordeste,Indústria Geral,2104.0
+2023,21,MA,Maranhão,Nordeste,Informação e Finanças,2769.5
+2023,21,MA,Maranhão,Nordeste,Outros Serviços,1723.25
+2023,21,MA,Maranhão,Nordeste,Serviços Domésticos,800.75
+2023,21,MA,Maranhão,Nordeste,Transporte e Logística,2182.75
+2023,22,PI,Piauí,Nordeste,"Adm. Pública, Saúde e Educação",4252.75
+2023,22,PI,Piauí,Nordeste,Agropecuária,768.5
+2023,22,PI,Piauí,Nordeste,Alojamento e Alimentação,1763.5
+2023,22,PI,Piauí,Nordeste,Comércio e Reparação,2164.25
+2023,22,PI,Piauí,Nordeste,Construção,1522.25
+2023,22,PI,Piauí,Nordeste,Indústria Geral,1932.0
+2023,22,PI,Piauí,Nordeste,Informação e Finanças,3835.25
+2023,22,PI,Piauí,Nordeste,Outros Serviços,1746.0
+2023,22,PI,Piauí,Nordeste,Serviços Domésticos,815.5
+2023,22,PI,Piauí,Nordeste,Transporte e Logística,1988.25
+2023,23,CE,Ceará,Nordeste,"Adm. Pública, Saúde e Educação",3801.75
+2023,23,CE,Ceará,Nordeste,Agropecuária,818.5
+2023,23,CE,Ceará,Nordeste,Alojamento e Alimentação,1408.0
+2023,23,CE,Ceará,Nordeste,Comércio e Reparação,1905.0
+2023,23,CE,Ceará,Nordeste,Construção,1671.5
+2023,23,CE,Ceará,Nordeste,Indústria Geral,1850.25
+2023,23,CE,Ceará,Nordeste,Informação e Finanças,3188.0
+2023,23,CE,Ceará,Nordeste,Outros Serviços,1730.0
+2023,23,CE,Ceará,Nordeste,Serviços Domésticos,792.25
+2023,23,CE,Ceará,Nordeste,Transporte e Logística,2298.0
+2023,24,RN,Rio Grande do Norte,Nordeste,"Adm. Pública, Saúde e Educação",3997.75
+2023,24,RN,Rio Grande do Norte,Nordeste,Agropecuária,979.0
+2023,24,RN,Rio Grande do Norte,Nordeste,Alojamento e Alimentação,1560.75
+2023,24,RN,Rio Grande do Norte,Nordeste,Comércio e Reparação,2103.25
+2023,24,RN,Rio Grande do Norte,Nordeste,Construção,1804.0
+2023,24,RN,Rio Grande do Norte,Nordeste,Indústria Geral,2067.75
+2023,24,RN,Rio Grande do Norte,Nordeste,Informação e Finanças,3339.5
+2023,24,RN,Rio Grande do Norte,Nordeste,Outros Serviços,1835.25
+2023,24,RN,Rio Grande do Norte,Nordeste,Serviços Domésticos,919.5
+2023,24,RN,Rio Grande do Norte,Nordeste,Transporte e Logística,2198.25
+2023,25,PB,Paraíba,Nordeste,"Adm. Pública, Saúde e Educação",3888.5
+2023,25,PB,Paraíba,Nordeste,Agropecuária,1441.75
+2023,25,PB,Paraíba,Nordeste,Alojamento e Alimentação,1383.5
+2023,25,PB,Paraíba,Nordeste,Comércio e Reparação,1961.5
+2023,25,PB,Paraíba,Nordeste,Construção,2323.0
+2023,25,PB,Paraíba,Nordeste,Indústria Geral,2091.5
+2023,25,PB,Paraíba,Nordeste,Informação e Finanças,3238.0
+2023,25,PB,Paraíba,Nordeste,Outros Serviços,1598.5
+2023,25,PB,Paraíba,Nordeste,Serviços Domésticos,869.5
+2023,25,PB,Paraíba,Nordeste,Transporte e Logística,2086.25
+2023,26,PE,Pernambuco,Nordeste,"Adm. Pública, Saúde e Educação",3794.75
+2023,26,PE,Pernambuco,Nordeste,Agropecuária,985.25
+2023,26,PE,Pernambuco,Nordeste,Alojamento e Alimentação,1691.5
+2023,26,PE,Pernambuco,Nordeste,Comércio e Reparação,2085.25
+2023,26,PE,Pernambuco,Nordeste,Construção,1930.25
+2023,26,PE,Pernambuco,Nordeste,Indústria Geral,2097.25
+2023,26,PE,Pernambuco,Nordeste,Informação e Finanças,3271.5
+2023,26,PE,Pernambuco,Nordeste,Outros Serviços,1592.25
+2023,26,PE,Pernambuco,Nordeste,Serviços Domésticos,945.0
+2023,26,PE,Pernambuco,Nordeste,Transporte e Logística,2239.0
+2023,27,AL,Alagoas,Nordeste,"Adm. Pública, Saúde e Educação",3229.75
+2023,27,AL,Alagoas,Nordeste,Agropecuária,1272.25
+2023,27,AL,Alagoas,Nordeste,Alojamento e Alimentação,1645.25
+2023,27,AL,Alagoas,Nordeste,Comércio e Reparação,1871.0
+2023,27,AL,Alagoas,Nordeste,Construção,1774.25
+2023,27,AL,Alagoas,Nordeste,Indústria Geral,2066.75
+2023,27,AL,Alagoas,Nordeste,Informação e Finanças,2989.5
+2023,27,AL,Alagoas,Nordeste,Outros Serviços,1664.75
+2023,27,AL,Alagoas,Nordeste,Serviços Domésticos,979.0
+2023,27,AL,Alagoas,Nordeste,Transporte e Logística,2009.25
+2023,28,SE,Sergipe,Nordeste,"Adm. Pública, Saúde e Educação",4008.25
+2023,28,SE,Sergipe,Nordeste,Agropecuária,947.25
+2023,28,SE,Sergipe,Nordeste,Alojamento e Alimentação,1300.25
+2023,28,SE,Sergipe,Nordeste,Comércio e Reparação,1843.5
+2023,28,SE,Sergipe,Nordeste,Construção,1653.25
+2023,28,SE,Sergipe,Nordeste,Indústria Geral,2404.5
+2023,28,SE,Sergipe,Nordeste,Informação e Finanças,2849.75
+2023,28,SE,Sergipe,Nordeste,Outros Serviços,1888.5
+2023,28,SE,Sergipe,Nordeste,Serviços Domésticos,863.25
+2023,28,SE,Sergipe,Nordeste,Transporte e Logística,2091.5
+2023,29,BA,Bahia,Nordeste,"Adm. Pública, Saúde e Educação",3398.0
+2023,29,BA,Bahia,Nordeste,Agropecuária,1029.0
+2023,29,BA,Bahia,Nordeste,Alojamento e Alimentação,1352.5
+2023,29,BA,Bahia,Nordeste,Comércio e Reparação,1856.25
+2023,29,BA,Bahia,Nordeste,Construção,1645.5
+2023,29,BA,Bahia,Nordeste,Indústria Geral,2262.0
+2023,29,BA,Bahia,Nordeste,Informação e Finanças,3153.75
+2023,29,BA,Bahia,Nordeste,Outros Serviços,1544.75
+2023,29,BA,Bahia,Nordeste,Serviços Domésticos,808.5
+2023,29,BA,Bahia,Nordeste,Transporte e Logística,2294.75
+2023,31,MG,Minas Gerais,Sudeste,"Adm. Pública, Saúde e Educação",4044.75
+2023,31,MG,Minas Gerais,Sudeste,Agropecuária,2271.75
+2023,31,MG,Minas Gerais,Sudeste,Alojamento e Alimentação,2304.75
+2023,31,MG,Minas Gerais,Sudeste,Comércio e Reparação,2715.75
+2023,31,MG,Minas Gerais,Sudeste,Construção,2609.25
+2023,31,MG,Minas Gerais,Sudeste,Indústria Geral,3110.75
+2023,31,MG,Minas Gerais,Sudeste,Informação e Finanças,4468.75
+2023,31,MG,Minas Gerais,Sudeste,Outros Serviços,2343.0
+2023,31,MG,Minas Gerais,Sudeste,Serviços Domésticos,1303.0
+2023,31,MG,Minas Gerais,Sudeste,Transporte e Logística,3257.75
+2023,32,ES,Espírito Santo,Sudeste,"Adm. Pública, Saúde e Educação",4434.75
+2023,32,ES,Espírito Santo,Sudeste,Agropecuária,2279.75
+2023,32,ES,Espírito Santo,Sudeste,Alojamento e Alimentação,2303.5
+2023,32,ES,Espírito Santo,Sudeste,Comércio e Reparação,2823.5
+2023,32,ES,Espírito Santo,Sudeste,Construção,3053.5
+2023,32,ES,Espírito Santo,Sudeste,Indústria Geral,3536.75
+2023,32,ES,Espírito Santo,Sudeste,Informação e Finanças,4168.0
+2023,32,ES,Espírito Santo,Sudeste,Outros Serviços,2542.5
+2023,32,ES,Espírito Santo,Sudeste,Serviços Domésticos,1285.0
+2023,32,ES,Espírito Santo,Sudeste,Transporte e Logística,3311.75
+2023,33,RJ,Rio de Janeiro,Sudeste,"Adm. Pública, Saúde e Educação",5662.5
+2023,33,RJ,Rio de Janeiro,Sudeste,Agropecuária,1854.5
+2023,33,RJ,Rio de Janeiro,Sudeste,Alojamento e Alimentação,2450.5
+2023,33,RJ,Rio de Janeiro,Sudeste,Comércio e Reparação,3113.25
+2023,33,RJ,Rio de Janeiro,Sudeste,Construção,2571.75
+2023,33,RJ,Rio de Janeiro,Sudeste,Indústria Geral,4847.25
+2023,33,RJ,Rio de Janeiro,Sudeste,Informação e Finanças,5214.75
+2023,33,RJ,Rio de Janeiro,Sudeste,Outros Serviços,2711.75
+2023,33,RJ,Rio de Janeiro,Sudeste,Serviços Domésticos,1432.25
+2023,33,RJ,Rio de Janeiro,Sudeste,Transporte e Logística,3194.75
+2023,35,SP,São Paulo,Sudeste,"Adm. Pública, Saúde e Educação",5276.0
+2023,35,SP,São Paulo,Sudeste,Agropecuária,3268.25
+2023,35,SP,São Paulo,Sudeste,Alojamento e Alimentação,2673.25
+2023,35,SP,São Paulo,Sudeste,Comércio e Reparação,3394.25
+2023,35,SP,São Paulo,Sudeste,Construção,3211.0
+2023,35,SP,São Paulo,Sudeste,Indústria Geral,3829.5
+2023,35,SP,São Paulo,Sudeste,Informação e Finanças,5981.5
+2023,35,SP,São Paulo,Sudeste,Outros Serviços,3388.75
+2023,35,SP,São Paulo,Sudeste,Serviços Domésticos,1599.0
+2023,35,SP,São Paulo,Sudeste,Transporte e Logística,3453.0
+2023,41,PR,Paraná,Sul,"Adm. Pública, Saúde e Educação",4662.0
+2023,41,PR,Paraná,Sul,Agropecuária,2766.0
+2023,41,PR,Paraná,Sul,Alojamento e Alimentação,2666.5
+2023,41,PR,Paraná,Sul,Comércio e Reparação,3135.0
+2023,41,PR,Paraná,Sul,Construção,2981.5
+2023,41,PR,Paraná,Sul,Indústria Geral,3191.25
+2023,41,PR,Paraná,Sul,Informação e Finanças,4677.0
+2023,41,PR,Paraná,Sul,Outros Serviços,3171.5
+2023,41,PR,Paraná,Sul,Serviços Domésticos,1444.5
+2023,41,PR,Paraná,Sul,Transporte e Logística,3583.5
+2023,42,SC,Santa Catarina,Sul,"Adm. Pública, Saúde e Educação",5211.75
+2023,42,SC,Santa Catarina,Sul,Agropecuária,3083.75
+2023,42,SC,Santa Catarina,Sul,Alojamento e Alimentação,2898.75
+2023,42,SC,Santa Catarina,Sul,Comércio e Reparação,3326.25
+2023,42,SC,Santa Catarina,Sul,Construção,3342.75
+2023,42,SC,Santa Catarina,Sul,Indústria Geral,3245.25
+2023,42,SC,Santa Catarina,Sul,Informação e Finanças,4720.75
+2023,42,SC,Santa Catarina,Sul,Outros Serviços,3221.75
+2023,42,SC,Santa Catarina,Sul,Serviços Domésticos,1795.0
+2023,42,SC,Santa Catarina,Sul,Transporte e Logística,3710.5
+2023,43,RS,Rio Grande do Sul,Sul,"Adm. Pública, Saúde e Educação",5020.0
+2023,43,RS,Rio Grande do Sul,Sul,Agropecuária,3761.75
+2023,43,RS,Rio Grande do Sul,Sul,Alojamento e Alimentação,2548.5
+2023,43,RS,Rio Grande do Sul,Sul,Comércio e Reparação,2996.75
+2023,43,RS,Rio Grande do Sul,Sul,Construção,2856.5
+2023,43,RS,Rio Grande do Sul,Sul,Indústria Geral,3340.0
+2023,43,RS,Rio Grande do Sul,Sul,Informação e Finanças,4717.5
+2023,43,RS,Rio Grande do Sul,Sul,Outros Serviços,2824.5
+2023,43,RS,Rio Grande do Sul,Sul,Serviços Domésticos,1405.5
+2023,43,RS,Rio Grande do Sul,Sul,Transporte e Logística,3406.0
+2023,50,MS,Mato Grosso do Sul,Centro-Oeste,"Adm. Pública, Saúde e Educação",5195.0
+2023,50,MS,Mato Grosso do Sul,Centro-Oeste,Agropecuária,3846.0
+2023,50,MS,Mato Grosso do Sul,Centro-Oeste,Alojamento e Alimentação,2586.25
+2023,50,MS,Mato Grosso do Sul,Centro-Oeste,Comércio e Reparação,3502.0
+2023,50,MS,Mato Grosso do Sul,Centro-Oeste,Construção,3077.0
+2023,50,MS,Mato Grosso do Sul,Centro-Oeste,Indústria Geral,3060.25
+2023,50,MS,Mato Grosso do Sul,Centro-Oeste,Informação e Finanças,4163.75
+2023,50,MS,Mato Grosso do Sul,Centro-Oeste,Outros Serviços,2496.25
+2023,50,MS,Mato Grosso do Sul,Centro-Oeste,Serviços Domésticos,1368.0
+2023,50,MS,Mato Grosso do Sul,Centro-Oeste,Transporte e Logística,3522.5
+2023,51,MT,Mato Grosso,Centro-Oeste,"Adm. Pública, Saúde e Educação",5079.0
+2023,51,MT,Mato Grosso,Centro-Oeste,Agropecuária,4017.25
+2023,51,MT,Mato Grosso,Centro-Oeste,Alojamento e Alimentação,2923.0
+2023,51,MT,Mato Grosso,Centro-Oeste,Comércio e Reparação,3338.5
+2023,51,MT,Mato Grosso,Centro-Oeste,Construção,3201.75
+2023,51,MT,Mato Grosso,Centro-Oeste,Indústria Geral,3223.0
+2023,51,MT,Mato Grosso,Centro-Oeste,Informação e Finanças,3971.0
+2023,51,MT,Mato Grosso,Centro-Oeste,Outros Serviços,2997.75
+2023,51,MT,Mato Grosso,Centro-Oeste,Serviços Domésticos,1471.75
+2023,51,MT,Mato Grosso,Centro-Oeste,Transporte e Logística,3823.5
+2023,52,GO,Goiás,Centro-Oeste,"Adm. Pública, Saúde e Educação",4757.0
+2023,52,GO,Goiás,Centro-Oeste,Agropecuária,4044.5
+2023,52,GO,Goiás,Centro-Oeste,Alojamento e Alimentação,2305.5
+2023,52,GO,Goiás,Centro-Oeste,Comércio e Reparação,3025.75
+2023,52,GO,Goiás,Centro-Oeste,Construção,2941.75
+2023,52,GO,Goiás,Centro-Oeste,Indústria Geral,2933.75
+2023,52,GO,Goiás,Centro-Oeste,Informação e Finanças,4295.25
+2023,52,GO,Goiás,Centro-Oeste,Outros Serviços,2626.0
+2023,52,GO,Goiás,Centro-Oeste,Serviços Domésticos,1431.25
+2023,52,GO,Goiás,Centro-Oeste,Transporte e Logística,3435.5
+2023,53,DF,Distrito Federal,Centro-Oeste,"Adm. Pública, Saúde e Educação",9219.0
+2023,53,DF,Distrito Federal,Centro-Oeste,Agropecuária,2691.5
+2023,53,DF,Distrito Federal,Centro-Oeste,Alojamento e Alimentação,2329.75
+2023,53,DF,Distrito Federal,Centro-Oeste,Comércio e Reparação,3498.0
+2023,53,DF,Distrito Federal,Centro-Oeste,Construção,3490.5
+2023,53,DF,Distrito Federal,Centro-Oeste,Indústria Geral,3758.5
+2023,53,DF,Distrito Federal,Centro-Oeste,Informação e Finanças,5903.25
+2023,53,DF,Distrito Federal,Centro-Oeste,Outros Serviços,3555.0
+2023,53,DF,Distrito Federal,Centro-Oeste,Serviços Domésticos,1619.0
+2023,53,DF,Distrito Federal,Centro-Oeste,Transporte e Logística,4100.75
+2024,11,RO,Rondônia,Norte,"Adm. Pública, Saúde e Educação",4564.0
+2024,11,RO,Rondônia,Norte,Agropecuária,2801.75
+2024,11,RO,Rondônia,Norte,Alojamento e Alimentação,2064.75
+2024,11,RO,Rondônia,Norte,Comércio e Reparação,3094.5
+2024,11,RO,Rondônia,Norte,Construção,2362.5
+2024,11,RO,Rondônia,Norte,Indústria Geral,3059.25
+2024,11,RO,Rondônia,Norte,Informação e Finanças,3848.5
+2024,11,RO,Rondônia,Norte,Outros Serviços,2494.5
+2024,11,RO,Rondônia,Norte,Serviços Domésticos,1325.25
+2024,11,RO,Rondônia,Norte,Transporte e Logística,3241.75
+2024,12,AC,Acre,Norte,"Adm. Pública, Saúde e Educação",4696.5
+2024,12,AC,Acre,Norte,Agropecuária,1773.5
+2024,12,AC,Acre,Norte,Alojamento e Alimentação,1894.75
+2024,12,AC,Acre,Norte,Comércio e Reparação,2194.5
+2024,12,AC,Acre,Norte,Construção,2200.25
+2024,12,AC,Acre,Norte,Indústria Geral,2043.5
+2024,12,AC,Acre,Norte,Informação e Finanças,2627.25
+2024,12,AC,Acre,Norte,Outros Serviços,2079.25
+2024,12,AC,Acre,Norte,Serviços Domésticos,1047.75
+2024,12,AC,Acre,Norte,Transporte e Logística,2143.5
+2024,13,AM,Amazonas,Norte,"Adm. Pública, Saúde e Educação",3712.25
+2024,13,AM,Amazonas,Norte,Agropecuária,974.75
+2024,13,AM,Amazonas,Norte,Alojamento e Alimentação,1784.0
+2024,13,AM,Amazonas,Norte,Comércio e Reparação,2373.75
+2024,13,AM,Amazonas,Norte,Construção,2116.75
+2024,13,AM,Amazonas,Norte,Indústria Geral,2644.25
+2024,13,AM,Amazonas,Norte,Informação e Finanças,3373.5
+2024,13,AM,Amazonas,Norte,Outros Serviços,1932.5
+2024,13,AM,Amazonas,Norte,Serviços Domésticos,1110.0
+2024,13,AM,Amazonas,Norte,Transporte e Logística,2276.25
+2024,14,RR,Roraima,Norte,"Adm. Pública, Saúde e Educação",4816.25
+2024,14,RR,Roraima,Norte,Agropecuária,2022.25
+2024,14,RR,Roraima,Norte,Alojamento e Alimentação,1768.0
+2024,14,RR,Roraima,Norte,Comércio e Reparação,2443.25
+2024,14,RR,Roraima,Norte,Construção,2053.75
+2024,14,RR,Roraima,Norte,Indústria Geral,2343.0
+2024,14,RR,Roraima,Norte,Informação e Finanças,3220.75
+2024,14,RR,Roraima,Norte,Outros Serviços,2027.25
+2024,14,RR,Roraima,Norte,Serviços Domésticos,1152.0
+2024,14,RR,Roraima,Norte,Transporte e Logística,2706.5
+2024,15,PA,Pará,Norte,"Adm. Pública, Saúde e Educação",4304.75
+2024,15,PA,Pará,Norte,Agropecuária,1906.75
+2024,15,PA,Pará,Norte,Alojamento e Alimentação,1599.25
+2024,15,PA,Pará,Norte,Comércio e Reparação,2004.25
+2024,15,PA,Pará,Norte,Construção,2066.5
+2024,15,PA,Pará,Norte,Indústria Geral,2253.25
+2024,15,PA,Pará,Norte,Informação e Finanças,3485.75
+2024,15,PA,Pará,Norte,Outros Serviços,1693.75
+2024,15,PA,Pará,Norte,Serviços Domésticos,947.75
+2024,15,PA,Pará,Norte,Transporte e Logística,2585.0
+2024,16,AP,Amapá,Norte,"Adm. Pública, Saúde e Educação",4922.75
+2024,16,AP,Amapá,Norte,Agropecuária,1445.0
+2024,16,AP,Amapá,Norte,Alojamento e Alimentação,1935.25
+2024,16,AP,Amapá,Norte,Comércio e Reparação,2371.75
+2024,16,AP,Amapá,Norte,Construção,2455.75
+2024,16,AP,Amapá,Norte,Indústria Geral,2015.5
+2024,16,AP,Amapá,Norte,Informação e Finanças,3096.5
+2024,16,AP,Amapá,Norte,Outros Serviços,2160.25
+2024,16,AP,Amapá,Norte,Serviços Domésticos,1153.25
+2024,16,AP,Amapá,Norte,Transporte e Logística,2303.5
+2024,17,TO,Tocantins,Norte,"Adm. Pública, Saúde e Educação",4066.75
+2024,17,TO,Tocantins,Norte,Agropecuária,2269.0
+2024,17,TO,Tocantins,Norte,Alojamento e Alimentação,2063.25
+2024,17,TO,Tocantins,Norte,Comércio e Reparação,2706.5
+2024,17,TO,Tocantins,Norte,Construção,2473.25
+2024,17,TO,Tocantins,Norte,Indústria Geral,2322.75
+2024,17,TO,Tocantins,Norte,Informação e Finanças,3290.0
+2024,17,TO,Tocantins,Norte,Outros Serviços,2678.5
+2024,17,TO,Tocantins,Norte,Serviços Domésticos,1051.0
+2024,17,TO,Tocantins,Norte,Transporte e Logística,3325.75
+2024,21,MA,Maranhão,Nordeste,"Adm. Pública, Saúde e Educação",3319.25
+2024,21,MA,Maranhão,Nordeste,Agropecuária,1097.25
+2024,21,MA,Maranhão,Nordeste,Alojamento e Alimentação,1564.25
+2024,21,MA,Maranhão,Nordeste,Comércio e Reparação,2191.5
+2024,21,MA,Maranhão,Nordeste,Construção,1600.25
+2024,21,MA,Maranhão,Nordeste,Indústria Geral,2158.75
+2024,21,MA,Maranhão,Nordeste,Informação e Finanças,2884.75
+2024,21,MA,Maranhão,Nordeste,Outros Serviços,1754.75
+2024,21,MA,Maranhão,Nordeste,Serviços Domésticos,864.75
+2024,21,MA,Maranhão,Nordeste,Transporte e Logística,2534.0
+2024,22,PI,Piauí,Nordeste,"Adm. Pública, Saúde e Educação",4406.75
+2024,22,PI,Piauí,Nordeste,Agropecuária,766.75
+2024,22,PI,Piauí,Nordeste,Alojamento e Alimentação,1575.25
+2024,22,PI,Piauí,Nordeste,Comércio e Reparação,2184.25
+2024,22,PI,Piauí,Nordeste,Construção,1896.75
+2024,22,PI,Piauí,Nordeste,Indústria Geral,2059.25
+2024,22,PI,Piauí,Nordeste,Informação e Finanças,3131.5
+2024,22,PI,Piauí,Nordeste,Outros Serviços,1711.5
+2024,22,PI,Piauí,Nordeste,Serviços Domésticos,782.75
+2024,22,PI,Piauí,Nordeste,Transporte e Logística,2161.0
+2024,23,CE,Ceará,Nordeste,"Adm. Pública, Saúde e Educação",3962.5
+2024,23,CE,Ceará,Nordeste,Agropecuária,815.25
+2024,23,CE,Ceará,Nordeste,Alojamento e Alimentação,1483.25
+2024,23,CE,Ceará,Nordeste,Comércio e Reparação,2018.5
+2024,23,CE,Ceará,Nordeste,Construção,1626.0
+2024,23,CE,Ceará,Nordeste,Indústria Geral,1931.0
+2024,23,CE,Ceará,Nordeste,Informação e Finanças,3418.25
+2024,23,CE,Ceará,Nordeste,Outros Serviços,1781.25
+2024,23,CE,Ceará,Nordeste,Serviços Domésticos,831.75
+2024,23,CE,Ceará,Nordeste,Transporte e Logística,2312.25
+2024,24,RN,Rio Grande do Norte,Nordeste,"Adm. Pública, Saúde e Educação",4488.75
+2024,24,RN,Rio Grande do Norte,Nordeste,Agropecuária,1006.0
+2024,24,RN,Rio Grande do Norte,Nordeste,Alojamento e Alimentação,1764.25
+2024,24,RN,Rio Grande do Norte,Nordeste,Comércio e Reparação,2378.75
+2024,24,RN,Rio Grande do Norte,Nordeste,Construção,2047.25
+2024,24,RN,Rio Grande do Norte,Nordeste,Indústria Geral,2326.0
+2024,24,RN,Rio Grande do Norte,Nordeste,Informação e Finanças,2854.5
+2024,24,RN,Rio Grande do Norte,Nordeste,Outros Serviços,2193.5
+2024,24,RN,Rio Grande do Norte,Nordeste,Serviços Domésticos,944.0
+2024,24,RN,Rio Grande do Norte,Nordeste,Transporte e Logística,2120.25
+2024,25,PB,Paraíba,Nordeste,"Adm. Pública, Saúde e Educação",4106.5
+2024,25,PB,Paraíba,Nordeste,Agropecuária,1202.25
+2024,25,PB,Paraíba,Nordeste,Alojamento e Alimentação,1567.75
+2024,25,PB,Paraíba,Nordeste,Comércio e Reparação,2159.25
+2024,25,PB,Paraíba,Nordeste,Construção,1856.75
+2024,25,PB,Paraíba,Nordeste,Indústria Geral,2301.0
+2024,25,PB,Paraíba,Nordeste,Informação e Finanças,3605.75
+2024,25,PB,Paraíba,Nordeste,Outros Serviços,1716.25
+2024,25,PB,Paraíba,Nordeste,Serviços Domésticos,814.0
+2024,25,PB,Paraíba,Nordeste,Transporte e Logística,1870.75
+2024,26,PE,Pernambuco,Nordeste,"Adm. Pública, Saúde e Educação",4002.5
+2024,26,PE,Pernambuco,Nordeste,Agropecuária,1294.75
+2024,26,PE,Pernambuco,Nordeste,Alojamento e Alimentação,1617.5
+2024,26,PE,Pernambuco,Nordeste,Comércio e Reparação,2182.0
+2024,26,PE,Pernambuco,Nordeste,Construção,1768.75
+2024,26,PE,Pernambuco,Nordeste,Indústria Geral,2226.0
+2024,26,PE,Pernambuco,Nordeste,Informação e Finanças,3532.5
+2024,26,PE,Pernambuco,Nordeste,Outros Serviços,1759.25
+2024,26,PE,Pernambuco,Nordeste,Serviços Domésticos,914.75
+2024,26,PE,Pernambuco,Nordeste,Transporte e Logística,2224.0
+2024,27,AL,Alagoas,Nordeste,"Adm. Pública, Saúde e Educação",3554.25
+2024,27,AL,Alagoas,Nordeste,Agropecuária,1201.5
+2024,27,AL,Alagoas,Nordeste,Alojamento e Alimentação,1703.5
+2024,27,AL,Alagoas,Nordeste,Comércio e Reparação,2102.75
+2024,27,AL,Alagoas,Nordeste,Construção,1785.25
+2024,27,AL,Alagoas,Nordeste,Indústria Geral,2162.25
+2024,27,AL,Alagoas,Nordeste,Informação e Finanças,3224.25
+2024,27,AL,Alagoas,Nordeste,Outros Serviços,1754.25
+2024,27,AL,Alagoas,Nordeste,Serviços Domésticos,993.75
+2024,27,AL,Alagoas,Nordeste,Transporte e Logística,1967.75
+2024,28,SE,Sergipe,Nordeste,"Adm. Pública, Saúde e Educação",4282.5
+2024,28,SE,Sergipe,Nordeste,Agropecuária,1018.5
+2024,28,SE,Sergipe,Nordeste,Alojamento e Alimentação,1444.25
+2024,28,SE,Sergipe,Nordeste,Comércio e Reparação,2275.25
+2024,28,SE,Sergipe,Nordeste,Construção,1784.5
+2024,28,SE,Sergipe,Nordeste,Indústria Geral,2097.0
+2024,28,SE,Sergipe,Nordeste,Informação e Finanças,2891.0
+2024,28,SE,Sergipe,Nordeste,Outros Serviços,1739.0
+2024,28,SE,Sergipe,Nordeste,Serviços Domésticos,942.5
+2024,28,SE,Sergipe,Nordeste,Transporte e Logística,2501.5
+2024,29,BA,Bahia,Nordeste,"Adm. Pública, Saúde e Educação",3644.75
+2024,29,BA,Bahia,Nordeste,Agropecuária,1214.25
+2024,29,BA,Bahia,Nordeste,Alojamento e Alimentação,1585.0
+2024,29,BA,Bahia,Nordeste,Comércio e Reparação,1960.5
+2024,29,BA,Bahia,Nordeste,Construção,1817.75
+2024,29,BA,Bahia,Nordeste,Indústria Geral,2337.25
+2024,29,BA,Bahia,Nordeste,Informação e Finanças,3189.0
+2024,29,BA,Bahia,Nordeste,Outros Serviços,1557.5
+2024,29,BA,Bahia,Nordeste,Serviços Domésticos,872.75
+2024,29,BA,Bahia,Nordeste,Transporte e Logística,2389.75
+2024,31,MG,Minas Gerais,Sudeste,"Adm. Pública, Saúde e Educação",4283.5
+2024,31,MG,Minas Gerais,Sudeste,Agropecuária,2395.0
+2024,31,MG,Minas Gerais,Sudeste,Alojamento e Alimentação,2374.25
+2024,31,MG,Minas Gerais,Sudeste,Comércio e Reparação,2854.25
+2024,31,MG,Minas Gerais,Sudeste,Construção,2646.5
+2024,31,MG,Minas Gerais,Sudeste,Indústria Geral,3230.25
+2024,31,MG,Minas Gerais,Sudeste,Informação e Finanças,4196.5
+2024,31,MG,Minas Gerais,Sudeste,Outros Serviços,2483.0
+2024,31,MG,Minas Gerais,Sudeste,Serviços Domésticos,1311.75
+2024,31,MG,Minas Gerais,Sudeste,Transporte e Logística,3282.0
+2024,32,ES,Espírito Santo,Sudeste,"Adm. Pública, Saúde e Educação",5014.5
+2024,32,ES,Espírito Santo,Sudeste,Agropecuária,2509.75
+2024,32,ES,Espírito Santo,Sudeste,Alojamento e Alimentação,2494.0
+2024,32,ES,Espírito Santo,Sudeste,Comércio e Reparação,2950.75
+2024,32,ES,Espírito Santo,Sudeste,Construção,2846.5
+2024,32,ES,Espírito Santo,Sudeste,Indústria Geral,3718.75
+2024,32,ES,Espírito Santo,Sudeste,Informação e Finanças,4437.75
+2024,32,ES,Espírito Santo,Sudeste,Outros Serviços,2785.75
+2024,32,ES,Espírito Santo,Sudeste,Serviços Domésticos,1374.0
+2024,32,ES,Espírito Santo,Sudeste,Transporte e Logística,3597.75
+2024,33,RJ,Rio de Janeiro,Sudeste,"Adm. Pública, Saúde e Educação",5628.5
+2024,33,RJ,Rio de Janeiro,Sudeste,Agropecuária,1812.75
+2024,33,RJ,Rio de Janeiro,Sudeste,Alojamento e Alimentação,2528.25
+2024,33,RJ,Rio de Janeiro,Sudeste,Comércio e Reparação,2946.25
+2024,33,RJ,Rio de Janeiro,Sudeste,Construção,2727.25
+2024,33,RJ,Rio de Janeiro,Sudeste,Indústria Geral,4800.75
+2024,33,RJ,Rio de Janeiro,Sudeste,Informação e Finanças,5336.25
+2024,33,RJ,Rio de Janeiro,Sudeste,Outros Serviços,2885.25
+2024,33,RJ,Rio de Janeiro,Sudeste,Serviços Domésticos,1462.25
+2024,33,RJ,Rio de Janeiro,Sudeste,Transporte e Logística,3246.25
+2024,35,SP,São Paulo,Sudeste,"Adm. Pública, Saúde e Educação",5441.5
+2024,35,SP,São Paulo,Sudeste,Agropecuária,2890.75
+2024,35,SP,São Paulo,Sudeste,Alojamento e Alimentação,2760.25
+2024,35,SP,São Paulo,Sudeste,Comércio e Reparação,3523.25
+2024,35,SP,São Paulo,Sudeste,Construção,3269.75
+2024,35,SP,São Paulo,Sudeste,Indústria Geral,4231.25
+2024,35,SP,São Paulo,Sudeste,Informação e Finanças,6126.5
+2024,35,SP,São Paulo,Sudeste,Outros Serviços,3519.0
+2024,35,SP,São Paulo,Sudeste,Serviços Domésticos,1632.0
+2024,35,SP,São Paulo,Sudeste,Transporte e Logística,3910.0
+2024,41,PR,Paraná,Sul,"Adm. Pública, Saúde e Educação",5005.0
+2024,41,PR,Paraná,Sul,Agropecuária,2925.25
+2024,41,PR,Paraná,Sul,Alojamento e Alimentação,2788.75
+2024,41,PR,Paraná,Sul,Comércio e Reparação,3493.75
+2024,41,PR,Paraná,Sul,Construção,3281.75
+2024,41,PR,Paraná,Sul,Indústria Geral,3384.0
+2024,41,PR,Paraná,Sul,Informação e Finanças,4781.5
+2024,41,PR,Paraná,Sul,Outros Serviços,3241.25
+2024,41,PR,Paraná,Sul,Serviços Domésticos,1533.25
+2024,41,PR,Paraná,Sul,Transporte e Logística,3993.25
+2024,42,SC,Santa Catarina,Sul,"Adm. Pública, Saúde e Educação",5365.25
+2024,42,SC,Santa Catarina,Sul,Agropecuária,3093.5
+2024,42,SC,Santa Catarina,Sul,Alojamento e Alimentação,3000.25
+2024,42,SC,Santa Catarina,Sul,Comércio e Reparação,3493.0
+2024,42,SC,Santa Catarina,Sul,Construção,3664.0
+2024,42,SC,Santa Catarina,Sul,Indústria Geral,3256.5
+2024,42,SC,Santa Catarina,Sul,Informação e Finanças,5215.5
+2024,42,SC,Santa Catarina,Sul,Outros Serviços,3470.5
+2024,42,SC,Santa Catarina,Sul,Serviços Domésticos,1899.5
+2024,42,SC,Santa Catarina,Sul,Transporte e Logística,3769.5
+2024,43,RS,Rio Grande do Sul,Sul,"Adm. Pública, Saúde e Educação",5342.25
+2024,43,RS,Rio Grande do Sul,Sul,Agropecuária,3413.75
+2024,43,RS,Rio Grande do Sul,Sul,Alojamento e Alimentação,2662.0
+2024,43,RS,Rio Grande do Sul,Sul,Comércio e Reparação,3171.25
+2024,43,RS,Rio Grande do Sul,Sul,Construção,2992.75
+2024,43,RS,Rio Grande do Sul,Sul,Indústria Geral,3605.5
+2024,43,RS,Rio Grande do Sul,Sul,Informação e Finanças,5051.75
+2024,43,RS,Rio Grande do Sul,Sul,Outros Serviços,2979.5
+2024,43,RS,Rio Grande do Sul,Sul,Serviços Domésticos,1488.25
+2024,43,RS,Rio Grande do Sul,Sul,Transporte e Logística,3627.75
+2024,50,MS,Mato Grosso do Sul,Centro-Oeste,"Adm. Pública, Saúde e Educação",5178.0
+2024,50,MS,Mato Grosso do Sul,Centro-Oeste,Agropecuária,3677.5
+2024,50,MS,Mato Grosso do Sul,Centro-Oeste,Alojamento e Alimentação,2430.25
+2024,50,MS,Mato Grosso do Sul,Centro-Oeste,Comércio e Reparação,3139.5
+2024,50,MS,Mato Grosso do Sul,Centro-Oeste,Construção,2990.5
+2024,50,MS,Mato Grosso do Sul,Centro-Oeste,Indústria Geral,3099.5
+2024,50,MS,Mato Grosso do Sul,Centro-Oeste,Informação e Finanças,4636.25
+2024,50,MS,Mato Grosso do Sul,Centro-Oeste,Outros Serviços,3150.25
+2024,50,MS,Mato Grosso do Sul,Centro-Oeste,Serviços Domésticos,1490.5
+2024,50,MS,Mato Grosso do Sul,Centro-Oeste,Transporte e Logística,3406.75
+2024,51,MT,Mato Grosso,Centro-Oeste,"Adm. Pública, Saúde e Educação",5334.5
+2024,51,MT,Mato Grosso,Centro-Oeste,Agropecuária,3839.0
+2024,51,MT,Mato Grosso,Centro-Oeste,Alojamento e Alimentação,2838.25
+2024,51,MT,Mato Grosso,Centro-Oeste,Comércio e Reparação,3480.75
+2024,51,MT,Mato Grosso,Centro-Oeste,Construção,3572.25
+2024,51,MT,Mato Grosso,Centro-Oeste,Indústria Geral,3233.0
+2024,51,MT,Mato Grosso,Centro-Oeste,Informação e Finanças,4117.25
+2024,51,MT,Mato Grosso,Centro-Oeste,Outros Serviços,3312.5
+2024,51,MT,Mato Grosso,Centro-Oeste,Serviços Domésticos,1503.5
+2024,51,MT,Mato Grosso,Centro-Oeste,Transporte e Logística,4524.75
+2024,52,GO,Goiás,Centro-Oeste,"Adm. Pública, Saúde e Educação",5032.0
+2024,52,GO,Goiás,Centro-Oeste,Agropecuária,3834.25
+2024,52,GO,Goiás,Centro-Oeste,Alojamento e Alimentação,2603.5
+2024,52,GO,Goiás,Centro-Oeste,Comércio e Reparação,3104.0
+2024,52,GO,Goiás,Centro-Oeste,Construção,3048.0
+2024,52,GO,Goiás,Centro-Oeste,Indústria Geral,3142.0
+2024,52,GO,Goiás,Centro-Oeste,Informação e Finanças,4176.25
+2024,52,GO,Goiás,Centro-Oeste,Outros Serviços,2636.5
+2024,52,GO,Goiás,Centro-Oeste,Serviços Domésticos,1515.25
+2024,52,GO,Goiás,Centro-Oeste,Transporte e Logística,3572.5
+2024,53,DF,Distrito Federal,Centro-Oeste,"Adm. Pública, Saúde e Educação",9206.75
+2024,53,DF,Distrito Federal,Centro-Oeste,Agropecuária,3183.75
+2024,53,DF,Distrito Federal,Centro-Oeste,Alojamento e Alimentação,3270.25
+2024,53,DF,Distrito Federal,Centro-Oeste,Comércio e Reparação,3488.75
+2024,53,DF,Distrito Federal,Centro-Oeste,Construção,3435.5
+2024,53,DF,Distrito Federal,Centro-Oeste,Indústria Geral,4123.5
+2024,53,DF,Distrito Federal,Centro-Oeste,Informação e Finanças,6247.25
+2024,53,DF,Distrito Federal,Centro-Oeste,Outros Serviços,4150.75
+2024,53,DF,Distrito Federal,Centro-Oeste,Serviços Domésticos,1645.0
+2024,53,DF,Distrito Federal,Centro-Oeste,Transporte e Logística,4082.25
+2025,11,RO,Rondônia,Norte,"Adm. Pública, Saúde e Educação",5157.5
+2025,11,RO,Rondônia,Norte,Agropecuária,2643.5
+2025,11,RO,Rondônia,Norte,Alojamento e Alimentação,2114.5
+2025,11,RO,Rondônia,Norte,Comércio e Reparação,2815.0
+2025,11,RO,Rondônia,Norte,Construção,2502.5
+2025,11,RO,Rondônia,Norte,Indústria Geral,2750.5
+2025,11,RO,Rondônia,Norte,Informação e Finanças,4128.5
+2025,11,RO,Rondônia,Norte,Outros Serviços,2750.5
+2025,11,RO,Rondônia,Norte,Serviços Domésticos,1263.75
+2025,11,RO,Rondônia,Norte,Transporte e Logística,3468.25
+2025,12,AC,Acre,Norte,"Adm. Pública, Saúde e Educação",4890.75
+2025,12,AC,Acre,Norte,Agropecuária,1741.0
+2025,12,AC,Acre,Norte,Alojamento e Alimentação,1694.75
+2025,12,AC,Acre,Norte,Comércio e Reparação,2385.75
+2025,12,AC,Acre,Norte,Construção,2022.25
+2025,12,AC,Acre,Norte,Indústria Geral,1957.25
+2025,12,AC,Acre,Norte,Informação e Finanças,2535.75
+2025,12,AC,Acre,Norte,Outros Serviços,2043.75
+2025,12,AC,Acre,Norte,Serviços Domésticos,1125.75
+2025,12,AC,Acre,Norte,Transporte e Logística,2348.25
+2025,13,AM,Amazonas,Norte,"Adm. Pública, Saúde e Educação",4190.0
+2025,13,AM,Amazonas,Norte,Agropecuária,928.25
+2025,13,AM,Amazonas,Norte,Alojamento e Alimentação,1855.0
+2025,13,AM,Amazonas,Norte,Comércio e Reparação,2219.5
+2025,13,AM,Amazonas,Norte,Construção,1966.25
+2025,13,AM,Amazonas,Norte,Indústria Geral,2825.25
+2025,13,AM,Amazonas,Norte,Informação e Finanças,2959.75
+2025,13,AM,Amazonas,Norte,Outros Serviços,2096.75
+2025,13,AM,Amazonas,Norte,Serviços Domésticos,1132.25
+2025,13,AM,Amazonas,Norte,Transporte e Logística,2423.5
+2025,14,RR,Roraima,Norte,"Adm. Pública, Saúde e Educação",5370.5
+2025,14,RR,Roraima,Norte,Agropecuária,1992.25
+2025,14,RR,Roraima,Norte,Alojamento e Alimentação,2049.0
+2025,14,RR,Roraima,Norte,Comércio e Reparação,2436.0
+2025,14,RR,Roraima,Norte,Construção,2202.25
+2025,14,RR,Roraima,Norte,Indústria Geral,2903.25
+2025,14,RR,Roraima,Norte,Informação e Finanças,3342.5
+2025,14,RR,Roraima,Norte,Outros Serviços,2343.0
+2025,14,RR,Roraima,Norte,Serviços Domésticos,1205.75
+2025,14,RR,Roraima,Norte,Transporte e Logística,2625.0
+2025,15,PA,Pará,Norte,"Adm. Pública, Saúde e Educação",4197.75
+2025,15,PA,Pará,Norte,Agropecuária,1852.75
+2025,15,PA,Pará,Norte,Alojamento e Alimentação,1625.0
+2025,15,PA,Pará,Norte,Comércio e Reparação,2227.5
+2025,15,PA,Pará,Norte,Construção,2161.75
+2025,15,PA,Pará,Norte,Indústria Geral,2239.25
+2025,15,PA,Pará,Norte,Informação e Finanças,3591.75
+2025,15,PA,Pará,Norte,Outros Serviços,1690.25
+2025,15,PA,Pará,Norte,Serviços Domésticos,1037.0
+2025,15,PA,Pará,Norte,Transporte e Logística,2606.5
+2025,16,AP,Amapá,Norte,"Adm. Pública, Saúde e Educação",4963.75
+2025,16,AP,Amapá,Norte,Agropecuária,1683.0
+2025,16,AP,Amapá,Norte,Alojamento e Alimentação,2195.0
+2025,16,AP,Amapá,Norte,Comércio e Reparação,2825.5
+2025,16,AP,Amapá,Norte,Construção,2053.75
+2025,16,AP,Amapá,Norte,Indústria Geral,2307.5
+2025,16,AP,Amapá,Norte,Informação e Finanças,3541.25
+2025,16,AP,Amapá,Norte,Outros Serviços,2079.0
+2025,16,AP,Amapá,Norte,Serviços Domésticos,1200.0
+2025,16,AP,Amapá,Norte,Transporte e Logística,2283.5
+2025,17,TO,Tocantins,Norte,"Adm. Pública, Saúde e Educação",4217.75
+2025,17,TO,Tocantins,Norte,Agropecuária,2655.5
+2025,17,TO,Tocantins,Norte,Alojamento e Alimentação,2198.75
+2025,17,TO,Tocantins,Norte,Comércio e Reparação,2731.25
+2025,17,TO,Tocantins,Norte,Construção,2716.25
+2025,17,TO,Tocantins,Norte,Indústria Geral,2757.75
+2025,17,TO,Tocantins,Norte,Informação e Finanças,3803.75
+2025,17,TO,Tocantins,Norte,Outros Serviços,2509.25
+2025,17,TO,Tocantins,Norte,Serviços Domésticos,1192.0
+2025,17,TO,Tocantins,Norte,Transporte e Logística,3822.0
+2025,21,MA,Maranhão,Nordeste,"Adm. Pública, Saúde e Educação",3406.5
+2025,21,MA,Maranhão,Nordeste,Agropecuária,1067.0
+2025,21,MA,Maranhão,Nordeste,Alojamento e Alimentação,1582.75
+2025,21,MA,Maranhão,Nordeste,Comércio e Reparação,2063.75
+2025,21,MA,Maranhão,Nordeste,Construção,1777.0
+2025,21,MA,Maranhão,Nordeste,Indústria Geral,2157.5
+2025,21,MA,Maranhão,Nordeste,Informação e Finanças,3206.75
+2025,21,MA,Maranhão,Nordeste,Outros Serviços,1936.25
+2025,21,MA,Maranhão,Nordeste,Serviços Domésticos,905.5
+2025,21,MA,Maranhão,Nordeste,Transporte e Logística,2259.0
+2025,22,PI,Piauí,Nordeste,"Adm. Pública, Saúde e Educação",4392.75
+2025,22,PI,Piauí,Nordeste,Agropecuária,824.0
+2025,22,PI,Piauí,Nordeste,Alojamento e Alimentação,1649.75
+2025,22,PI,Piauí,Nordeste,Comércio e Reparação,2129.0
+2025,22,PI,Piauí,Nordeste,Construção,1866.25
+2025,22,PI,Piauí,Nordeste,Indústria Geral,1818.25
+2025,22,PI,Piauí,Nordeste,Informação e Finanças,3531.5
+2025,22,PI,Piauí,Nordeste,Outros Serviços,1888.5
+2025,22,PI,Piauí,Nordeste,Serviços Domésticos,826.25
+2025,22,PI,Piauí,Nordeste,Transporte e Logística,2118.5
+2025,23,CE,Ceará,Nordeste,"Adm. Pública, Saúde e Educação",4036.75
+2025,23,CE,Ceará,Nordeste,Agropecuária,957.0
+2025,23,CE,Ceará,Nordeste,Alojamento e Alimentação,1614.75
+2025,23,CE,Ceará,Nordeste,Comércio e Reparação,2081.0
+2025,23,CE,Ceará,Nordeste,Construção,1683.25
+2025,23,CE,Ceará,Nordeste,Indústria Geral,1992.75
+2025,23,CE,Ceará,Nordeste,Informação e Finanças,3453.75
+2025,23,CE,Ceará,Nordeste,Outros Serviços,2088.25
+2025,23,CE,Ceará,Nordeste,Serviços Domésticos,905.25
+2025,23,CE,Ceará,Nordeste,Transporte e Logística,2745.5
+2025,24,RN,Rio Grande do Norte,Nordeste,"Adm. Pública, Saúde e Educação",4746.75
+2025,24,RN,Rio Grande do Norte,Nordeste,Agropecuária,1191.0
+2025,24,RN,Rio Grande do Norte,Nordeste,Alojamento e Alimentação,1684.5
+2025,24,RN,Rio Grande do Norte,Nordeste,Comércio e Reparação,2296.25
+2025,24,RN,Rio Grande do Norte,Nordeste,Construção,1752.5
+2025,24,RN,Rio Grande do Norte,Nordeste,Indústria Geral,2910.25
+2025,24,RN,Rio Grande do Norte,Nordeste,Informação e Finanças,3260.0
+2025,24,RN,Rio Grande do Norte,Nordeste,Outros Serviços,1888.25
+2025,24,RN,Rio Grande do Norte,Nordeste,Serviços Domésticos,964.5
+2025,24,RN,Rio Grande do Norte,Nordeste,Transporte e Logística,2204.5
+2025,25,PB,Paraíba,Nordeste,"Adm. Pública, Saúde e Educação",4452.25
+2025,25,PB,Paraíba,Nordeste,Agropecuária,970.0
+2025,25,PB,Paraíba,Nordeste,Alojamento e Alimentação,1472.0
+2025,25,PB,Paraíba,Nordeste,Comércio e Reparação,2066.5
+2025,25,PB,Paraíba,Nordeste,Construção,1822.75
+2025,25,PB,Paraíba,Nordeste,Indústria Geral,2015.5
+2025,25,PB,Paraíba,Nordeste,Informação e Finanças,3750.5
+2025,25,PB,Paraíba,Nordeste,Outros Serviços,1766.5
+2025,25,PB,Paraíba,Nordeste,Serviços Domésticos,911.75
+2025,25,PB,Paraíba,Nordeste,Transporte e Logística,2082.0
+2025,26,PE,Pernambuco,Nordeste,"Adm. Pública, Saúde e Educação",4499.75
+2025,26,PE,Pernambuco,Nordeste,Agropecuária,1436.75
+2025,26,PE,Pernambuco,Nordeste,Alojamento e Alimentação,1683.0
+2025,26,PE,Pernambuco,Nordeste,Comércio e Reparação,2315.25
+2025,26,PE,Pernambuco,Nordeste,Construção,2034.75
+2025,26,PE,Pernambuco,Nordeste,Indústria Geral,2431.75
+2025,26,PE,Pernambuco,Nordeste,Informação e Finanças,3917.25
+2025,26,PE,Pernambuco,Nordeste,Outros Serviços,1887.0
+2025,26,PE,Pernambuco,Nordeste,Serviços Domésticos,958.75
+2025,26,PE,Pernambuco,Nordeste,Transporte e Logística,2501.0
+2025,27,AL,Alagoas,Nordeste,"Adm. Pública, Saúde e Educação",3870.5
+2025,27,AL,Alagoas,Nordeste,Agropecuária,1299.5
+2025,27,AL,Alagoas,Nordeste,Alojamento e Alimentação,1855.5
+2025,27,AL,Alagoas,Nordeste,Comércio e Reparação,2186.0
+2025,27,AL,Alagoas,Nordeste,Construção,1941.5
+2025,27,AL,Alagoas,Nordeste,Indústria Geral,2319.0
+2025,27,AL,Alagoas,Nordeste,Informação e Finanças,3428.0
+2025,27,AL,Alagoas,Nordeste,Outros Serviços,2071.0
+2025,27,AL,Alagoas,Nordeste,Serviços Domésticos,1025.5
+2025,27,AL,Alagoas,Nordeste,Transporte e Logística,2116.75
+2025,28,SE,Sergipe,Nordeste,"Adm. Pública, Saúde e Educação",4574.75
+2025,28,SE,Sergipe,Nordeste,Agropecuária,1199.5
+2025,28,SE,Sergipe,Nordeste,Alojamento e Alimentação,1835.5
+2025,28,SE,Sergipe,Nordeste,Comércio e Reparação,2347.25
+2025,28,SE,Sergipe,Nordeste,Construção,1949.75
+2025,28,SE,Sergipe,Nordeste,Indústria Geral,2622.25
+2025,28,SE,Sergipe,Nordeste,Informação e Finanças,3473.5
+2025,28,SE,Sergipe,Nordeste,Outros Serviços,2270.25
+2025,28,SE,Sergipe,Nordeste,Serviços Domésticos,998.0
+2025,28,SE,Sergipe,Nordeste,Transporte e Logística,2543.0
+2025,29,BA,Bahia,Nordeste,"Adm. Pública, Saúde e Educação",3629.5
+2025,29,BA,Bahia,Nordeste,Agropecuária,1281.0
+2025,29,BA,Bahia,Nordeste,Alojamento e Alimentação,1712.25
+2025,29,BA,Bahia,Nordeste,Comércio e Reparação,2015.0
+2025,29,BA,Bahia,Nordeste,Construção,1961.5
+2025,29,BA,Bahia,Nordeste,Indústria Geral,2311.25
+2025,29,BA,Bahia,Nordeste,Informação e Finanças,3368.25
+2025,29,BA,Bahia,Nordeste,Outros Serviços,1680.5
+2025,29,BA,Bahia,Nordeste,Serviços Domésticos,895.5
+2025,29,BA,Bahia,Nordeste,Transporte e Logística,2499.75
+2025,31,MG,Minas Gerais,Sudeste,"Adm. Pública, Saúde e Educação",4523.5
+2025,31,MG,Minas Gerais,Sudeste,Agropecuária,2650.5
+2025,31,MG,Minas Gerais,Sudeste,Alojamento e Alimentação,2322.25
+2025,31,MG,Minas Gerais,Sudeste,Comércio e Reparação,2842.25
+2025,31,MG,Minas Gerais,Sudeste,Construção,2789.25
+2025,31,MG,Minas Gerais,Sudeste,Indústria Geral,3340.25
+2025,31,MG,Minas Gerais,Sudeste,Informação e Finanças,4399.0
+2025,31,MG,Minas Gerais,Sudeste,Outros Serviços,2529.25
+2025,31,MG,Minas Gerais,Sudeste,Serviços Domésticos,1363.25
+2025,31,MG,Minas Gerais,Sudeste,Transporte e Logística,3537.25
+2025,32,ES,Espírito Santo,Sudeste,"Adm. Pública, Saúde e Educação",4936.0
+2025,32,ES,Espírito Santo,Sudeste,Agropecuária,2512.0
+2025,32,ES,Espírito Santo,Sudeste,Alojamento e Alimentação,2597.5
+2025,32,ES,Espírito Santo,Sudeste,Comércio e Reparação,3016.0
+2025,32,ES,Espírito Santo,Sudeste,Construção,3169.5
+2025,32,ES,Espírito Santo,Sudeste,Indústria Geral,3686.25
+2025,32,ES,Espírito Santo,Sudeste,Informação e Finanças,4665.75
+2025,32,ES,Espírito Santo,Sudeste,Outros Serviços,2944.75
+2025,32,ES,Espírito Santo,Sudeste,Serviços Domésticos,1434.75
+2025,32,ES,Espírito Santo,Sudeste,Transporte e Logística,3642.0
+2025,33,RJ,Rio de Janeiro,Sudeste,"Adm. Pública, Saúde e Educação",5951.5
+2025,33,RJ,Rio de Janeiro,Sudeste,Agropecuária,2285.75
+2025,33,RJ,Rio de Janeiro,Sudeste,Alojamento e Alimentação,2432.5
+2025,33,RJ,Rio de Janeiro,Sudeste,Comércio e Reparação,3104.75
+2025,33,RJ,Rio de Janeiro,Sudeste,Construção,2956.0
+2025,33,RJ,Rio de Janeiro,Sudeste,Indústria Geral,4862.25
+2025,33,RJ,Rio de Janeiro,Sudeste,Informação e Finanças,5645.0
+2025,33,RJ,Rio de Janeiro,Sudeste,Outros Serviços,3474.25
+2025,33,RJ,Rio de Janeiro,Sudeste,Serviços Domésticos,1490.75
+2025,33,RJ,Rio de Janeiro,Sudeste,Transporte e Logística,3343.75
+2025,35,SP,São Paulo,Sudeste,"Adm. Pública, Saúde e Educação",5338.25
+2025,35,SP,São Paulo,Sudeste,Agropecuária,3125.75
+2025,35,SP,São Paulo,Sudeste,Alojamento e Alimentação,2855.75
+2025,35,SP,São Paulo,Sudeste,Comércio e Reparação,3497.0
+2025,35,SP,São Paulo,Sudeste,Construção,3504.75
+2025,35,SP,São Paulo,Sudeste,Indústria Geral,4200.5
+2025,35,SP,São Paulo,Sudeste,Informação e Finanças,6238.75
+2025,35,SP,São Paulo,Sudeste,Outros Serviços,3531.75
+2025,35,SP,São Paulo,Sudeste,Serviços Domésticos,1764.0
+2025,35,SP,São Paulo,Sudeste,Transporte e Logística,3861.5
+2025,41,PR,Paraná,Sul,"Adm. Pública, Saúde e Educação",5470.5
+2025,41,PR,Paraná,Sul,Agropecuária,3168.0
+2025,41,PR,Paraná,Sul,Alojamento e Alimentação,2921.0
+2025,41,PR,Paraná,Sul,Comércio e Reparação,3585.25
+2025,41,PR,Paraná,Sul,Construção,3393.75
+2025,41,PR,Paraná,Sul,Indústria Geral,3570.25
+2025,41,PR,Paraná,Sul,Informação e Finanças,5405.75
+2025,41,PR,Paraná,Sul,Outros Serviços,3453.75
+2025,41,PR,Paraná,Sul,Serviços Domésticos,1612.5
+2025,41,PR,Paraná,Sul,Transporte e Logística,3968.75
+2025,42,SC,Santa Catarina,Sul,"Adm. Pública, Saúde e Educação",5860.75
+2025,42,SC,Santa Catarina,Sul,Agropecuária,3560.5
+2025,42,SC,Santa Catarina,Sul,Alojamento e Alimentação,3324.0
+2025,42,SC,Santa Catarina,Sul,Comércio e Reparação,3801.75
+2025,42,SC,Santa Catarina,Sul,Construção,3929.0
+2025,42,SC,Santa Catarina,Sul,Indústria Geral,3618.25
+2025,42,SC,Santa Catarina,Sul,Informação e Finanças,5572.75
+2025,42,SC,Santa Catarina,Sul,Outros Serviços,3869.5
+2025,42,SC,Santa Catarina,Sul,Serviços Domésticos,1987.5
+2025,42,SC,Santa Catarina,Sul,Transporte e Logística,4199.5
+2025,43,RS,Rio Grande do Sul,Sul,"Adm. Pública, Saúde e Educação",5589.0
+2025,43,RS,Rio Grande do Sul,Sul,Agropecuária,3641.75
+2025,43,RS,Rio Grande do Sul,Sul,Alojamento e Alimentação,2642.25
+2025,43,RS,Rio Grande do Sul,Sul,Comércio e Reparação,3266.0
+2025,43,RS,Rio Grande do Sul,Sul,Construção,3203.0
+2025,43,RS,Rio Grande do Sul,Sul,Indústria Geral,3659.75
+2025,43,RS,Rio Grande do Sul,Sul,Informação e Finanças,5242.5
+2025,43,RS,Rio Grande do Sul,Sul,Outros Serviços,3173.0
+2025,43,RS,Rio Grande do Sul,Sul,Serviços Domésticos,1612.5
+2025,43,RS,Rio Grande do Sul,Sul,Transporte e Logística,3629.5
+2025,50,MS,Mato Grosso do Sul,Centro-Oeste,"Adm. Pública, Saúde e Educação",5095.5
+2025,50,MS,Mato Grosso do Sul,Centro-Oeste,Agropecuária,3641.75
+2025,50,MS,Mato Grosso do Sul,Centro-Oeste,Alojamento e Alimentação,2595.25
+2025,50,MS,Mato Grosso do Sul,Centro-Oeste,Comércio e Reparação,3241.25
+2025,50,MS,Mato Grosso do Sul,Centro-Oeste,Construção,3226.0
+2025,50,MS,Mato Grosso do Sul,Centro-Oeste,Indústria Geral,3178.0
+2025,50,MS,Mato Grosso do Sul,Centro-Oeste,Informação e Finanças,5016.25
+2025,50,MS,Mato Grosso do Sul,Centro-Oeste,Outros Serviços,3039.25
+2025,50,MS,Mato Grosso do Sul,Centro-Oeste,Serviços Domésticos,1515.25
+2025,50,MS,Mato Grosso do Sul,Centro-Oeste,Transporte e Logística,3554.5
+2025,51,MT,Mato Grosso,Centro-Oeste,"Adm. Pública, Saúde e Educação",5266.75
+2025,51,MT,Mato Grosso,Centro-Oeste,Agropecuária,4290.5
+2025,51,MT,Mato Grosso,Centro-Oeste,Alojamento e Alimentação,3164.0
+2025,51,MT,Mato Grosso,Centro-Oeste,Comércio e Reparação,3370.5
+2025,51,MT,Mato Grosso,Centro-Oeste,Construção,3624.25
+2025,51,MT,Mato Grosso,Centro-Oeste,Indústria Geral,3257.75
+2025,51,MT,Mato Grosso,Centro-Oeste,Informação e Finanças,4523.25
+2025,51,MT,Mato Grosso,Centro-Oeste,Outros Serviços,2949.75
+2025,51,MT,Mato Grosso,Centro-Oeste,Serviços Domésticos,1576.5
+2025,51,MT,Mato Grosso,Centro-Oeste,Transporte e Logística,4066.75
+2025,52,GO,Goiás,Centro-Oeste,"Adm. Pública, Saúde e Educação",5181.0
+2025,52,GO,Goiás,Centro-Oeste,Agropecuária,3381.5
+2025,52,GO,Goiás,Centro-Oeste,Alojamento e Alimentação,2637.0
+2025,52,GO,Goiás,Centro-Oeste,Comércio e Reparação,3235.25
+2025,52,GO,Goiás,Centro-Oeste,Construção,3232.25
+2025,52,GO,Goiás,Centro-Oeste,Indústria Geral,3211.5
+2025,52,GO,Goiás,Centro-Oeste,Informação e Finanças,4583.0
+2025,52,GO,Goiás,Centro-Oeste,Outros Serviços,2974.0
+2025,52,GO,Goiás,Centro-Oeste,Serviços Domésticos,1556.25
+2025,52,GO,Goiás,Centro-Oeste,Transporte e Logística,3670.25
+2025,53,DF,Distrito Federal,Centro-Oeste,"Adm. Pública, Saúde e Educação",10118.75
+2025,53,DF,Distrito Federal,Centro-Oeste,Agropecuária,5332.5
+2025,53,DF,Distrito Federal,Centro-Oeste,Alojamento e Alimentação,2784.25
+2025,53,DF,Distrito Federal,Centro-Oeste,Comércio e Reparação,3597.0
+2025,53,DF,Distrito Federal,Centro-Oeste,Construção,3766.75
+2025,53,DF,Distrito Federal,Centro-Oeste,Indústria Geral,4612.75
+2025,53,DF,Distrito Federal,Centro-Oeste,Informação e Finanças,6442.75
+2025,53,DF,Distrito Federal,Centro-Oeste,Outros Serviços,3979.25
+2025,53,DF,Distrito Federal,Centro-Oeste,Serviços Domésticos,1748.5
+2025,53,DF,Distrito Federal,Centro-Oeste,Transporte e Logística,4350.5
