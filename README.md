@@ -120,25 +120,6 @@ Acesse no navegador: **[http://127.0.0.1:8050](http://127.0.0.1:8050)**
 
 ---
 
-## 6. Deploy no Plotly Cloud
-
-O projeto já está preparado para deploy imediato no **Plotly Cloud** (e também compatível com Render, Railway ou Gunicorn):
-
-- `app.py` na raiz expondo `app` e `server = app.server`;
-- `requirements.txt` enxuto com versões fixas (sem dependências nativas pesadas);
-- Datasets de fallback versionados em `data/` garantindo funcionamento imediato mesmo sem acesso inicial às APIs externas.
-
-### Passos para publicar no Plotly Cloud
-1. Crie um repositório no GitHub e envie o projeto (`git push`).
-2. Acesse **[Plotly Cloud](https://cloud.plotly.com)** e faça login.
-3. Clique em **New App** → conecte o repositório GitHub (ou faça upload dos arquivos).
-4. Confirme o arquivo de entrada `app.py` e o objeto `server`.
-5. Clique em **Deploy** e adicione a URL pública abaixo:
-
-- **Link de Deploy (Plotly Cloud):** *(inserir URL pública após publicação no Plotly Cloud)*
-
----
-
 ## 7. Autoria
 
 - **Integrante:** Matheus Novo (Matrícula: `23.1.001127`)
